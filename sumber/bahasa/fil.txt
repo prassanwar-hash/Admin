@@ -1012,3 +1012,6 @@
 1091|Hindi pa nakarehistro sa Firebase ang address ng site na ito.
 1092|Hindi gumana. Kung binuksan mo ang link sa loob ng LINE, Instagram, o Facebook, buksan ito sa Safari o Chrome.
 1093|Laman
+1094|Piliin ang wika mo
+1095|Mag-sign up o mag-sign in gamit ang Google
+1096|Hindi pa nabubura ang account.

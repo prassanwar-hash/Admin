@@ -1008,3 +1008,6 @@
 1091|Địa chỉ trang này chưa được đăng ký trong Firebase.
 1092|Chưa thành công. Nếu bạn mở liên kết này trong LINE, Instagram hoặc Facebook, hãy mở bằng Safari hoặc Chrome.
 1093|Nội dung
+1094|Chọn ngôn ngữ của bạn
+1095|Đăng ký hoặc đăng nhập bằng Google
+1096|Tài khoản chưa được xóa.

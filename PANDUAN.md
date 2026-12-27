@@ -24,7 +24,7 @@ npm install firebase@13.5.1 esbuild && npx esbuild sumber/firebase.js --bundle -
 ```
 
 ## Bahasa
-- Teks asli memakai bahasa Indonesia. `bahasa.js` memilih bahasa, `bahasa/<kode>.json` berisi terjemahan yang dibaca web.
+- Pengunjung baru selalu melihat bahasa Inggris, lalu bisa memilih bahasa lain. Teks asli di kode memakai bahasa Indonesia. `bahasa.js` memilih bahasa, `bahasa/<kode>.json` berisi terjemahan yang dibaca web.
 - Untuk memperbaiki terjemahan, ubah `sumber/bahasa/<kode>.txt` (satu baris satu kalimat, `nomor|terjemahan`, nomor sesuai urutan di `kunci.json` mulai dari 0), lalu jalankan:
 
 ```bash

@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Belajar SSW</title>
-<meta name="description" content="Belajar SSW (Tokutei Ginou) dalam bahasa Indonesia untuk yang sudah tinggal di Jepang: materi, kosakata, kuis, dan peta jalan pribadi.">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Learn SSW</title>
+<meta name="description" content="Study for the SSW (Tokutei Ginou) exams in 9 languages, for people already living in Japan: lessons, vocabulary, quizzes, and a personal roadmap.">
 <meta name="theme-color" content="#0b5a86">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
 <link rel="stylesheet" href="gaya.css"></head><body>
-<header><label class="bhs"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM2 12h20M12 2c6 6 6 14 0 20M12 2c-6 6-6 14 0 20" fill="none" stroke="currentColor" stroke-width="2"/></svg><select id="bhs" aria-label="Bahasa" data-t></select></label><nav hidden aria-label="Menu"><a href="#beranda">Beranda</a><a href="#alur">Ganti status</a><a href="#materi">Materi</a><a href="#kosakata">Kosakata</a><a href="#kuis">Kuis</a><a href="#saya">Jalanku</a></nav></header>
+<header><label class="bhs"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM2 12h20M12 2c6 6 6 14 0 20M12 2c-6 6-6 14 0 20" fill="none" stroke="currentColor" stroke-width="2"/></svg><select id="bhs" aria-label="Language" data-t></select></label><nav hidden aria-label="Menu"><a href="#beranda">Beranda</a><a href="#alur">Ganti status</a><a href="#materi">Materi</a><a href="#kosakata">Kosakata</a><a href="#kuis">Kuis</a><a href="#saya">Jalanku</a></nav></header>
 <main id="app"></main>
-<footer class="band"><p>Materi di sini ringkasan untuk belajar, bukan buku teks resmi, dan soal kuisnya buatan sendiri, bukan soal ujian asli. Aturan dirangkum per Desember 2026 dan bisa berubah. Cek selalu <a href="https://www.moj.go.jp/isa/applications/ssw/index.html">Imigrasi Jepang</a>, <a href="https://www.jpf.go.jp/jft-basic/id/about/">JFT-Basic</a>, <a href="https://www.prometric-jp.com/en/ssw/test_list/">Prometric</a>, dan penyelenggara ujian bidangmu.</p><p id="belumcek" hidden style="margin-top:14px">Terjemahan ini belum diperiksa penutur asli. Kalau ada yang terasa aneh, cocokkan dengan teks Jepang resminya.</p></footer>
+<footer class="band" hidden><p>Materi di sini ringkasan untuk belajar, bukan buku teks resmi, dan soal kuisnya buatan sendiri, bukan soal ujian asli. Aturan dirangkum per Desember 2026 dan bisa berubah. Cek selalu <a href="https://www.moj.go.jp/isa/applications/ssw/index.html">Imigrasi Jepang</a>, <a href="https://www.jpf.go.jp/jft-basic/id/about/">JFT-Basic</a>, <a href="https://www.prometric-jp.com/en/ssw/test_list/">Prometric</a>, dan penyelenggara ujian bidangmu.</p><p id="belumcek" hidden style="margin-top:14px">Terjemahan ini belum diperiksa penutur asli. Kalau ada yang terasa aneh, cocokkan dengan teks Jepang resminya.</p></footer>
 <script src="bahasa.js"></script><script src="gambar.js"></script><script src="data.js"></script><script src="teks.js"></script><script src="konfig.js"></script><script src="firebase.js"></script><script src="saya.js"></script>
 <script>
 {
@@ -81,21 +81,22 @@ const plain=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,m=>/[
 function find(){const t=plain($('#cari').value.trim());S.cari=$('#cari').value;const all=[...new Map(MODULES.flatMap(vocab).map(w=>[w[0],w])).values()];$('#hasil').innerHTML=vlist(all.filter(w=>plain([...w.slice(0,3),T(w[3])].join(' ')).includes(t)));terjemah($('#hasil'))}
 const cur=()=>(location.hash.slice(1)||'beranda');
 const pintu=()=>{const t=SAYA.tahap;return `<section class="hero"><div><h1>Belajar SSW dari nol sampai siap ujian</h1><p>Untuk kamu yang sudah tinggal di Jepang: materi per bidang, kosakata, kuis, dan peta jalan pribadi dalam bahasa Indonesia.</p>
-${t==='masuk'?`<button class="w btn" data-masuk="1">${gLogo}Daftar atau masuk dengan Google</button>${SAYA.pesan?`<p role="alert" style="margin:18px 0 0"><b>${SAYA.pesan}</b></p>`:''}`:t==='gagal'?'<p role="alert"><b>Datamu belum bisa dibuka. Cek koneksi internetmu.</b></p><button class="w btn" data-cobalagi="1">Coba lagi</button>':t==='kosong'?'<p><b>Web ini belum disambungkan ke Firebase. Isi konfig.js dulu.</b></p>':'<p role="status"><b>Sebentar, sedang membuka akunmu.</b></p>'}</div>${SHONAN.replace('__F__',forklift.replace(/<\/?svg[^>]*>/g,''))}</section>
+${t==='masuk'?`<button class="w btn" data-masuk="1">${gLogo}<span>Daftar atau masuk dengan Google</span></button>${SAYA.pesan?`<p role="alert" style="margin:18px 0 0"><b>${SAYA.pesan}</b></p>`:''}`:t==='gagal'?'<p role="alert"><b>Datamu belum bisa dibuka. Cek koneksi internetmu.</b></p><button class="w btn" data-cobalagi="1">Coba lagi</button>':t==='kosong'?'<p><b>Web ini belum disambungkan ke Firebase. Isi konfig.js dulu.</b></p>':'<p role="status"><b>Sebentar, sedang membuka akunmu.</b></p>'}<div class="pilih"><p id="pilih">Pilih bahasamu</p><div role="group" aria-labelledby="pilih" data-t>${Object.entries(BAHASA).map(([k,v])=>`<button data-bhs="${k}" lang="${k}" aria-pressed="${k===BHS.kode}">${v[0]}</button>`).join('')}</div></div></div>${SHONAN.replace('__F__',forklift.replace(/<\/?svg[^>]*>/g,''))}</section>
 <section class="band"><h2>Data yang disimpan</h2><ul><li>Dari Google: nama akun, alamat email, dan foto profil, dipakai untuk login.</li><li>Dari kamu: nama panggilan, status, bidang, target bulan, kota, centang, pertanyaan, dan skor kuis.</li><li>Pengguna lain tidak bisa melihat datamu. Pengelola web secara teknis bisa membuka database.</li><li>Kamu bisa menghapus akun dan semua datanya kapan saja di halaman Jalanku.</li></ul></section>`};
 const gLogo='<svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true" style="flex:none;margin-right:12px"><path fill="#EA4335" d="M24 9.5c3.5 0 6.700 1.200 9.200 3.600l6.900-6.900C35.900 2.400 30.500 0 24 0 14.600 0 6.500 5.400 2.600 13.200l8 6.200C12.400 13.700 17.700 9.500 24 9.500z"/><path fill="#4285F4" d="M47 24.500c0-1.600-.2-3.100-.4-4.500H24v9h12.900c-.6 3-2.200 5.500-4.800 7.200l7.700 6C44.400 38 47 31.800 47 24.500z"/><path fill="#FBBC05" d="M10.500 28.600a14.500 14.500 0 0 1 0-9.200l-8-6.200a24 24 0 0 0 0 21.600z"/><path fill="#34A853" d="M24 48c6.500 0 11.900-2.100 15.900-5.800l-7.700-6c-2.200 1.500-4.900 2.300-8.200 2.300-6.300 0-11.600-4.200-13.500-9.900l-8 6.200C6.500 42.600 14.600 48 24 48z"/></svg>';
 // Menu dan catatan kaki diterjemahkan dari teks aslinya setiap bahasa berganti
 const asli={nav:$('nav').innerHTML,kaki:$('footer').innerHTML};let bhsTetap='id';
 $('#bhs').innerHTML=Object.entries(BAHASA).map(([k,v])=>`<option value="${k}" lang="${k}">${v[0]}</option>`).join('');
-function tetap(){if(bhsTetap===BHS.kode)return;bhsTetap=BHS.kode;$('nav').innerHTML=asli.nav;$('footer').innerHTML=asli.kaki;[$('nav'),$('footer')].forEach(terjemah);$('#belumcek').hidden=BHS.kode==='id';$('#bhs').value=BHS.kode;document.title=T('Belajar SSW')}
-$('#bhs').addEventListener('change',async e=>{const k=e.target.value;e.target.disabled=true;const ok=await pakaiBahasa(k,true);e.target.disabled=false;$('#bhs').value=BHS.kode;if(!ok)return;if(SAYA.tahap==='siap'){F.bhs=k;simpan()}draw();e.target.focus()});
+function tetap(){$('footer').hidden=false;if(bhsTetap===BHS.kode)return;bhsTetap=BHS.kode;$('nav').innerHTML=asli.nav;$('footer').innerHTML=asli.kaki;[$('nav'),$('footer')].forEach(terjemah);$('#belumcek').hidden=BHS.kode==='id';$('#bhs').value=BHS.kode;document.title=T('Belajar SSW')}
+async function gantiBahasa(k){const ok=await pakaiBahasa(k,true);$('#bhs').value=BHS.kode;if(!ok)return;if(SAYA.tahap==='siap'){F.bhs=k;simpan()}draw()}
+$('#bhs').addEventListener('change',async e=>{const k=e.target.value;e.target.disabled=true;await gantiBahasa(k);e.target.disabled=false;e.target.focus()});
 function draw(top){const buka=SAYA.tahap==='siap';$('nav').hidden=!buka;tetap();if(!buka){app.innerHTML=pintu();terjemah(app);return}const h=cur(),m=mod(h),v=m?'modul':V[h]&&h!=='modul'?h:'beranda',sx=$('.pick')?.scrollLeft;
 app.innerHTML=V[v](m);terjemah(app);if(!top&&sx&&$('.pick'))$('.pick').scrollLeft=sx;
 document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+(m?'materi':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
 {const n=$('nav'),c=$('nav [aria-current]');if(c)n.scrollLeft=c.offsetLeft-(n.clientWidth-c.offsetWidth)/2}
 if($('#cari'))find();if($('#data')&&S.d)for(const[k,v]of Object.entries(S.d))if($('#'+k))$('#'+k).value=v;if(top)scrollTo(0,0)}
 const go=h=>{if(cur()===h)draw(true);else location.hash=h};
-app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,z=S.quiz;let f;
+app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,z=S.quiz;let f;if(d.bhs){gantiBahasa(d.bhs).then(()=>$(`[data-bhs="${d.bhs}"]`)?.focus({preventScroll:true}));return}
 if(d.ubah||d.batal){S.edit=!!d.ubah;draw(true);return}
 if(d.masuk)return masukSaya();if(d.cobalagi)return muatSaya();if(d.keluar){b.disabled=true;return keluarSaya()}
 if(d.hapusakun){if(!d.yakin){b.dataset.yakin=1;b.textContent=T('Yakin? Tekan lagi untuk menghapus');return}b.disabled=true;return hapusAkunSaya()}
@@ -120,6 +121,6 @@ app.addEventListener('toggle',e=>{if(e.target.dataset?.th)S.buka[e.target.datase
 app.addEventListener('submit',e=>{e.preventDefault();
 if(e.target.id==='data'){const v=i=>$('#d-'+i).value.trim();Object.assign(F,{nama:v('nama'),status:v('status'),bidang:v('bidang'),tujuan:v('tujuan'),akhir:v('akhir'),kota:v('kota')});if(!F.nama||!F.tujuan)return;S.edit=false;S.buka=null;S.d=null;simpan();draw(true);return}const t=$('#isi').value.trim();if(!t)return;const y=scrollY;F.tanya.push({t,w:tgl(new Date(),{day:'numeric',month:'long',year:'numeric'})});S.isi='';const ok=simpan();draw();scrollTo(0,y);$('#info').textContent=T(ok?'Pertanyaan ditambahkan.':'Belum bisa menyimpan. Coba lagi.')});
 addEventListener('hashchange',()=>draw(true));SAYA.gambar=paksa=>{const a=document.activeElement;if(!paksa&&SAYA.tahap==='siap'&&a&&a.matches('#app input:not([type=checkbox]),#app textarea,#data *'))return;draw()};
-pakaiBahasa(ingatBahasa()||tebakBahasa()).then(()=>{$('#bhs').value=BHS.kode;draw();mulaiSaya()});
+pakaiBahasa(ingatBahasa()||'en').then(()=>{$('#bhs').value=BHS.kode;draw();mulaiSaya()});
 }
 </script></body></html>

@@ -16,7 +16,6 @@ const teks=[...el.childNodes].some(n=>n.nodeType===3&&/[a-z]/i.test(n.data));
 if(teks&&[...el.querySelectorAll('*')].every(x=>SEBARIS.test(x.nodeName))){const k=el.innerHTML.trim(),v=T(k);if(v!==k)el.innerHTML=v;return}
 [...el.children].forEach(terjemah)}
 const ingatBahasa=()=>{try{return localStorage.getItem('ssw-bahasa')}catch{return null}};
-const tebakBahasa=()=>{for(const l of navigator.languages||[]){const k=l.toLowerCase().split('-')[0].replace(/^tl$/,'fil');if(BAHASA[k])return k;if(k==='ja')continue}return 'en'};
 // Huruf untuk aksara yang tidak ada di huruf utama
 const HURUF={vi:'Nunito',th:'Noto+Sans+Thai',km:'Noto+Sans+Khmer',my:'Noto+Sans+Myanmar'};
 function muatHuruf(k){if(!HURUF[k]||document.getElementById('huruf-'+k))return;const l=document.createElement('link');l.id='huruf-'+k;l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family='+HURUF[k]+':wght@500;700;900&display=swap';document.head.append(l)}

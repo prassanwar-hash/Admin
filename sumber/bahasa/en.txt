@@ -1013,3 +1013,6 @@
 1091|This site's address is not registered in Firebase yet.
 1092|That did not work. If you opened this link inside LINE, Instagram, or Facebook, open it in Safari or Chrome.
 1093|Content
+1094|Choose your language
+1095|Sign up or sign in with Google
+1096|Your account has not been deleted.

@@ -1008,3 +1008,6 @@
 1091|O endereço deste site ainda não está registrado no Firebase.
 1092|Não deu certo. Se você abriu este link no LINE, Instagram ou Facebook, abra no Safari ou no Chrome.
 1093|Conteúdo
+1094|Escolha seu idioma
+1095|Cadastrar ou entrar com Google
+1096|A conta ainda não foi excluída.

@@ -86,3 +86,4 @@ html:lang(km) body,html:lang(my) body{line-height:1.95}html:lang(km) h1,html:lan
 [lang=ja]{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Noto Sans JP",sans-serif}
 .btn,button{max-width:100%}@media(max-width:480px){.bhs select{width:92px}}
 @media(max-width:480px){th,td{padding:10px 10px;overflow-wrap:break-word;hyphens:auto}th{font-size:15px;overflow-wrap:anywhere}}
+.pilih{margin-top:26px}.pilih p{margin:0 0 10px;font-weight:900}.pilih div{display:flex;flex-wrap:wrap;gap:8px}.pilih button{font-size:15px;min-height:44px;padding:8px 14px;background:#ffffffd9;color:#08364f;box-shadow:none}.pilih [aria-pressed=true]{background:#0b5a86;color:#fff}

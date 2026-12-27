@@ -1009,3 +1009,6 @@
 1091|L'adresse de ce site n'est pas encore enregistrée dans Firebase.
 1092|Échec. Si vous avez ouvert ce lien dans LINE, Instagram ou Facebook, ouvrez-le dans Safari ou Chrome.
 1093|Contenu
+1094|Choisissez votre langue
+1095|S'inscrire ou se connecter avec Google
+1096|Le compte n'a pas encore été supprimé.
