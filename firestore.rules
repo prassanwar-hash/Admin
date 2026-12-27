@@ -1,0 +1,22 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Satu dokumen per orang. Hanya pemilik akun yang bisa membaca dan menulisnya.
+    match /pengguna/{uid} {
+      function pemilik() { return request.auth != null && request.auth.uid == uid; }
+      function wajar(d) {
+        return d.keys().hasOnly(['nama','status','bidang','tujuan','akhir','kota','cek','tanya','qa','skor','t'])
+          && d.keys().hasAll(['nama','cek','tanya','skor','t'])
+          && d.nama is string && d.nama.size() <= 40
+          && d.get('kota', '') is string && d.get('kota', '').size() <= 80
+          && d.cek is map && d.cek.size() <= 200
+          && d.skor is map && d.skor.size() <= 50
+          && d.tanya is list && d.tanya.size() <= 300
+          && d.get('qa', []) is list && d.get('qa', []).size() <= 50
+          && d.t is number;
+      }
+      allow read, delete: if pemilik();
+      allow create, update: if pemilik() && wajar(request.resource.data);
+    }
+  }
+}
