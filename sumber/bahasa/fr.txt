@@ -1,0 +1,1011 @@
+0|Apprendre le SSW de zéro jusqu'à l'examen
+1|Pour les personnes qui vivent déjà au Japon : cours par secteur, vocabulaire, quiz et parcours personnel dans votre langue.
+2|Un instant, ouverture de votre compte.
+3|Plage de Shonan avec le mont Fuji, un train qui passe et un entrepôt logistique
+4|Ce qui est enregistré
+5|De Google : nom du compte, adresse e-mail et photo de profil, utilisés pour la connexion.
+6|De vous : surnom, statut, secteur, mois visé, ville, tâches cochées, questions et résultats des quiz.
+7|Les autres utilisateurs ne voient pas vos données. Le propriétaire du site peut techniquement ouvrir la base de données.
+8|Vous pouvez supprimer votre compte et toutes vos données à tout moment sur la page Mon parcours.
+9|Impossible d'ouvrir vos données. Vérifiez votre connexion internet.
+10|Réessayer
+11|Ce site n'est pas encore relié à Firebase. Remplissez d'abord konfig.js.
+12|{0} chapitres, {1} mots, {2} questions
+13|Fermé aux nouveaux candidats.
+14|Pour les personnes qui vivent déjà au Japon : changer de statut vers Tokutei Ginou, cours par secteur, vocabulaire et quiz dans votre langue.
+15|Commencer à apprendre
+16|Comment changer de statut
+17|Créez votre propre parcours vers le SSW
+18|Indiquez votre statut et votre objectif pour obtenir un calendrier et une liste de tâches à cocher.
+19|Remplir mes informations
+20|Choisir un cours
+21|Japonais du travail
+22|Les bases utiles à tous les secteurs : salutations, rapports, panneaux et urgences.
+23|Logistique d'entrepôt
+24|Flux des marchandises, picking, palettisation, calculs et sécurité du chariot élévateur.
+25|Kaigo (soins aux personnes âgées)
+26|Principes du soin, corps et esprit âgés, communication et aide quotidienne.
+27|Fabrication alimentaire
+28|Hygiène alimentaire, HACCP et sécurité dans les usines alimentaires.
+29|Agriculture et élevage
+30|Sol, engrais, pesticides, bétail et sécurité des machines agricoles.
+31|Nettoyage de bâtiments
+32|Types de détergents, ordre de travail, outils et sécurité du nettoyage.
+33|Restauration
+34|Hygiène de cuisine, préparation et service aux clients.
+35|Le secteur restauration est fermé aux nouveaux
+36|Depuis le 13 avril 2026, le changement vers le SSW 1 restauration n'est en principe plus accordé, car le quota de 50 000 personnes est presque atteint. Les titulaires du SSW 1 restauration peuvent encore changer d'emploi dans le secteur et prolonger. En décembre 2026, aucune date de réouverture n'est connue. Voir <a>l'annonce de l'Immigration japonaise</a>.
+37|SSW 1 et SSW 2
+39|Durée totale de séjour en principe limitée à 5 ans.
+40|En général, la famille ne peut pas venir.
+41|Il faut réussir l'examen de compétences et celui de japonais. Les personnes ayant terminé le 技能実習2号 et remplissant les conditions peuvent être dispensées.
+42|Vous recevez un soutien obligatoire de l'entreprise ou d'un organisme enregistré.
+44|Pas de limite de durée totale tant que l'autorisation est renouvelée.
+45|Conjoint et enfants peuvent venir si les conditions sont remplies.
+46|Demande un examen de niveau supérieur et de l'expérience.
+47|Tous les secteurs n'ont pas de SSW 2. Le kaigo, par exemple, utilise son propre visa de soignant.
+48|Passer au SSW depuis le Japon
+49|Pas besoin de rentrer au pays ni d'obtenir un COE. Vous demandez le <b>在留資格変更許可申請</b> (autorisation de changer de statut de résidence) à l'Immigration japonaise.
+50|Partez de votre statut actuel
+51|Étudiant (留学)
+52|Il faut réussir les examens de compétences et de japonais.
+53|Un petit boulot de plus de 28 heures par semaine peut entraîner un refus.
+54|Absences, mauvaises notes ou abandon des études sont aussi pris en compte.
+55|Stagiaire technique (技能実習)
+56|技能実習2号 bien terminé et secteur lié : dispensé des deux examens.
+57|Autre secteur : l'examen de compétences de ce secteur reste nécessaire.
+58|En général, terminez d'abord votre programme. Fuir le lieu de stage nuit gravement à votre dossier.
+59|Déjà SSW 1 et changement d'emploi
+60|Une nouvelle entreprise demande une nouvelle demande de changement, même dans le même secteur.
+61|Ne commencez pas au nouveau poste avant l'autorisation.
+62|Autre secteur : réussissez d'abord l'examen de compétences de ce secteur.
+63|Prévenez l'Immigration dans les 14 jours après la fin de l'ancien contrat et après la signature du nouveau.
+64|Autre statut, par exemple famille (家族滞在)
+65|Vous pouvez passer les examens au Japon avec un statut de résidence valide et l'âge requis.
+66|Réussir l'examen ne garantit pas l'autorisation.
+67|Demandez à l'Immigration ou à un 行政書士 (conseiller agréé) si votre cas est particulier.
+68|Cinq étapes
+69|Réussir les examens
+70|JFT-Basic avec 200 points ou JLPT N4, plus l'examen de compétences du secteur. Examen dès 17 ans, travail dès 18 ans.
+71|Obtenir un contrat de travail
+72|Par Hello Work (gratuit), candidature directe ou agence agréée. Vérifiez que l'entreprise peut vraiment accueillir des SSW dans ce secteur.
+73|Préparer les documents
+74|La part de l'entreprise est souvent la plus grande. Commencez bien avant l'expiration de votre statut.
+75|Déposer à l'Immigration
+76|Au bureau dont dépend votre domicile ou en ligne. Déposez avant l'expiration de la carte de résidence.
+77|Payer, retirer la carte, commencer
+78|Le statut et le nom de l'entreprise figurent dans la nouvelle autorisation. Ensuite seulement, vous pouvez travailler en SSW.
+79|Documents et pont de 6 mois
+80|Ce que vous préparez en général
+81|Formulaire, photo, passeport et carte de résidence (在留カード).
+82|Preuve de réussite ou de fin de stage.
+83|Résultat de la visite médicale (健康診断).
+84|Taxe d'habitation locale : 課税証明書 et 納税証明書 de la mairie, et 源泉徴収票 de l'employeur.
+85|Preuves de paiement de la retraite et de l'assurance santé.
+86|La liste exacte dépend du statut et de l'entreprise. Réglez impôts, retraite et assurance en retard avant la demande. Voir la <a>liste officielle de l'Immigration</a>.
+87|S'il manque des documents
+88|Il existe le <b>特定活動（6月・就労可）</b> : vous pouvez travailler dans la future entreprise en complétant le dossier.
+89|Valable 6 mois. Prolongeable une seule fois, avec une raison sérieuse.
+90|En principe, on ne peut pas changer d'entreprise pendant cette période.
+91|Ce temps compte dans la limite de 5 ans du SSW 1.
+92|Détails sur <a>la page de l'Immigration</a>.
+93|Les frais ont augmenté le 1er octobre 2026
+94|Avant, c'était 6 000 yens. Maintenant, cela dépend de la durée accordée, pour le changement comme pour la prolongation.
+95|Durée
+96|Au guichet
+97|En ligne
+98|Jusqu'à 3 mois
+99|Plus de 3 à 6 mois
+100|Plus de 6 mois, moins d'1 an
+101|1 an
+102|Plus de 1, moins de 3 ans
+103|3 ans, moins de 5 ans
+104|5 ans ou plus
+105|En ligne, il s'ajoute des frais de paiement de quelques centaines de yens. Ces montants viennent de plusieurs cabinets ; vérifiez auprès de l'Immigration avant de payer.
+106|19 secteurs du SSW 1
+107|Les trois secteurs marqués nouveau ont été ajoutés en janvier 2026. L'examen de logistique d'entrepôt a ouvert en octobre 2026 et l'embauche devrait commencer vers avril 2027.
+108|Soins aux personnes âgées (kaigo)
+109|Fabrication de produits industriels
+110|Construction
+111|Construction navale
+112|Entretien automobile
+113|Aviation
+114|Hôtellerie
+115|Transport routier (chauffeur)
+116|Chemin de fer
+117|Agriculture
+118|Pêche
+119|fermé
+120|Sylviculture
+121|Industrie du bois
+122|Fourniture de linge (linen)
+123|nouveau
+124|Recyclage des ressources
+125|Protégez-vous
+126|Vos droits
+127|Salaire égal ou supérieur à celui d'un Japonais pour le même travail.
+128|Vous gardez vous-même votre passeport et votre carte de résidence.
+129|Contrat et explications dans une langue que vous comprenez.
+130|Vous pouvez changer d'emploi en suivant la procédure.
+131|Signes de danger
+132|Un agent promet que l'autorisation est certaine.
+133|On vous demande de travailler avant l'autorisation. C'est du travail illégal et vous êtes aussi responsable.
+134|On vous propose un faux certificat ou une fausse carte de résidence.
+135|On vous demande de l'argent sans détail écrit.
+136|Où demander
+137|Centre d'information de l'Immigration : <b>0570-013904</b> (jours ouvrés).
+138|Immigration japonaise : <a>page SSW</a>.
+139|L'ambassade ou le consulat de votre pays au Japon, pour le passeport et l'état civil.
+140|Cours
+141|Commencez par le japonais du travail, puis passez au secteur visé.
+142|Carte {0} sur {1}
+143|Cartes de vocabulaire
+144|Choisir un secteur
+145|Touchez pour voir le sens
+146|Précédent
+147|Suivant
+148|Mélanger
+149|Chercher un mot
+150|Tapez le sens, le romaji ou le japonais
+151|danger
+152|attention, prudence
+153|interdit
+154|entrée interdite
+155|feu interdit
+156|sortie de secours
+157|en panne
+158|attention où vous marchez
+159|attention à la tête
+160|rapport, compte rendu
+161|prévenir les personnes concernées
+162|demander conseil
+163|heures supplémentaires
+164|pause
+165|salaire
+166|retard
+167|lieu d'évacuation
+168|entrepôt
+169|marchandise, charge
+170|entrée en entrepôt
+171|sortie d'entrepôt
+172|contrôle des marchandises
+173|stockage
+174|stock
+175|étagère, rack
+176|inventaire
+177|emballage
+178|bordereau, bon de livraison
+179|quantité
+180|chargement et déchargement
+181|charger, empiler
+182|décharger
+183|chariot manuel
+184|effondrement de la charge
+185|ne pas retourner
+186|dommage, casse
+187|chaussures de sécurité
+188|soins, aide à la personne
+189|usager, bénéficiaire
+190|fauteuil roulant
+191|canne
+192|transfert (du lit au fauteuil)
+193|bain
+194|élimination, toilettes
+195|changement de vêtements
+196|aide au repas
+197|température du corps
+198|tension artérielle
+199|pouls
+200|démence
+201|paralysie
+202|escarre
+203|fausse route
+204|chute
+205|déshydratation
+206|hygiène
+207|intoxication alimentaire
+208|lavage des mains
+209|désinfection
+210|élimination des germes
+211|chauffage, cuisson
+212|réfrigération
+213|congélation
+214|contamination par un corps étranger
+215|matière première
+216|à consommer de préférence avant (qualité)
+217|à consommer jusqu'au (sécurité)
+218|gants
+219|détecteur de métaux
+220|lavage
+221|tri
+222|rangement
+223|champ
+224|rizière
+225|sol, terre
+226|engrais
+227|pesticide
+228|graine
+229|plant, jeune pousse
+230|récolte
+231|mauvaise herbe
+232|insecte nuisible
+233|arrosage
+234|serre
+235|vache, bœuf
+236|porc
+237|poule
+238|aliment pour animaux
+239|traite
+240|coup de chaleur
+241|nettoyage
+242|nettoyage en cours
+243|sol
+244|fenêtre
+245|détergent
+246|neutre
+247|acide
+248|chiffon
+249|aspirateur
+250|escabeau
+251|saleté
+252|calcaire
+253|aération
+254|déchets combustibles
+255|objet oublié
+256|glissant
+257|commande
+258|client
+259|addition, paiement
+260|réservation
+261|complet
+262|cuisine
+263|couteau de cuisine
+264|planche à découper
+265|griller, rôtir
+266|mijoter
+267|frire dans l'huile
+268|sauter à la poêle
+269|cuire à la vapeur
+270|coupe en fines lamelles
+271|faire la vaisselle
+272|interdit de fumer
+273|ticket-repas
+274|Question {0} sur {1}, {2} justes
+275|Quiz d'entraînement
+276|Avec 80 % ou plus, le deuxième œil du daruma sera peint.
+277|Daruma borgne, en attente de l'objectif
+278|「電源を切ってから、掃除します」. Que fait-on d'abord ?
+279|Nettoyer
+280|Couper le courant
+281|Les deux en même temps
+282|Créez votre parcours vers le SSW
+283|Remplissez ceci pour obtenir un calendrier, une liste de tâches et des phrases en japonais adaptées à votre situation.
+284|Surnom
+285|Statut actuel
+286|Déjà SSW 1
+287|Autre statut
+288|Secteur de travail actuel
+289|Aucun ou autre
+290|Secteur SSW visé
+291|Fin du stage
+292|Ville (facultatif)
+293|Créer mon parcours
+294|Ces données sont enregistrées dans votre compte et accessibles sur un autre appareil après connexion. Les autres utilisateurs ne les voient pas. Le propriétaire du site peut techniquement ouvrir la base de données.
+295|N'indiquez pas le numéro de votre carte de résidence ni de votre passeport.
+296|Transférer les données de l'ancienne version
+297|Collez ici le texte de vos données. Les données actuelles seront remplacées.
+298|Utiliser ces données
+299|Vocabulaire : {0}
+300|Le JFT-Basic a quatre parties : écriture et vocabulaire, conversation et expression, écoute, et lecture. Tout se fait sur ordinateur, sans oral ni rédaction. Le nombre de questions et la durée ci-dessus concernent le JFT-Basic.
+301|Examen
+302|JFT-Basic ou JLPT N4
+303|Questions
+304|environ 50
+305|Durée
+306|60 minutes
+307|Réussite au JFT
+308|200 points
+309|Les salutations à connaître par réflexe
+310|~ : en arrivant au travail. Beaucoup d'endroits l'utilisent même si le poste commence l'après-midi.
+311|~ : salutation entre collègues pendant et après le travail.
+312|~ : à dire quand vous partez avant les autres.
+313|~ : pour demander de l'aide, commencer un travail ou se présenter.
+314|Hō-ren-sō : rapporter, informer, consulter
+315|~ : rapportez résultats et problèmes à votre supérieur. La mauvaise nouvelle d'abord.
+316|~ : transmettez l'information aux personnes concernées, par exemple un retard.
+317|~ : en cas de doute, demandez avant de décider seul.
+318|Phrase sûre si vous n'avez pas compris : <b>すみません、もう一度お願いします</b> (sumimasen, mō ichido onegai shimasu), « pardon, encore une fois s'il vous plaît ».
+319|Formules de consigne au travail
+320|~ : faites, s'il vous plaît. 手を洗ってください = lavez-vous les mains.
+321|~ : ne faites pas. 触らないでください = ne touchez pas.
+322|~ : puis-je ? 休んでもいいですか = puis-je faire une pause ?
+323|~ : il faut. ヘルメットをかぶらなければなりません = il faut porter un casque.
+324|~ : ordre. 電源を切ってから、掃除します = coupez d'abord le courant, puis nettoyez.
+325|Les particules souvent confondues
+326|~ pour l'heure et la destination : 8時に会社に行きます = je vais au bureau à 8 h.
+327|~ pour le lieu d'une activité et l'outil : 工場で働きます = je travaille à l'usine.
+328|~ pour l'objet : 薬を飲みます = prendre un médicament.
+329|~ avec aimer, pouvoir, avoir mal : 頭が痛いです = j'ai mal à la tête.
+330|Urgence
+331|Appelez le <b>119</b> pour l'ambulance et les pompiers, le <b>110</b> pour la police.
+332|<b>火事です</b> (kaji desu) = il y a un incendie. <b>救急です</b> (kyūkyū desu) = urgence médicale.
+333|~ = aidez-moi, s'il vous plaît.
+334|En cas de séisme : protégez la tête, éloignez-vous des étagères et des vitres, attendez la fin des secousses, puis suivez le personnel vers le lieu d'évacuation (避難所, hinanjo).
+335|Faire le quiz
+336|Apprendre avec les cartes
+337|Il faut réussir les deux parties. QCM en japonais avec furigana, et la pratique utilise des images, pas de vrai matériel. Le cours ci-dessous suit le programme officiel mais reste un résumé général. Pour vous préparer, utilisez le <a>manuel officiel (PDF, en japonais)</a> et consultez les dates chez <a>ClassNK</a>.
+338|Obtenir le permis de chariot élévateur
+339|Théorie
+340|30 questions, 40 minutes
+341|Réussite théorie
+342|18 justes
+343|Pratique
+344|20 questions, 40 minutes
+345|Réussite pratique
+346|12 justes
+347|Flux des marchandises dans l'entrepôt
+348|~ : la marchandise arrive et entre dans l'entrepôt.
+349|~ : vérifiez type, quantité et état avec le document.
+350|~ : rangez à l'emplacement prévu.
+351|~ : prélevez les articles selon la liste de commande.
+352|~ : étiqueter, assembler et emballer (梱包, konpō).
+353|~ : sortir et expédier la marchandise.
+354|Picking et emplacements
+355|~ : adresse du rack, par exemple A-03-2 pour allée, rack et niveau. Le code change selon l'entrepôt.
+356|~ : prélever commande par commande. Adapté à beaucoup de références et petites commandes.
+357|~ : prélever le total de toutes les commandes, puis répartir par destination.
+358|~ : premier entré, premier sorti.
+359|~ : comptez le stock réel et comparez aux données. En cas d'écart, signalez-le ; ne changez jamais le chiffre vous-même.
+360|Empiler sur une palette
+361|Lourd en bas, léger en haut. Ne dépassez pas le bord de la palette.
+362|~ : toutes les couches dans le même sens. Facile, mais s'effondre facilement.
+363|~ : chaque couche tourne de 90 degrés, donc plus stable.
+364|~ : comme des briques, qui se bloquent entre elles.
+365|Entourez de film étirable pour éviter l'effondrement (<b>荷崩れ</b>, nikuzure).
+366|Symboles sur les cartons (ケアマーク)
+367|~ : ne pas retourner. Souvent compris à tort comme « peut être retourné ».
+368|~ : fragile.
+369|~ : craint l'eau, avec un parapluie.
+370|~ : manipuler avec soin.
+371|~ : ne rien empiler dessus.
+372|Calculs à maîtriser
+373|Volume : longueur × largeur × hauteur en mètres. Carton de 50 × 40 × 30 cm = 0,5 × 0,4 × 0,3 = <b>0,06 m³</b>.
+374|Contenu de la palette : cartons par couche × couches. 8 cartons × 5 couches = 40 cartons.
+375|Poids : 40 cartons × 12 kg = 480 kg. Comparez à la charge limite du rack et du matériel.
+376|1 tonne = 1 000 kg. 1 douzaine (ダース) = 12 pièces.
+377|Chariot élévateur et matériel de transport
+378|Un chariot de 1 tonne ou plus demande le <b>技能講習</b> (ginō kōshū). Moins de 1 tonne, le <b>特別教育</b> (tokubetsu kyōiku). Les permis de votre pays ne sont pas valables. La marche à suivre est ci-dessous.
+379|Une tonne désigne ici la charge maximale du chariot, pas le poids transporté ce jour-là.
+380|Ne restez pas sous les fourches levées et ne montez pas dessus.
+381|Si la charge gêne la vue, roulez en marche arrière. Au stationnement : fourches baissées, moteur coupé, clé retirée.
+382|~ : poussez à deux mains, ne tirez pas, attention aux mains et aux pieds coincés.
+383|Sécurité et urgence
+384|Casque, chaussures de sécurité et gilet selon les règles. Marchez seulement dans l'allée piétonne.
+385|Une pile de 2 mètres ou plus (はい) est un travail dangereux : portez un casque et suivez le responsable.
+386|Ne posez rien devant la sortie de secours, l'extincteur ou la voie d'évacuation.
+387|~ : montrez du doigt, dites à voix haute et vérifiez, par exemple « 右よし、左よし ».
+388|Protégez les marchandises des fuites d'eau, des rats et du feu. Signalez tout indice aussitôt.
+389|Obtenir le permis de chariot élévateur au Japon
+390|Le « permis de chariot » est en fait un certificat de formation. Le type dépend de la <b>最大荷重</b> (saidai kajū, charge maximale) inscrite sur le chariot, pas du poids soulevé.
+391|Moins de 1 tonne : 特別教育
+392|Durée
+393|12 heures, environ 2 jours
+394|Examen final
+395|Aucun
+396|Demandez d'abord à votre entreprise. Cette formation est à la charge de l'entreprise qui vous fait utiliser le chariot et peut se faire sur place.
+397|Pour vous inscrire seul, cherchez un centre proposant フォークリフト特別教育.
+398|Suivez 6 heures de théorie et 6 heures de pratique.
+399|Recevez le 修了証 (certificat) et gardez-le bien.
+400|Exemple de coût : environ 8 200 yens plus un livre à 2 000 yens dans une formation de la préfecture d'Osaka. Ailleurs, cela peut différer.
+401|1 tonne ou plus : 技能講習
+402|11 à 35 heures
+403|Théorie et pratique
+404|Cherchez un 登録教習機関 (centre de formation enregistré) dans votre préfecture.
+405|Demandez s'ils acceptent les étrangers et s'il y a votre langue ou des furigana.
+406|Inscrivez-vous avec carte de résidence, photo et permis de conduire japonais si vous en avez un.
+407|Suivez 11 heures de théorie, puis l'examen écrit.
+408|Suivez jusqu'à 24 heures de pratique, puis l'examen de conduite.
+409|Recevez le 技能講習修了証. Ce certificat vaut aussi pour les chariots de moins de 1 tonne.
+410|Choisir la formation 1 tonne qui vous convient
+411|Votre situation
+412|Coût approximatif
+413|Pas de permis auto japonais et jamais utilisé de chariot
+414|35 heures
+415|Permis auto japonais
+416|31 heures
+417|Pas de permis, mais 特別教育 et au moins 6 mois de travail avec un chariot de moins de 1 tonne
+418|15 heures
+419|Demandez
+420|Permis auto japonais, 特別教育 et au moins 3 mois de travail au chariot ; ou permis 大型特殊
+421|11 heures
+422|Les coûts viennent de résumés de tiers et ont pu augmenter. Les conditions des formations de 11 et 15 heures varient un peu, et une attestation d'expérience est souvent demandée. Un permis étranger ou international compte en général comme aucun permis.
+423|Formations ouvertes aux étrangers
+424|<a>Tsukinowa</a> : propose une formation en indonésien. Demandez si votre langue est disponible.
+425|<a>JAC</a> : formations pour les travailleurs du bâtiment. Vérifiez qui peut participer.
+426|<a>JC Forklift</a> : a un guide pour les candidats étrangers.
+427|Le ministère japonais du Travail a des livrets d'aide en plusieurs langues. Demandez au centre.
+428|Erreurs fréquentes
+429|Il faut en général avoir 18 ans ou plus.
+430|Le certificat de votre pays n'est pas valable au Japon.
+431|Le certificat vaut sur le lieu de travail. Conduire un chariot sur la voie publique demande le permis adapté.
+432|Le chariot à mât rétractable (リーチ) et le contrepoids (カウンター) utilisent le même certificat mais se conduisent différemment. Demandez à vous exercer d'abord.
+433|Si vous êtes encore stagiaire
+434|Parlez-en d'abord à l'entreprise et à la 監理団体 (kumiai), y compris pour les congés.
+435|Avoir le certificat ne permet pas de faire un petit boulot de cariste.
+436|Le certificat reste valable après le passage au SSW.
+437|Phrases pour appeler un centre
+438|Je voudrais suivre la formation de chariot élévateur (1 tonne ou plus).
+439|Un étranger peut-il participer ?
+440|Avez-vous un livre en français ?
+441|Je n'ai pas le permis japonais. Ma formation dure combien d'heures ?
+442|Indiquez-moi le coût et les documents nécessaires, s'il vous plaît.
+443|Le kaigo a un examen en plus : le japonais du kaigo, en plus du JFT-Basic ou du N4. L'examen de compétences a 40 questions de théorie et 5 de pratique ; la langue est indiquée à l'inscription. La note de réussite est fixée chaque année ; ces chiffres sont pour l'exercice 2026 (avril 2026 à mars 2027).
+444|Examen de compétences
+445|45 questions, 60 minutes
+446|Réussite compétences
+447|Japonais du kaigo
+448|15 questions, 30 minutes
+449|Réussite japonais du kaigo
+450|Principes de base du soin
+451|~ : préserver la dignité. Appelez la personne par son nom, ne la traitez pas comme un enfant.
+452|~ : soutenir l'autonomie. Ne faites pas à sa place ce qu'elle peut encore faire.
+453|~ : c'est l'usager qui décide. Proposez un choix de vêtements, de plats et d'activités.
+454|Protégez la vie privée. Ne parlez pas des usagers hors du travail et ne publiez rien sur les réseaux.
+455|Corps âgé et signes vitaux
+456|Signes vitaux : température, pouls, tension et respiration. Si c'est inhabituel, prévenez l'infirmière.
+457|Les personnes âgées ressentent moins la soif, la <b>脱水</b> (déshydratation) arrive vite. Proposez à boire régulièrement.
+458|<b>褥瘡</b> (jokusō, escarre) apparaît souvent au coccyx, aux talons et aux hanches. Prévenez en changeant de position, en général toutes les 2 heures environ, et en gardant la peau propre et sèche.
+459|~ : aliment ou liquide dans les voies respiratoires. Peut causer une pneumonie.
+460|Démence et communication
+461|~ : elle touche la mémoire mais aussi la notion du temps, du lieu et des personnes.
+462|Ne discutez pas et ne grondez pas. Accueillez d'abord l'émotion, puis réorientez calmement.
+463|Parlez de face, à hauteur des yeux, avec des phrases courtes et lentes.
+464|~ : écouter pleinement, y compris le visage et le ton de la voix.
+465|Transfert et marche avec paralysie d'un côté
+466|Expliquez et demandez l'accord avant de toucher ou de déplacer.
+467|Du lit au fauteuil : placez le fauteuil du côté <b>fort</b> (健側), bloquez les freins et relevez les repose-pieds.
+468|Pendant la marche, l'aidant se tient du côté <b>paralysé</b> (患側), un peu en arrière.
+469|Monter l'escalier avec une canne : canne, jambe forte, jambe faible. Descendre : canne, jambe faible, jambe forte.
+470|Descendre une forte pente en fauteuil : reculez lentement.
+471|Repas, habillage, bain et toilettes
+472|Repas : assis droit, menton légèrement baissé. Commencez par une boisson ou un aliment humide, petites bouchées, et vérifiez que c'est avalé.
+473|Habillage : <b>脱健着患</b> (dakken chakkan). Déshabillez par le côté fort, habillez par le côté faible.
+474|Bain : eau à environ 38 à 40 °C. L'aidant teste d'abord la température, puis commence par les pieds.
+475|Toilettes : protégez l'intimité et ne pressez pas. Essuyez d'avant en arrière pour éviter l'infection.
+476|Lavez-vous les mains avant et après chaque tâche. Portez des gants au contact des liquides corporels.
+477|Durée et note de réussite viennent de résumés de tiers. Voir le guide à jour sur le site de l'organisateur, OTAFF.
+478|Format
+479|80 minutes
+480|Note de réussite
+481|Langue
+482|JFT-Basic ou N4
+483|Trois principes contre l'intoxication alimentaire
+484|~ : ne pas transférer. Lavez-vous les mains, séparez les ustensiles du cru et du cuit.
+485|~ : ne pas laisser se multiplier. Réfrigérez vite.
+486|~ : éliminer. Chauffez et désinfectez.
+487|Norme de cuisson : cœur à <b>75 °C pendant 1 minute</b> ou plus. Risque de norovirus : <b>85 à 90 °C pendant 90 secondes</b> ou plus.
+488|Norme de stockage : réfrigérateur à 10 °C ou moins, congélateur à −15 °C ou moins.
+489|Causes d'intoxication les plus demandées
+490|<b>Salmonella</b> : œufs et viande.
+491|<b>Campylobacter</b> : poulet mal cuit.
+492|<b>Vibrio parahaemolyticus</b> (腸炎ビブリオ) : poisson de mer et coquillages. Sensible à l'eau douce.
+493|<b>Staphylococcus aureus</b> (黄色ブドウ球菌) : plaies aux mains. Sa toxine résiste à la chaleur, donc une personne blessée à la main ne doit pas toucher les aliments.
+494|<b>Norovirus</b> : coquillages et personnes infectées, fréquent en hiver. L'alcool est peu efficace ; utilisez du chlore (次亜塩素酸ナトリウム).
+496|Système qui maîtrise les dangers à chaque étape, pas seulement par le contrôle du produit fini.
+497|Trois types de danger : <b>biologique</b> (bactéries, virus), <b>chimique</b> (détergent, allergènes), <b>physique</b> (métal, verre, cheveux).
+498|Sept principes : analyser les dangers, déterminer les points critiques (CCP), fixer les limites critiques, surveiller, corriger, vérifier et enregistrer.
+499|Exemples de CCP : cuisson et détection de métaux.
+500|Hygiène personnelle et 5S
+501|Ordre d'entrée : tenue et charlotte, rouleau adhésif, lavage des mains, désinfection, puis gants. Suivez l'ordre de votre usine.
+502|Retirez bagues, montre et accessoires. Ongles courts, sans vernis.
+503|Diarrhée, vomissements, fièvre ou plaie à la main : prévenez avant de commencer.
+504|5S : <b>整理</b> seiri (trier), <b>整頓</b> seiton (ranger), <b>清掃</b> seisō (nettoyer), <b>清潔</b> seiketsu (garder propre), <b>しつけ</b> shitsuke (discipline). L'alimentaire ajoute souvent lavage et désinfection, soit 7S.
+505|Sécurité au travail
+506|Arrêtez la machine et vérifiez l'arrêt complet avant de nettoyer ou de retirer un objet coincé.
+507|Ne retirez jamais les protections de la machine.
+508|Un sol mouillé fait glisser, l'un des accidents les plus courants. Séchez tout de suite.
+509|Soulevez les charges genoux pliés, dos droit, charge près du corps.
+510|~ : presque-accident. À signaler même sans blessé.
+511|Choisissez un examen : cultures en général (耕種農業全般) ou élevage en général (畜産農業全般). Le manuel officiel de la Chambre nationale d'agriculture du Japon est gratuit en plusieurs langues. Vérifiez si la vôtre est disponible.
+512|Choix
+513|Cultures ou élevage
+514|Mode
+515|Ordinateur (CBT)
+516|Langue de l'examen
+517|Langue locale et japonais
+518|Japonais
+519|Un bon sol
+520|~ : les grains de terre s'agglomèrent, l'eau s'écoule bien et l'humidité reste.
+521|Le sol japonais est souvent acide à cause des fortes pluies. On utilise de la chaux (石灰, sekkai) pour augmenter le pH.
+522|Beaucoup de légumes aiment un pH d'environ 6,0 à 6,5. Myrtille et thé préfèrent un sol acide.
+523|~ : problème dû à la même culture répétée. Solution : la rotation des cultures.
+524|Engrais
+525|~ : croissance des feuilles et des tiges.
+526|~ : fleurs et fruits.
+527|~ : racines et résistance de la plante.
+528|<b>元肥</b> (motogoe) : engrais de fond avant plantation. <b>追肥</b> (tsuihi) : engrais ajouté pendant la croissance.
+529|Planter et entretenir
+530|Une graine a en général besoin de trois choses pour germer : eau, température adaptée et oxygène.
+531|~ : couverture du sol qui freine les mauvaises herbes, garde l'humidité et régule la température.
+532|~ : retirer une partie des plants pour garder le bon espace.
+533|~ : couper la pointe pour régler la croissance.
+534|~ : greffer, par exemple pour éviter les maladies du sol.
+535|Utiliser les pesticides en sécurité
+536|Suivez l'étiquette : cultures autorisées, dose, nombre d'applications et délai avant récolte.
+537|Calcul de dilution : <b>volume de solution ÷ facteur de dilution</b>. Pour 10 L à 1 000 fois, il faut 10 mL de produit.
+538|Portez masque, lunettes, gants et manches longues. Pulvérisez dos au vent et évitez les heures chaudes.
+539|Ne versez jamais un pesticide dans une bouteille de boisson. Rangez sous clé et notez chaque utilisation.
+540|Élevage
+541|Gestation : vache environ 280 jours, truie environ 114 jours. L'œuf de poule éclot en environ 21 jours.
+542|Le cycle des chaleurs de la vache et de la truie est d'environ 21 jours.
+543|La vache est un ruminant à quatre estomacs.
+544|Prévenir les maladies : désinfectez bottes et véhicules à l'entrée et limitez les visiteurs.
+545|Approchez la vache calmement, faites un bruit d'abord et ne restez pas juste derrière.
+546|Sécurité des machines
+547|L'accident mortel le plus fréquent est le renversement du tracteur. Utilisez un modèle à arceau de sécurité (安全フレーム) et mettez la ceinture.
+548|Coupez le moteur avant de faire le plein, de nettoyer ou de retirer un objet coincé.
+549|Pas de gants en tissu près des pièces en rotation.
+550|En été : prenez régulièrement de l'eau et du sel pour éviter le <b>熱中症</b> (coup de chaleur).
+551|Nous n'avons pas confirmé de source officielle le nombre de questions, la durée et la note de réussite de ce secteur. Consultez le guide de l'organisateur avant l'inscription.
+552|Jugement et pratique
+553|Contenu de la pratique
+554|Nettoyer un bâtiment
+555|Voir les détails
+556|Association organisatrice
+557|Ordre du travail
+558|De haut en bas, pour nettoyer aussi la poussière qui tombe.
+559|Du fond vers la sortie, pour ne pas remarcher sur le sol propre.
+560|Enlevez d'abord déchets et poussière sèche, puis passez la serpillière humide.
+561|Séparez les outils par zone. Le chiffon des toilettes ne va jamais au bureau ni en cuisine ; on distingue souvent par couleur.
+562|Choisir le détergent
+563|<b>中性</b> (neutre) : saleté légère du quotidien, sans danger pour la plupart des matériaux.
+564|<b>アルカリ性</b> (alcalin) : graisse et saleté tenace, enlève aussi la cire.
+565|<b>酸性</b> (acide) : calcaire et tartre d'urine dans les toilettes. Abîme le marbre et le métal.
+566|Diluez selon l'étiquette, testez dans un coin caché, puis rincez.
+567|Danger des mélanges chimiques
+568|~ : ne pas mélanger, danger.
+569|Un produit chloré mélangé à un acide dégage du chlore gazeux toxique, qui peut tuer.
+570|Aérez, portez des gants en caoutchouc et des lunettes.
+571|En cas de contact avec les yeux : rincez aussitôt et longtemps à l'eau courante, puis consultez.
+572|Sols, vitres et toilettes
+573|Placez le panneau <b>清掃中</b> (seisōchū) avant de passer la serpillière.
+574|Les sols souples comme le PVC sont cirés. Couche fine et égale, laissez sécher, puis une autre couche.
+575|Vitres : mouillez avec le produit, tirez à la raclette, puis essuyez les bords.
+576|Toilettes : placez le panneau, aérez, nettoyez du moins sale au plus sale, remettez papier et savon.
+577|Sécurité et attitude
+578|Escabeau : ouvrez complètement, verrouillez, ne montez pas sur la dernière marche.
+579|Monobrosse : vérifiez le câble, ne roulez pas dessus, débranchez par la fiche et non par le câble.
+580|Saluez les occupants et laissez-les passer.
+581|Ne jetez pas ce qui semble oublié. Remettez-le au responsable.
+582|Durée et note de réussite viennent de résumés de tiers. Voir le guide OTAFF et vérifiez si votre langue est proposée.
+583|Cours
+584|Hygiène, cuisine, service
+585|Âge pour l'examen
+586|17 ans ou plus
+587|Servir les clients
+588|Un client arrive : <b>いらっしゃいませ。何名様ですか</b> (irasshaimase, nan-mei-sama desu ka), « bienvenue, combien de personnes ? »
+589|Prendre la commande : <b>ご注文はお決まりですか</b> (go-chūmon wa okimari desu ka). Répétez toujours la commande.
+590|Accepter : <b>かしこまりました</b> (kashikomarimashita).
+591|Faire patienter : <b>少々お待ちください</b> (shōshō omachi kudasai).
+592|Le client part : <b>ありがとうございました</b> (arigatō gozaimashita).
+593|Gérer plaintes et allergies
+594|Plainte : excusez-vous d'abord (<b>申し訳ございません</b>), écoutez jusqu'au bout, puis appelez le responsable.
+595|Allergie : ne répondez jamais au hasard. Vérifiez en cuisine.
+596|Les principaux allergènes comprennent crevette, crabe, noix, blé, soba, œuf, lait et arachide. La liste officielle peut s'allonger.
+597|Une quantité infime peut tuer, donc les ustensiles doivent être séparés.
+598|Termes de cuisine
+599|<b>焼く</b> yaku (griller), <b>煮る</b> niru (mijoter), <b>蒸す</b> musu (vapeur), <b>揚げる</b> ageru (frire), <b>炒める</b> itameru (sauter), <b>茹でる</b> yuderu (bouillir).
+600|Coupes : <b>千切り</b> sengiri (fines lamelles), <b>みじん切り</b> mijingiri (haché), <b>輪切り</b> wagiri (rondelles).
+601|Une planche séparée pour la viande, le poisson et les légumes.
+602|Décongelez au réfrigérateur, pas à température ambiante.
+603|Hygiène en cuisine
+604|Suivez les trois principes : ne pas transférer, ne pas laisser se multiplier, éliminer.
+605|~ : premier entré, premier utilisé.
+606|Le cru en bas du réfrigérateur, le prêt à manger au-dessus, pour que rien ne coule dessus.
+607|Lavez-vous les mains après avoir touché viande crue, argent ou déchets, et après les toilettes.
+608|Sécurité en cuisine
+609|Feu d'huile : <b>jamais d'eau</b>. Coupez le feu si c'est sûr, puis utilisez l'extincteur.
+610|Brûlure : refroidissez aussitôt à l'eau courante.
+611|Ne laissez pas de couteau dans un évier rempli d'eau.
+612|Extincteur : retirez la goupille, visez la base du feu, serrez la poignée.
+613|Pouvez-vous accueillir un SSW dans le secteur {0} ?
+614|Travail officiel en SSW 1, secteur {0}.
+615|Photographiez votre 在留カード et notez la date d'expiration
+616|Prochain objectif de {0}
+617|{0} tâches sur {1} terminées
+618|Meilleur score {0} sur {1}
+619|Continuer le parcours
+620|Que signifie le panneau 「立入禁止」 ?
+621|Entrée interdite
+622|Interdit de fumer
+623|Sortie de secours
+624|立入 = entrer, 禁止 = interdit.
+625|Vous partez avant vos collègues. Que dites-vous ?
+626|Osaki ni shitsurei shimasu : excusez-moi, je pars avant vous.
+627|Vous cassez un outil par accident. Première action ?
+628|Prévenir aussitôt le supérieur
+629|Réparer en cachette
+630|Attendre qu'on demande
+631|C'est le hōkoku. Un problème se signale au plus vite pour ne pas grossir.
+632|Quel numéro appelle l'ambulance au Japon ?
+633|119 pour ambulance et pompiers, 110 pour la police.
+634|で marque le lieu où se passe l'activité.
+635|Que signifie 「触らないでください」 ?
+636|Ne touchez pas
+637|Vous pouvez toucher
+638|Il faut toucher
+639|La forme 〜ないでください est une interdiction polie.
+640|La partie du corps qui fait mal prend が.
+641|〜てから signifie : faire A d'abord, puis B.
+642|Que signifie 「天地無用」 sur un carton ?
+643|Ne pas retourner
+644|Peut être retourné
+645|Craint l'eau
+646|Piège classique : 無用 signifie ici une interdiction.
+647|Un carton de 50 × 40 × 30 cm. Quel est le volume ?
+652|8 cartons par couche, 5 couches, 12 kg par carton. Poids total ?
+656|8 × 5 = 40 cartons, 40 × 12 = 480 kg.
+657|Pour conduire un chariot de 1,5 tonne, il vous faut ?
+658|Le permis de votre pays
+659|1 tonne ou plus demande le ginō kōshū au Japon.
+660|Le chariot indique 最大荷重 900 kg. Formation minimale ?
+661|Aucune formation
+662|Moins de 1 tonne : tokubetsu kyōiku suffit. Le critère est la charge maximale du chariot.
+663|Au 検品, il manque 2 pièces par rapport au document. Vous ?
+664|Prévenez le responsable
+665|Changez le chiffre du document
+666|Continuez
+667|L'écart doit être noté et signalé avant le rangement.
+668|Comment s'appelle l'empilage où chaque couche tourne de 90 degrés ?
+669|Le kōgo retsuzumi est plus stable que le bōzumi.
+670|La charge du chariot est haute et bloque la vue. Comment rouler ?
+671|En marche arrière
+672|En avant, plus vite
+673|En avant, fourches levées
+674|La vue doit être dégagée et la charge basse.
+675|Prélever le total de toutes les commandes puis répartir par destination s'appelle ?
+676|Comme semer des graines (種まき) vers chaque destination.
+677|L'usager est paralysé du côté gauche. Pour l'habiller, on commence par ?
+678|Le bras gauche
+679|Le bras droit
+680|Les deux bras ensemble
+681|Dakken chakkan : déshabiller côté fort, habiller côté faible.
+682|Un usager paralysé à droite va passer au fauteuil. Où le placer ?
+683|À gauche de l'usager
+684|À droite de l'usager
+685|Derrière le lit
+686|Le fauteuil est côté fort pour que l'usager s'appuie avec sa propre force.
+687|Position sûre pour manger et éviter le goen ?
+688|Assis droit, menton légèrement baissé
+689|Allongé sur le dos
+690|Tête en arrière
+691|Le menton baissé dirige les aliments vers l'œsophage, pas vers les voies respiratoires.
+692|Un usager atteint de démence dit « je veux rentrer » alors qu'il est chez lui. Meilleure réponse ?
+693|Accueillir l'émotion et demander calmement
+694|Insister qu'il a tort
+695|L'ignorer
+696|Discuter augmente l'angoisse. Écoutez d'abord, puis réorientez doucement.
+697|L'usager boutonne sa chemise seul, mais lentement. Vous devez ?
+698|Attendre et aider seulement si nécessaire
+699|Tout boutonner pour aller vite
+700|Changer pour un vêtement sans boutons
+701|C'est le jiritsu shien, soutenir l'autonomie.
+702|Monter l'escalier avec une canne, quel ordre ?
+703|Canne, jambe forte, jambe faible
+704|Canne, jambe faible, jambe forte
+705|Jambe faible, canne, jambe forte
+706|Monter commence par la jambe forte, descendre par la faible.
+707|Où le jokusō apparaît-il souvent en position sur le dos ?
+708|Coccyx
+709|Ventre
+710|Devant du genou
+711|Les zones osseuses sous pression sont les plus à risque.
+712|Vous voyez une rougeur anormale sur la peau d'un usager. Que faire ?
+713|Prévenir l'infirmière ou le supérieur
+714|Mettre une pommade soi-même
+715|Attendre demain
+716|Soigner n'est pas le rôle de l'aide kaigo. Observez, puis signalez.
+717|Norme générale de température à cœur et de durée de cuisson ?
+718|75 °C pendant 1 minute ou plus
+719|50 °C pendant 1 minute
+720|60 °C pendant 10 secondes
+721|Pour le norovirus : 85 à 90 °C pendant 90 secondes ou plus.
+722|Un cheveu tombe dans le produit. Quel type de danger ?
+723|Physique
+724|Biologique
+725|Chimique
+726|Cheveux, métal et verre sont des dangers physiques.
+727|Vous avez une plaie à la main. Que devez-vous faire ?
+728|Prévenir avant de commencer
+729|Travailler comme d'habitude
+730|Mettre juste une bague
+731|Une plaie peut porter Staphylococcus aureus, dont la toxine résiste à la chaleur.
+732|Désinfectant efficace contre le norovirus ?
+733|Hypochlorite de sodium (chlore)
+734|Eau froide
+735|Alcool seul
+736|Le norovirus résiste assez bien à l'alcool.
+737|Que signifie 「消費期限」 ?
+738|Date limite de consommation, pour la sécurité
+739|Meilleur avant, pour la qualité
+740|Date de fabrication
+741|賞味期限 concerne la qualité ; 消費期限 la sécurité.
+742|Un objet est coincé dans la machine. Première étape ?
+743|Arrêter la machine
+744|Le retirer vite à la main
+745|Le pousser avec un bâton, machine en marche
+746|Vérifiez l'arrêt complet avant de toucher.
+747|Qu'est-ce qu'un CCP dans le HACCP ?
+748|Un point critique de contrôle
+749|Un registre d'hygiène personnelle
+750|Une méthode d'emballage
+751|Étape à maîtriser pour éliminer le danger ou le réduire à un niveau sûr.
+752|Que signifie 整頓 (seiton) ?
+753|Ranger pour trouver facilement
+754|Jeter l'inutile
+755|Laver le sol
+756|Trier et jeter l'inutile, c'est 整理 (seiri).
+757|Quel élément de l'engrais fait surtout pousser les feuilles ?
+758|Azote
+759|Phosphate
+760|Potassium
+761|N pour feuilles et tiges, P pour fleurs et fruits, K pour racines.
+762|Combien de produit pour 10 L de solution diluée 1 000 fois ?
+766|10 000 mL ÷ 1 000 = 10 mL.
+767|Le sol est trop acide. Qu'ajouter ?
+768|Chaux
+769|Sel
+770|Pesticide
+771|La chaux (石灰) augmente le pH du sol.
+772|Comment s'appelle le problème dû à la même culture répétée ?
+773|Rensaku shōgai. Prévention : rotation des cultures.
+774|Combien de temps dure la gestation d'une vache ?
+775|280 jours
+776|114 jours
+777|21 jours
+778|114 jours pour la truie ; 21 jours pour l'œuf de poule.
+779|À quoi sert le マルチ (paillage) ?
+780|Freiner les mauvaises herbes et garder l'humidité
+781|Chasser les oiseaux
+782|Ajouter de l'azote
+783|Le paillage aide aussi à réguler la température du sol.
+784|Bonne direction pour pulvériser un pesticide ?
+785|Vent venant de votre dos
+786|Face au vent
+787|N'importe laquelle
+788|Pour que le produit ne revienne pas sur vous.
+789|Qu'est-ce que 追肥 (tsuihi) ?
+790|Engrais ajouté pendant la croissance
+791|Engrais de fond avant plantation
+792|Terre de rizière
+793|L'engrais de fond s'appelle 元肥 (motogoe).
+794|Détergent pour le tartre d'urine aux toilettes ?
+795|Acide
+796|Alcalin
+797|Neutre
+798|L'acide dissout le tartre minéral.
+799|Un produit chloré ne doit jamais être mélangé à ?
+800|Un produit acide
+801|De l'eau
+802|Un chiffon
+803|Le mélange dégage du chlore gazeux toxique.
+804|Bon ordre pour nettoyer une pièce ?
+805|De haut en bas
+806|De bas en haut
+807|Le sol d'abord, puis les étagères
+808|La poussière tombe, donc le sol en dernier.
+809|Avant de laver le hall, quel panneau placer ?
+810|Seisōchū : nettoyage en cours, pour éviter les glissades.
+811|Détergent pour une tache d'huile ?
+812|Eau seule
+813|L'alcalin décompose huile et graisse.
+814|Un objet ressemblant à un déchet est sur le bureau. Vous ?
+815|Demandez ou signalez d'abord
+816|Le jetez
+817|L'emportez chez vous
+818|C'est peut-être important pour un occupant.
+819|Que ne doit pas toucher un sol en marbre ?
+820|Détergent acide
+821|Détergent neutre
+822|Eau propre
+823|L'acide ronge le marbre.
+824|L'huile de la poêle prend feu. Qu'est-ce qui est interdit ?
+825|Verser de l'eau
+826|Éteindre le feu de cuisson
+827|Utiliser l'extincteur
+828|L'eau fait gicler l'huile et grandir le feu.
+829|Un client demande s'il y a des noix et vous n'êtes pas sûr. Vous ?
+830|Vérifiez en cuisine
+831|Répondez « sans doute pas »
+832|Proposez de goûter
+833|Une allergie peut tuer ; ne devinez jamais.
+834|Formule polie pour accepter une commande ?
+835|Kashikomarimashita : bien, c'est noté.
+836|Quel aliment va tout en bas du réfrigérateur ?
+837|Viande crue
+838|Salade prête à manger
+839|Gâteau
+840|Pour que rien ne coule sur les plats prêts.
+841|Que signifie 「揚げる」 ?
+842|Frire dans l'huile
+843|Cuire à la vapeur
+844|Griller
+845|Tempura et karaage se font par ageru.
+846|Qu'est-ce que le FIFO (先入先出) ?
+847|Premier entré, premier utilisé
+848|Le plus récent d'abord
+849|Le plus grand d'abord
+850|Pour qu'aucun ingrédient ne dépasse sa date.
+851|Façon sûre de décongeler la viande ?
+852|Au réfrigérateur
+853|Sur la table toute la nuit
+854|Au soleil
+855|À température ambiante, les bactéries se multiplient vite.
+856|Réussir l'examen SSW : {0}
+857|Terminer le <a href="#{1}">cours {0}</a> et le manuel officiel
+858|Obtenir la note maximale au quiz {0}
+859|Prochain objectif, étape {0}
+860|De maintenant à {0}
+861|{0} à {1}
+862|Maintenant
+864|Changez le mois si la date exacte change, toutes les dates ci-dessous suivront. Certaines étapes se déroulent en même temps.
+865|Rassembler vos informations
+866|Résultat :
+867|Vous connaissez les dates exactes et tous les documents sont en ordre.
+868|Demandez à la kumiai la date exacte de fin de stage, puis choisissez le mois ci-dessus
+869|Rangez certificats et résultats dans un dossier
+870|Vérifiez qu'impôts, retraite et assurance sont à jour
+871|Si tout ne se passe pas comme prévu
+872|En cas de retard de paiement, demandez à la mairie un paiement échelonné. N'attendez pas le changement de statut.
+873|Parler à l'entreprise et à la kumiai
+874|La date de l'examen 3級 et le plan après le stage sont clairs.
+875|Kumiai : demandez la date de l'examen 3級 et les règles après le stage
+876|Kumiai : demandez l'effet du nouveau système d'avril 2027 sur votre stage
+877|Phrases utiles
+878|À la kumiai
+879|Quand a lieu mon examen 3級 ?
+880|Après mon stage, je voudrais passer au SSW au Japon. Puis-je vous demander conseil ?
+881|Attention
+882|Si on vous demande le secteur visé, répondez honnêtement. Ne dites pas que vous voulez partir en cours de route et ne signez rien que vous ne comprenez pas.
+883|Si l'entreprise ou la kumiai refuse d'aider, demandez directement à l'Immigration. En cas de problème grave, contactez l'OTIT.
+885|Preuve de réussite à l'examen de compétences du secteur visé.
+886|Vérifiez dates, langue et conditions sur le site de l'organisateur
+889|Inscrivez-vous, avec un premier essai au début de cette période
+890|Réussir l'examen
+891|En cas d'échec, repassez dès que les règles le permettent. Plan B : SSW 1 dans le secteur de votre stage, si le type de travail correspond.
+892|Réussir l'examen 3級 et terminer le stage
+893|技能実習2号 bien terminé, donc dispensé de l'examen de japonais.
+894|Demandez à l'entreprise des exercices et de la pratique pour le 3級
+895|Réussir l'épreuve pratique 3級 à la date de la kumiai
+896|Demandez copie des certificats et de l'attestation de fin de stage
+897|Passez le JFT-Basic ou le N4 en secours
+898|Réussir l'examen de japonais du kaigo
+899|À l'entreprise
+900|Pouvez-vous m'aider à préparer l'examen 3級 ?
+901|En cas d'échec au 3級, demandez à la kumiai le rattrapage et le 評価調書.
+902|Trouver un emploi
+903|Contrat de travail avec une entreprise qui peut accueillir des SSW.
+904|Rédigez un 履歴書 avec tous vos certificats et votre expérience
+905|Cherchez via Hello Work, agence agréée et candidature directe
+906|Vérifiez que l'entreprise peut accueillir des SSW dans ce secteur
+907|Passez des entretiens, de préférence dans plusieurs entreprises
+908|Comparez salaire, retenues, heures supplémentaires, logement et nuit
+909|Signez le contrat une fois les conditions d'examen remplies
+910|Contrat sûr en main, dites à l'entreprise et à la kumiai que vous ne continuez pas
+911|À la nouvelle entreprise
+913|Est-ce une embauche directe par l'entreprise ?
+914|Les agences au Japon ne peuvent en principe pas faire payer le candidat. Si on demande de l'argent pour une « place garantie », partez.
+915|Si vous ne trouvez pas, élargissez à d'autres préfectures et à plusieurs agences.
+916|Passer au SSW 1
+917|Nouvelle autorisation au nom de votre nouvelle entreprise.
+918|Demandez à la nouvelle entreprise de préparer sa partie du dossier
+919|Préparez passeport, carte de résidence, photo et preuve de réussite
+920|Demandez 課税証明書 et 納税証明書 à la mairie
+921|Passez la visite médicale (健康診断)
+922|Déposez à l'Immigration avant l'expiration de votre statut
+923|Préparez les frais, par exemple ¥33 000 pour 1 an au guichet
+924|S'il manque des documents près de l'échéance, demandez à l'Immigration le 特定活動（6月・就労可）.
+925|Commencer le travail
+927|Nouvelle autorisation en main avant le premier jour
+928|Mettez à jour adresse et assurance à la mairie
+929|Partez en bons termes et demandez les derniers documents, dont le 源泉徴収票
+930|Premier jour de travail
+931|Sans autorisation, pas de travail, même avec un contrat signé.
+932|Le parcours de {0} vers le SSW
+933|Connecté en tant que {0}.
+934|Terminez une tâche, cochez-la, puis passez à l'objectif suivant.
+935|Habite à
+936|Modifier mes informations
+937|Mon parcours
+938|Écrire une nouvelle question
+939|Question
+940|Exemple : quels documents demander à la kumiai ?
+941|Enregistrer la question
+942|Tout copier
+943|Vos données
+944|Se déconnecter
+945|Supprimer mon compte et toutes mes données
+952|Trouvez et étudiez le manuel officiel de ce secteur
+1003|{0} est un secteur nouveau depuis janvier 2026. Vérifiez que l'examen et l'embauche ont commencé.
+1004|Entreprise : demandez l'accord et un congé pour la formation de chariot
+1005|Entreprise : demandez une aide pour le coût de la formation
+1006|Je voudrais obtenir le certificat de chariot élévateur. Puis-je avoir un congé pour la formation ?
+1007|Obtenir le certificat de chariot élévateur
+1008|技能講習修了証 pour 1 tonne ou plus en main.
+1009|Appelez le centre le plus proche : vérifiez qu'il accepte les étrangers
+1010|Choisissez une date selon vos congés, inscrivez-vous et payez
+1011|Suivez la formation : 5 jours, ou 4 jours avec un permis auto japonais
+1012|Réussissez l'examen final et gardez le certificat
+1013|Si c'est complet, faites-la après l'examen ou après l'embauche. Ce n'est pas exigé pour le SSW entrepôt.
+1015|Demandez à ClassNK : possible avec mon statut actuel, et quand a lieu l'examen sur ordinateur
+1018|Vérifiez que l'entreprise peut accueillir des SSW dans ce secteur et embaucher directement
+1024|技能実習2号 bien terminé, donc dispensé des examens de compétences et de japonais.
+1025|Diplôme
+1026|Confirmez la date visée, puis choisissez le mois ci-dessus
+1027|Vérifier que votre statut peut changer
+1028|Rien qui puisse entraîner un refus.
+1029|Demandez à l'Immigration (0570-013904) si votre statut peut passer au SSW 1
+1030|Vérifiez que le petit boulot ne dépasse pas 28 heures par semaine
+1031|Soyez assidu et demandez à l'école attestation de présence et notes
+1032|Si le cas est complexe, consultez un 行政書士 (conseiller agréé).
+1033|En cas d'échec, repassez dès que les règles le permettent.
+1034|Réussir l'examen de japonais
+1035|JFT-Basic 200 points ou JLPT N4.
+1036|Étudiez le <a>japonais du travail</a> et le <a>vocabulaire</a>
+1037|Réussir le JFT-Basic ou le JLPT N4
+1038|Le JFT-Basic a lieu plus souvent que le JLPT, il est plus facile à repasser.
+1039|Mois visé pour le nouvel emploi
+1040|Vérifier le contrat actuel
+1041|Vous connaissez les règles de démission et le temps restant en SSW 1.
+1042|Lisez les règles de démission dans le contrat
+1043|Calculez le temps restant en SSW 1, 5 ans au total maximum
+1044|Ne démissionnez pas avant le nouveau contrat et ne commencez pas ailleurs avant l'autorisation.
+1045|Si vous avez déjà quitté, prévenez l'Immigration dans les 14 jours et cherchez vite une entreprise.
+1046|Contrat sûr en main, prévenez l'entreprise actuelle selon le contrat
+1047|Changer l'autorisation vers la nouvelle entreprise
+1048|Expiration du statut de résidence
+1049|Vérifiez que votre travail actuel correspond à l'autorisation
+1050|Relisez le cours, puis réessayez.
+1051|À revoir
+1052|Refaire le quiz
+1053|Lire le cours
+1054|Presque. Revoyez les chapitres des questions ratées.
+1055|Daruma aux deux yeux peints, signe que l'objectif est atteint
+1056|Bravo, vous maîtrisez cette partie.
+1057|Juste.
+1058|Question suivante
+1059|Pas tout à fait.
+1060|Supprimer la question {0}
+1061|Supprimer
+1062|Enregistrer les changements
+1063|Annuler
+1064|Menu
+1065|Accueil
+1066|Statut
+1067|Vocabulaire
+1068|Quiz
+1069|Mon parcours
+1070|Ce contenu est un résumé pour l'étude, pas un manuel officiel, et les questions du quiz sont les nôtres, pas celles du vrai examen. Les règles sont résumées en décembre 2026 et peuvent changer. Vérifiez toujours auprès de <a>l'Immigration japonaise</a>, du <a>JFT-Basic</a>, de <a>Prometric</a> et de l'organisateur de votre secteur.
+1071|Cette traduction n'a pas encore été vérifiée par un locuteur natif. En cas de doute, comparez avec le texte officiel japonais.
+1072|À faire tout de suite
+1073|Ce mois-ci
+1074|Toutes les étapes sont terminées. Félicitations !
+1075|Toutes les étapes sont terminées
+1076|Terminé
+1077|Apprendre le SSW
+1078|Vraiment ? Appuyez encore pour supprimer
+1079|Le texte est incomplet. Copiez tout à nouveau.
+1080|Copié.
+1081|Copie impossible. Sélectionnez le texte et copiez-le vous-même.
+1082|Question supprimée.
+1083|Enregistré.
+1084|Non enregistré. Vérifiez la connexion et réessayez.
+1085|Question ajoutée.
+1086|Enregistrement impossible. Réessayez.
+1087|Enregistrement…
+1088|Pas de connexion. Ne fermez pas encore cette page.
+1089|Le navigateur a bloqué la fenêtre Google. Autorisez les pop-ups pour ce site et réessayez.
+1090|Pas de connexion. Réessayez.
+1091|L'adresse de ce site n'est pas encore enregistrée dans Firebase.
+1092|Échec. Si vous avez ouvert ce lien dans LINE, Instagram ou Facebook, ouvrez-le dans Safari ou Chrome.
+1093|Contenu

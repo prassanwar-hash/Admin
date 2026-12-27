@@ -219,7 +219,7 @@ const MODULES = [
  ['Ada barang mirip sampah di atas meja. Kamu?','Tanya atau lapor dulu','Langsung buang','Bawa pulang','Bisa jadi barang penting milik penghuni.'],
  ['Lantai marmer tidak boleh terkena?','Deterjen asam','Deterjen netral','Air bersih','Asam mengikis marmer.']]},
 {id:'restoran',n:'Restoran',j:'外食業',d:'Kebersihan dapur, memasak, dan melayani tamu.',warn:1,
- exam:[['Materi','Higiene, masak, layanan'],['Waktu','80 menit'],['Lulus','65%'],['Usia ujian','17 tahun ke atas']],
+ exam:[['Isi ujian','Higiene, masak, layanan'],['Waktu','80 menit'],['Lulus','65%'],['Usia ujian','17 tahun ke atas']],
  note:'Waktu dan batas lulus berasal dari ringkasan pihak ketiga. Cek panduan OTAFF; versi bahasa Indonesianya tersedia.',
  l:[
  ['Melayani tamu',['Tamu datang: <b>いらっしゃいませ。何名様ですか</b> (irasshaimase, nan-mei-sama desu ka), “selamat datang, untuk berapa orang?”','Mencatat pesanan: <b>ご注文はお決まりですか</b> (go-chūmon wa okimari desu ka). Selalu ulangi pesanan.','Menerima: <b>かしこまりました</b> (kashikomarimashita).','Meminta tunggu: <b>少々お待ちください</b> (shōshō omachi kudasai).','Tamu pulang: <b>ありがとうございました</b> (arigatō gozaimashita).']],

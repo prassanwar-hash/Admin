@@ -1,0 +1,1015 @@
+0|Learn SSW from zero to exam-ready
+1|For people already living in Japan: lessons by field, vocabulary, quizzes, and a personal roadmap in your own language.
+2|One moment, opening your account.
+3|Shonan beach with Mount Fuji, a passing train, and a logistics warehouse
+4|What we store
+5|From Google: account name, email address, and profile photo, used for signing in.
+6|From you: nickname, status, field, target month, city, ticked tasks, questions, and quiz scores.
+7|Other users cannot see your data. The site owner can technically open the database.
+8|You can delete your account and all its data at any time on the My path page.
+9|Your data could not be opened. Check your internet connection.
+10|Try again
+11|This site is not connected to Firebase yet. Fill in konfig.js first.
+12|{0} chapters, {1} words, {2} questions
+13|Closed to new applicants.
+14|For people already living in Japan: how to change status to Tokutei Ginou, lessons by field, vocabulary, and quizzes in your own language.
+15|Start learning
+16|How to change status
+17|Build your own roadmap to SSW
+18|Enter your status and goal to get a schedule and a checklist you can tick off.
+19|Enter my details
+20|Choose a lesson
+21|Japanese for work
+22|Basics used in every field: greetings, reporting, signs, and emergencies.
+23|Warehouse logistics
+24|Flow of goods, picking, stacking pallets, calculations, and forklift safety.
+25|Kaigo (elderly care)
+26|Care principles, the ageing body and mind, communication, and daily support.
+27|Food manufacturing
+28|Food hygiene, HACCP, and safety in food factories.
+29|Agriculture and livestock
+30|Soil, fertiliser, pesticides, livestock, and farm machinery safety.
+31|Building cleaning
+32|Types of detergent, order of work, tools, and safety when cleaning buildings.
+33|Restaurant
+34|Kitchen hygiene, cooking, and serving customers.
+35|The restaurant field is closed to newcomers
+36|Since 13 April 2026, changes of status to SSW 1 restaurant are generally not approved because the quota of 50,000 people is almost full. People who already hold SSW 1 restaurant can still change jobs within the field and extend their stay. As of December 2026 there is no date for reopening. See the <a>Japan Immigration announcement</a>.
+37|SSW 1 and SSW 2
+39|Total stay is generally limited to 5 years.
+40|You generally cannot bring your family.
+41|You must pass a skills test and a Japanese test. Technical interns who completed 技能実習2号 and meet the conditions can be exempt.
+42|You receive mandatory support from your company or a registered support organisation.
+44|No limit on total stay as long as your permission is renewed.
+45|You can bring your spouse and children if you meet the conditions.
+46|Requires a higher-level exam and work experience.
+47|Not every field has SSW 2. Kaigo, for example, uses its own care worker visa.
+48|Changing status to SSW from inside Japan
+49|You do not need to go home or get a COE. You apply for <b>在留資格変更許可申請</b> (permission to change status of residence) at Japan Immigration.
+50|Start from your current status
+51|Student (留学)
+52|You must pass the skills and Japanese tests.
+53|Working part-time more than 28 hours a week can get your application refused.
+54|Poor attendance or grades, or leaving school, are also considered.
+55|Technical intern (技能実習)
+56|Completed 技能実習2号 well and staying in a related field: exempt from both tests.
+57|Moving to another field: you still need that field's skills test.
+58|Generally finish your programme first. Running away from your training workplace seriously harms your application.
+59|Already SSW 1 and changing jobs
+60|A new company means applying for a change of status again, even in the same field.
+61|Do not start at the new workplace before permission is granted.
+62|Different field: pass that field's skills test first.
+63|Notify Immigration within 14 days after your old contract ends and after your new contract is made.
+64|Other status, such as family (家族滞在)
+65|You can take the exams in Japan if you have a valid status of residence and are old enough.
+66|Passing the exams does not guarantee approval.
+67|Ask Immigration or a 行政書士 (licensed immigration consultant) if your case is unusual.
+68|Five steps
+69|Pass the exams
+70|JFT-Basic with 200 points or more, or JLPT N4, plus your field's skills test. You can take the test from age 17 and work from age 18.
+71|Get a job contract
+72|Through Hello Work (free), direct applications, or a licensed agency. Make sure the company can really accept SSW workers in that field.
+73|Prepare documents
+74|The company usually has the most to prepare. Start long before your status expires.
+75|Apply to Immigration
+76|At the immigration office for your address, or online. Apply before your residence card expires.
+77|Pay, collect your card, start work
+78|Your status and company name are recorded in the new permission. Only then can you start working as SSW.
+79|Documents and the 6-month bridge
+80|Usually prepared by you
+81|Application form, photo, passport, and residence card (在留カード).
+82|Proof of passing the exams or of completing your training.
+83|Health check results (健康診断).
+84|Residence tax: 課税証明書 and 納税証明書 from city hall, plus 源泉徴収票 from your workplace.
+85|Proof of pension and health insurance payments.
+86|The exact list depends on your status and company. Pay any overdue tax, pension, and insurance before applying. See the <a>official Immigration list</a>.
+87|If your documents are not complete
+88|There is <b>特定活動（6月・就労可）</b>: you can work at your future company while completing the documents.
+89|Valid for 6 months. It can be extended only once, with a strong reason.
+90|Changing companies during this period is generally not possible.
+91|The time counts towards the 5-year SSW 1 limit.
+92|Details on the <a>Immigration page</a>.
+93|Fees went up on 1 October 2026
+94|It used to be 6,000 yen. Now it depends on the length of stay granted, for both changes of status and extensions.
+95|Length of stay
+96|At the counter
+97|Online
+98|Up to 3 months
+99|More than 3, up to 6 months
+100|More than 6 months, less than 1 year
+101|1 year
+102|More than 1, less than 3 years
+103|3 years, less than 5 years
+104|5 years or more
+105|Online payments add a fee of a few hundred yen. These figures come from several immigration consultants; confirm with Immigration before paying.
+106|19 SSW 1 fields
+107|The three fields marked new were added in January 2026. The warehouse logistics exam opened in October 2026, and hiring is expected to begin around April 2027.
+108|Elderly care (kaigo)
+109|Industrial product manufacturing
+110|Construction
+111|Shipbuilding
+112|Car maintenance
+113|Aviation
+114|Accommodation
+115|Road transport (driver)
+116|Railway
+117|Agriculture
+118|Fishery
+119|closed
+120|Forestry
+121|Wood industry
+122|Linen supply
+123|new
+124|Resource recycling
+125|Protect yourself
+126|Your rights
+127|Pay equal to or higher than a Japanese person doing the same work.
+128|You keep your own passport and residence card.
+129|A contract and explanations in a language you understand.
+130|You may change jobs by following the procedure.
+131|Warning signs
+132|An agent promises that permission is certain.
+133|You are told to start work before permission is granted. That is illegal work, and you are held responsible too.
+134|You are offered a fake exam certificate or residence card.
+135|You are asked for money without a written breakdown.
+136|Where to ask
+137|Immigration information centre: <b>0570-013904</b> (weekdays).
+138|Japan Immigration: <a>SSW page</a>.
+139|Your country's embassy or consulate in Japan, for passports and registration.
+140|Lessons
+141|Start with Japanese for work, then move on to the field you want.
+142|Card {0} of {1}
+143|Vocabulary cards
+144|Choose a field
+145|Tap to see the meaning
+146|Previous
+147|Next
+148|Shuffle
+149|Find a word
+150|Type a meaning, romaji, or Japanese
+151|danger
+152|caution, attention
+153|prohibited
+154|no entry
+155|no open flames
+156|emergency exit
+157|out of order
+158|watch your step
+159|watch your head
+160|report
+161|informing others
+162|consultation
+163|overtime
+164|break
+165|salary
+166|being late
+167|evacuation site
+168|warehouse
+169|goods, cargo
+170|goods entering the warehouse
+171|goods leaving the warehouse
+172|inspection of goods
+173|storage
+174|stock
+175|shelf, rack
+176|stocktaking
+177|packing
+178|slip, delivery document
+179|quantity
+180|loading and unloading
+181|to load, to stack
+182|to unload
+183|trolley
+184|collapse of cargo
+185|do not turn upside down
+186|damage, breakage
+187|safety shoes
+188|nursing care
+189|service user
+190|wheelchair
+191|walking stick
+192|transfer (bed to chair)
+193|bathing
+194|toileting
+195|changing clothes
+196|help with eating
+197|body temperature
+198|blood pressure
+199|pulse
+200|dementia
+201|paralysis
+202|pressure sore
+203|aspiration into the airway
+204|fall
+205|dehydration
+206|hygiene
+207|food poisoning
+208|hand washing
+209|disinfection
+210|killing germs
+211|heating
+212|chilled storage
+213|freezing
+214|foreign object contamination
+215|raw materials
+216|best before (quality)
+217|use by (safety)
+218|gloves
+219|metal detector
+220|washing, cleaning
+221|sorting
+222|setting in order
+223|field
+224|rice paddy
+225|soil
+226|fertiliser
+227|pesticide
+228|seed
+229|seedling
+230|harvest
+231|weeds
+232|insect pest
+233|watering
+234|greenhouse
+235|cattle
+236|pig
+237|chicken
+238|feed
+239|milking
+240|heatstroke
+241|cleaning
+242|cleaning in progress
+243|floor
+244|window
+245|detergent
+246|neutral
+247|acidic
+248|cleaning cloth
+249|vacuum cleaner
+250|stepladder
+251|dirt
+252|limescale
+253|ventilation
+254|burnable waste
+255|lost property
+256|slippery
+257|order
+258|customer
+259|payment
+260|reservation
+261|full
+262|kitchen
+263|kitchen knife
+264|cutting board
+265|to grill, to roast
+266|to simmer in seasoning
+267|to deep-fry
+268|to stir-fry
+269|to steam
+270|fine strips
+271|washing dishes
+272|non-smoking
+273|meal ticket
+274|Question {0} of {1}, {2} correct
+275|Practice quiz
+276|Get 80% or more and the daruma's second eye is filled in.
+277|A daruma with one eye, waiting for the goal to be reached
+278|「電源を切ってから、掃除します」. Which is done first?
+279|Cleaning
+280|Turning off the power
+281|Both at the same time
+282|Build your roadmap to SSW
+283|Fill this in to get a schedule, a task list, and Japanese phrases that match your situation.
+284|Nickname
+285|Current status
+286|Already SSW 1
+287|Other status
+288|Current field of work
+289|None or other
+290|Target SSW field
+291|Training ends
+292|City (optional)
+293|Build my roadmap
+294|This data is saved in your account and can be opened on other devices after signing in. Other users cannot see it. The site owner can technically open the database.
+295|Do not enter your residence card or passport number.
+296|Move data from the old version
+297|Paste your data text here. Your current data will be replaced.
+298|Use this data
+299|Vocabulary: {0}
+300|JFT-Basic has four parts: script and vocabulary, conversation and expression, listening, and reading. Everything is on a computer, with no speaking test and no essay. The number of questions and time above are for JFT-Basic.
+301|Test
+302|JFT-Basic or JLPT N4
+303|Questions
+304|about 50
+305|Time
+306|60 minutes
+307|JFT pass mark
+308|200 points
+309|Greetings that should be automatic
+310|~: used when you arrive at work. Many workplaces use it even when the shift starts in the afternoon.
+311|~: a greeting to colleagues during and after work.
+312|~: said when you leave before others.
+313|~: when asking for help, starting work, or meeting someone.
+314|Hō-ren-sō: report, inform, consult
+315|~: report results or problems to your supervisor. Bad news is reported first.
+316|~: pass information to the people concerned, for example that you will be late.
+317|~: when unsure, ask before deciding on your own.
+318|A safe phrase when you do not understand: <b>すみません、もう一度お願いします</b> (sumimasen, mō ichido onegai shimasu), “sorry, once more please”.
+319|Instruction patterns at work
+320|~: please do. 手を洗ってください = please wash your hands.
+321|~: do not do. 触らないでください = please do not touch.
+322|~: may I? 休んでもいいですか = may I take a break?
+323|~: must. ヘルメットをかぶらなければなりません = you must wear a helmet.
+324|~: sequence. 電源を切ってから、掃除します = turn off the power first, then clean.
+325|Particles that are often mixed up
+326|~ for time and destination: 8時に会社に行きます = go to the company at 8.
+327|~ for place of activity and tools: 工場で働きます = work at a factory.
+328|~ for the object: 薬を飲みます = take medicine.
+329|~ with liking, ability, pain: 頭が痛いです = my head hurts.
+330|Emergencies
+331|Call <b>119</b> for an ambulance or fire, <b>110</b> for the police.
+332|<b>火事です</b> (kaji desu) = there is a fire. <b>救急です</b> (kyūkyū desu) = medical emergency.
+333|~ = please help me.
+334|In an earthquake: protect your head, move away from shelves and glass, wait until the shaking stops, then follow staff to the evacuation site (避難所, hinanjo).
+335|Take the quiz
+336|Study with cards
+337|You must pass both parts. Questions are multiple choice in Japanese with furigana, and the practical part uses pictures, not real equipment. The lessons below follow the official scope but are a general summary. To prepare, use the <a>official textbook (PDF, Japanese)</a> and check dates at <a>ClassNK</a>.
+338|How to get a forklift licence
+339|Theory
+340|30 questions, 40 minutes
+341|Theory pass mark
+342|18 correct
+343|Practical
+344|20 questions, 40 minutes
+345|Practical pass mark
+346|12 correct
+347|Flow of goods in the warehouse
+348|~: goods arrive and are brought into the warehouse.
+349|~: check type, quantity, and condition against the documents.
+350|~: store in the assigned location.
+351|~: collect goods according to the order list.
+352|~: label, assemble sets, and pack (梱包, konpō).
+353|~: take goods out and ship them.
+354|Picking and locations
+355|~: shelf address, for example A-03-2 for aisle, rack, and level. The code differs between warehouses.
+356|~: pick goods order by order. Good for many product types and small orders.
+357|~: collect the total for all orders first, then divide by destination.
+358|~: what comes in first goes out first.
+359|~: count the real stock and compare it with the data. If it differs, report it; never change the number yourself.
+360|Stacking on a pallet
+361|Heavy items at the bottom, light items on top. Do not go past the pallet's edge.
+362|~: every layer faces the same way. Easy, but collapses easily.
+363|~: each layer is turned 90 degrees, so it is more stable.
+364|~: laid like bricks, locking together.
+365|Wrap with stretch film so it does not collapse (<b>荷崩れ</b>, nikuzure).
+366|Marks on boxes (ケアマーク)
+367|~: do not turn upside down. Often mistaken for “may be turned over”.
+368|~: fragile goods.
+369|~: keep dry, shown with an umbrella.
+370|~: handle with care.
+371|~: do not stack anything on top.
+372|Calculations to practise
+373|Volume: length × width × height in metres. A 50 × 40 × 30 cm box = 0.5 × 0.4 × 0.3 = <b>0.06 m³</b>.
+374|Pallet contents: number per layer × layers. 8 boxes × 5 layers = 40 boxes.
+375|Weight: 40 boxes × 12 kg = 480 kg. Compare it with the load limit of the rack and equipment.
+376|1 ton = 1,000 kg. 1 dozen (ダース) = 12 pieces.
+377|Forklifts and transport equipment
+378|A forklift of 1 ton or more needs <b>技能講習</b> (ginō kōshū). Below 1 ton needs <b>特別教育</b> (tokubetsu kyōiku). Licences from your home country are not valid. How to get one is explained below.
+379|One ton here means the forklift's maximum load, not the weight of the goods that day.
+380|Do not stand under raised forks or ride on them.
+381|If the load blocks your view, drive in reverse. When parking: forks down, engine off, key out.
+382|~: push with both hands, do not pull, and watch that your hands and feet are not caught.
+383|Safety and emergencies
+384|Wear a helmet, safety shoes, and vest as required. Walk only in the pedestrian lane.
+385|Stacks of goods 2 metres or higher (はい) count as hazardous work: wear a helmet and follow the person in charge.
+386|Do not put goods in front of emergency exits, fire extinguishers, or evacuation routes.
+387|~: point, say it aloud, and confirm, for example “右よし、左よし”.
+388|Protect goods from leaks, rats, and fire. Report any sign immediately.
+389|How to get a forklift licence in Japan
+390|What people call a “forklift licence” is really a course certificate. The type depends on the <b>最大荷重</b> (saidai kajū, maximum load) written on the forklift, not the weight being lifted.
+391|Below 1 ton: 特別教育
+392|Length
+393|12 hours, about 2 days
+394|Final exam
+395|None
+396|Ask your company first. This training is the responsibility of the company that has you use the forklift, and it can be held at work.
+397|To sign up yourself, look for a training centre offering フォークリフト特別教育.
+398|Attend 6 hours of theory and 6 hours of practice.
+399|Receive the 修了証 (certificate) and keep it safe.
+400|Example cost: about 8,200 yen plus a 2,000 yen book at one course run by Osaka Prefecture. Other places may differ.
+401|1 ton or more: 技能講習
+402|11 to 35 hours
+403|Theory and practical
+404|Look for a 登録教習機関 (registered training centre) in your prefecture.
+405|Ask whether they accept foreigners and whether they have your language or furigana.
+406|Register with your residence card, photo, and Japanese driving licence if you have one.
+407|Attend 11 hours of theory, then take a written exam.
+408|Attend up to 24 hours of practice, then take a driving exam.
+409|Receive the 技能講習修了証. This certificate also covers forklifts below 1 ton.
+410|Choose the 1-ton course that fits you
+411|Your situation
+412|Approximate cost
+413|No Japanese car licence and no forklift experience
+414|35 hours
+415|Japanese car licence
+416|31 hours
+417|No licence, but 特別教育 done and at least 6 months' work with forklifts below 1 ton
+418|15 hours
+419|Ask
+420|Japanese car licence, 特別教育 done, and at least 3 months' forklift work; or a 大型特殊 licence
+421|11 hours
+422|Costs come from third-party summaries and may have gone up. Conditions for the 11 and 15-hour courses vary slightly, and a letter of experience from your company is usually needed. Foreign and international licences generally count as having no licence.
+423|Courses that welcome foreigners
+424|<a>Tsukinowa</a>: offers a course in Indonesian. Ask whether your language is available.
+425|<a>JAC</a>: courses for construction workers. Check who can join.
+426|<a>JC Forklift</a>: has a guide for foreign applicants.
+427|Japan's Ministry of Labour has supplementary books in several languages. Ask the training centre.
+428|Common mistakes
+429|You generally must be 18 or older.
+430|Certificates from your home country are not valid in Japan.
+431|The certificate is for work sites. Driving a forklift on public roads needs the matching vehicle licence.
+432|Reach forklifts (リーチ) and counterbalance forklifts (カウンター) use the same certificate but drive differently. Ask for practice first.
+433|If you are still a technical intern
+434|Talk first with your company and 監理団体 (kumiai), including about days off.
+435|Having the certificate does not mean you may take a side job driving a forklift.
+436|The certificate stays valid after you move to SSW.
+437|Phrases for calling a training centre
+438|I would like to take the forklift course (1 ton or more).
+439|Can foreigners take it?
+440|Do you have a book in English?
+441|I do not have a Japanese driving licence. How many hours is my course?
+442|Please tell me the cost and the documents needed.
+443|Kaigo has an extra exam: the care-work Japanese test, on top of JFT-Basic or N4. The skills test has 40 theory and 5 practical questions, and you can check the languages when registering. Pass marks are set each year; these are for fiscal 2026 (April 2026 to March 2027).
+444|Skills test
+445|45 questions, 60 minutes
+446|Skills pass mark
+447|Kaigo Japanese
+448|15 questions, 30 minutes
+449|Kaigo Japanese pass mark
+450|Basic principles of care
+451|~: preserving dignity. Use the person's name; do not treat them like a child.
+452|~: supporting independence. Do not take over what they can still do.
+453|~: the user decides. Offer choices of clothes, food, and activities.
+454|Protect privacy. Do not discuss users outside work or post about them on social media.
+455|The ageing body and vital signs
+456|Vital signs: temperature, pulse, blood pressure, and breathing. If they differ from usual, report to the nurse.
+457|Older people feel less thirst, so <b>脱水</b> (dehydration) happens easily. Offer drinks regularly.
+458|<b>褥瘡</b> (jokusō, pressure sores) often appear on the tailbone, heels, and hips. Prevent them by changing position, generally about every 2 hours, and keeping skin clean and dry.
+459|~: food or liquid enters the airway. It can cause pneumonia.
+460|Dementia and communication
+461|~: it affects not only memory but also the sense of time, place, and people.
+462|Do not argue or scold. Accept the feeling first, then redirect calmly.
+463|Speak from the front, at eye level, in short, slow sentences.
+464|~: listening fully, including facial expression and tone of voice.
+465|Moving and walking with one-sided paralysis
+466|Explain and ask for consent before touching or moving someone.
+467|From bed to wheelchair: place the wheelchair on the <b>strong</b> side (健側), lock the brakes, and lift the footrests.
+468|When walking, the helper stands on the <b>paralysed</b> side (患側), slightly behind.
+469|Going up stairs with a stick: stick, strong leg, weak leg. Going down: stick, weak leg, strong leg.
+470|Going down a steep slope with a wheelchair: go slowly backwards.
+471|Eating, dressing, bathing, and toilet
+472|Eating: sit upright with the chin slightly down. Start with a drink or something moist, give small bites, and check that it has been swallowed.
+473|Dressing: <b>脱健着患</b> (dakken chakkan). Undress from the strong side, dress from the weak side.
+474|Bathing: water at about 38 to 40°C. The helper checks the temperature first, then pours starting from the feet.
+475|Toilet: protect privacy and do not rush. Wipe from front to back to prevent infection.
+476|Wash hands before and after every task. Wear gloves when touching body fluids.
+477|Time and pass mark come from third-party summaries. Check the latest guide on the organiser's site, OTAFF.
+478|Format
+479|80 minutes
+480|Pass mark
+481|Language
+482|JFT-Basic or N4
+483|Three principles for preventing food poisoning
+484|~: do not spread. Wash hands and use separate tools for raw and cooked food.
+485|~: do not let them grow. Chill food quickly.
+486|~: destroy. Heat and disinfect.
+487|Heating standard: centre at <b>75°C for 1 minute</b> or more. For norovirus risk, <b>85 to 90°C for 90 seconds</b> or more.
+488|Storage standard: fridge 10°C or below, freezer −15°C or below.
+489|Causes of food poisoning that often appear
+490|<b>Salmonella</b>: eggs and meat.
+491|<b>Campylobacter</b>: undercooked chicken.
+492|<b>Vibrio parahaemolyticus</b> (腸炎ビブリオ): sea fish and shellfish. Weak against fresh water.
+493|<b>Staphylococcus aureus</b> (黄色ブドウ球菌): cuts on hands. Its toxin resists heat, so people with hand wounds must not touch food.
+494|<b>Norovirus</b>: shellfish and infected people, common in winter. Alcohol is not very effective; use chlorine (次亜塩素酸ナトリウム).
+496|A system that controls hazards at every step, not only by checking the finished product.
+497|Three types of hazard: <b>biological</b> (bacteria, viruses), <b>chemical</b> (detergent, allergens), <b>physical</b> (metal, glass, hair).
+498|Seven principles: hazard analysis, identify critical control points (CCP), set critical limits, monitor, corrective action, verify, and record.
+499|Examples of CCPs: heating and metal detection.
+500|Personal hygiene and 5S
+501|Entry order: work clothes and hair cover, lint roller, hand washing, disinfection, then gloves. Follow your factory's order.
+502|Remove rings, watches, and accessories. Keep nails short and unpainted.
+503|If you have diarrhoea, vomiting, fever, or a hand wound, report it before starting work.
+504|5S: <b>整理</b> seiri (sort), <b>整頓</b> seiton (set in order), <b>清掃</b> seisō (clean), <b>清潔</b> seiketsu (keep clean), <b>しつけ</b> shitsuke (discipline). The food industry often adds washing and disinfection to make 7S.
+505|Work safety
+506|Turn off the machine and make sure it has fully stopped before cleaning it or removing something stuck.
+507|Never remove machine guards.
+508|Wet floors cause slips, one of the most common accidents. Dry them at once.
+509|Lift heavy things with bent knees, a straight back, and the load close to your body.
+510|~: a near miss. Report it even if no one was hurt.
+511|Choose one exam: general crop farming (耕種農業全般) or general livestock farming (畜産農業全般). The official textbook from Japan's National Chamber of Agriculture is free in several languages. Check whether yours is available.
+512|Options
+513|Crops or livestock
+514|Method
+515|Computer (CBT)
+516|Exam language
+517|Local language and Japanese
+518|Japanese
+519|Good soil
+520|~: soil grains clump together, so water drains well but moisture stays.
+521|Japanese soil tends to be acidic because of heavy rain. Lime (石灰, sekkai) is used to raise the pH.
+522|Many vegetables suit a pH of about 6.0 to 6.5. Blueberries and tea like acidic soil.
+523|~: problems caused by growing the same crop repeatedly. Solve it with crop rotation.
+524|Fertiliser
+525|~: leaf and stem growth.
+526|~: flowers and fruit.
+527|~: roots and plant strength.
+528|<b>元肥</b> (motogoe): base fertiliser before planting. <b>追肥</b> (tsuihi): extra fertiliser during growth.
+529|Planting and care
+530|Seeds generally need three things to germinate: water, a suitable temperature, and oxygen.
+531|~: a ground cover sheet that suppresses weeds, keeps moisture, and regulates temperature.
+532|~: removing some seedlings to get the right spacing.
+533|~: cutting the growing tip to control growth.
+534|~: grafting plants, for example to avoid soil diseases.
+535|Using pesticides safely
+536|Follow the label: permitted crops, dose, number of uses, and waiting period before harvest.
+537|Dilution: <b>solution volume ÷ dilution factor</b>. For 10 L of a 1,000-times solution, use 10 mL of pesticide.
+538|Wear a mask, goggles, gloves, and long sleeves. Spray with the wind behind you and avoid the hot hours.
+539|Never move pesticide into a drink bottle. Keep it in a locked cabinet and record every use.
+540|Livestock
+541|Pregnancy: cattle about 280 days, pigs about 114 days. Chicken eggs hatch in about 21 days.
+542|The heat cycle of cattle and pigs is about 21 days.
+543|Cattle are ruminants with four stomachs.
+544|Prevent disease: disinfect boots and vehicles at the entrance and limit visitors.
+545|Approach cattle calmly, make a sound first, and never stand directly behind them.
+546|Machinery safety
+547|Most fatal accidents are overturned tractors. Use one with a safety frame (安全フレーム) and wear the seat belt.
+548|Turn off the engine before refuelling, cleaning, or removing something stuck.
+549|Do not wear cloth gloves near rotating parts.
+550|Summer: take water and salt regularly to prevent <b>熱中症</b> (heatstroke).
+551|We have not confirmed the number of questions, time, and pass mark for this field from an official source. Check the organiser's guide before registering.
+552|Judgement and practical
+553|Practical content
+554|Cleaning a building
+555|Check details
+556|Organising association
+557|Order of work
+558|From top to bottom, so falling dust is cleaned up too.
+559|From the inside towards the exit, so the clean floor is not walked on again.
+560|Take out rubbish and dry dust first, then wet mop.
+561|Use separate tools for each area. Toilet cloths are never used in offices or kitchens; they are usually told apart by colour.
+562|Choosing detergent
+563|~: light everyday dirt, safe for most materials.
+564|<b>アルカリ性</b> (alkaline): oil and stubborn dirt; also strips wax.
+565|<b>酸性</b> (acidic): limescale and urine scale in toilets. Damages marble and metal.
+563|<b>中性</b> (neutral): light everyday dirt, safe for most materials.
+566|Dilute as on the label, test on a hidden spot, then rinse.
+567|Danger of mixing chemicals
+568|~: do not mix, dangerous.
+569|Chlorine cleaner mixed with acid makes toxic chlorine gas, which can kill.
+570|Ventilate and wear rubber gloves and goggles.
+571|If it gets in your eyes: rinse at once with running water for a long time, then see a doctor.
+572|Floors, glass, and toilets
+573|Put up a <b>清掃中</b> (seisōchū) sign before mopping.
+574|Resilient floors such as PVC are waxed. Apply thinly and evenly, let it dry, then add another coat.
+575|Glass: wet with cleaner, pull with a squeegee, then wipe the edges.
+576|Toilet: put up a sign, ventilate, clean from the less dirty to the dirtiest part, refill paper and soap.
+577|Safety and manners
+578|Stepladder: open fully, lock it, and do not stand on the top step.
+579|Floor polisher: check the cable, do not run over it, and unplug by the plug, not the cable.
+580|Greet people in the building and let them pass.
+581|Do not throw away things that look left behind. Hand them to the person in charge.
+582|Time and pass mark come from third-party summaries. Check the OTAFF guide and see whether your language is available.
+583|Lessons
+584|Hygiene, cooking, service
+585|Exam age
+586|17 or older
+587|Serving customers
+588|Customer arrives: <b>いらっしゃいませ。何名様ですか</b> (irasshaimase, nan-mei-sama desu ka), “welcome, how many people?”
+589|Taking orders: <b>ご注文はお決まりですか</b> (go-chūmon wa okimari desu ka). Always repeat the order.
+590|Accepting: <b>かしこまりました</b> (kashikomarimashita).
+591|Asking to wait: <b>少々お待ちください</b> (shōshō omachi kudasai).
+592|Customer leaves: <b>ありがとうございました</b> (arigatō gozaimashita).
+593|Handling complaints and allergies
+594|Complaints: apologise first (<b>申し訳ございません</b>), listen to the end, then call the person in charge.
+595|Allergies: never answer by guessing. Confirm with the kitchen.
+596|Main allergens include shrimp, crab, walnut, wheat, soba, egg, milk, and peanut. The official list may grow.
+597|Even a tiny amount can be fatal, so cooking tools must be kept separate.
+598|Cooking terms
+599|<b>焼く</b> yaku (grill), <b>煮る</b> niru (simmer), <b>蒸す</b> musu (steam), <b>揚げる</b> ageru (deep-fry), <b>炒める</b> itameru (stir-fry), <b>茹でる</b> yuderu (boil).
+600|Cuts: <b>千切り</b> sengiri (fine strips), <b>みじん切り</b> mijingiri (minced), <b>輪切り</b> wagiri (rounds).
+601|Use separate cutting boards for meat, fish, and vegetables.
+602|Thaw frozen food in the fridge, not at room temperature.
+603|Kitchen hygiene
+604|Keep the three principles: do not spread, do not let grow, destroy.
+605|~: what comes in first is used first.
+606|Raw food on the bottom fridge shelf, ready-to-eat food above, so drips do not contaminate it.
+607|Wash hands after touching raw meat, money, or rubbish, and after the toilet.
+608|Kitchen safety
+609|Oil fire: <b>never pour water on it</b>. Turn off the heat if safe, then use an extinguisher.
+610|Burns: cool at once under running water.
+611|Do not leave knives in a sink full of water.
+612|Extinguisher: pull the pin, aim the hose at the base of the fire, squeeze the lever.
+613|Can you accept SSW workers in {0}?
+614|Officially working as SSW 1 in {0}.
+615|Photograph your 在留カード and note the expiry date
+616|Next target for {0}
+617|{0} of {1} tasks done
+618|Best quiz score {0} of {1}
+619|Continue your journey
+620|What does the sign 「立入禁止」 mean?
+621|No entry
+622|No smoking
+623|Emergency exit
+624|立入 = entry, 禁止 = prohibited.
+625|You leave before your colleagues. What do you say?
+626|Osaki ni shitsurei shimasu: excuse me for leaving first.
+627|You accidentally break a tool. First action?
+628|Report to your supervisor at once
+629|Fix it secretly
+630|Wait to be asked
+631|This is hōkoku. Problems are reported quickly so they do not grow.
+632|What number calls an ambulance in Japan?
+633|119 for ambulance and fire, 110 for police.
+634|で marks the place where an activity happens.
+635|What does 「触らないでください」 mean?
+636|Do not touch
+637|Please touch
+638|You must touch
+639|The pattern 〜ないでください is a polite prohibition.
+640|The body part that hurts takes が.
+641|〜てから means do A first, then B.
+642|What does 「天地無用」 on a box mean?
+643|Do not turn upside down
+644|May be turned over
+645|Keep dry
+646|A classic trap: 無用 here means prohibition.
+647|A box is 50 × 40 × 30 cm. What is its volume?
+648|0.06 m³
+649|0.6 m³
+651|0.5 × 0.4 × 0.3 = 0.06 m³.
+652|8 boxes per layer, 5 layers, 12 kg per box. Total weight?
+656|8 × 5 = 40 boxes, 40 × 12 = 480 kg.
+657|To drive a 1.5-ton forklift you need?
+658|A licence from your home country
+659|1 ton or more needs ginō kōshū in Japan.
+660|A forklift is marked 最大荷重 900 kg. What is the minimum training?
+661|No training needed
+662|Below 1 ton, tokubetsu kyōiku is enough. What counts is the forklift's maximum load.
+663|During 検品 there are 2 fewer than on the document. You?
+664|Report to the person in charge
+665|Change the number on the document
+666|Just continue
+667|Differences must be recorded and reported before storing the goods.
+668|What is stacking with each layer turned 90 degrees called?
+669|Kōgo retsuzumi is more stable than bōzumi.
+670|The forklift load is tall and blocks the front view. How do you drive?
+671|In reverse
+672|Forward, faster
+673|Forward with forks raised high
+674|Your view must be clear and the load kept low.
+675|Collecting the total for all orders first, then dividing by destination, is called?
+676|Like sowing seeds (種まき) to each destination.
+677|The user is paralysed on the left side. When dressing, where do you start?
+678|Left arm
+679|Right arm
+680|Both arms together
+681|Dakken chakkan: undress from the strong side, dress from the weak side.
+682|A user paralysed on the right will move to a wheelchair. Where do you place it?
+683|On the user's left side
+684|On the user's right side
+685|Behind the bed
+686|The wheelchair goes on the strong side so the user can support themselves.
+687|Safe eating position to prevent goen?
+688|Sitting upright, chin slightly down
+689|Lying on the back
+690|Head tilted back
+691|A lowered chin helps food go into the oesophagus, not the airway.
+692|A user with dementia says, “I want to go home”, but this is their home. Best response?
+693|Accept the feeling and ask calmly
+694|Insist that they are wrong
+695|Ignore them
+696|Arguing adds anxiety. Listen first, then redirect gently.
+697|A user can button their shirt alone, but slowly. You should?
+698|Wait and help only with what they cannot do
+699|Do all the buttons to save time
+700|Switch to clothes without buttons
+701|This is jiritsu shien, supporting independence.
+702|Correct order for going up stairs with a stick?
+703|Stick, strong leg, weak leg
+704|Stick, weak leg, strong leg
+705|Weak leg, stick, strong leg
+706|Up starts with the strong leg, down with the weak leg.
+707|Where does jokusō often appear when lying on the back?
+708|Tailbone
+709|Stomach
+710|Front of the knee
+711|Bony areas under pressure are most at risk.
+712|You notice unusual redness on a user's skin. What do you do?
+713|Report to the nurse or supervisor
+714|Apply ointment yourself
+715|Wait until tomorrow
+716|Treatment is not a care worker's role. Observe, then report.
+717|Common standard for the centre temperature and time when heating food?
+718|75°C for 1 minute or more
+719|50°C for 1 minute
+720|60°C for 10 seconds
+721|For norovirus risk, 85 to 90°C for 90 seconds or more is used.
+722|Hair gets into the product. What type of hazard is this?
+723|Physical
+724|Biological
+725|Chemical
+726|Foreign objects such as hair, metal, and glass are physical hazards.
+727|You have a cut on your hand. What must you do?
+728|Report before starting work
+729|Work as usual
+730|Just wear a ring
+731|Wounds can carry Staphylococcus aureus, whose toxin resists heat.
+732|Effective disinfectant for norovirus?
+733|Sodium hypochlorite (chlorine)
+734|Cold water
+735|Alcohol only
+736|Norovirus is fairly resistant to alcohol.
+737|What does 「消費期限」 mean?
+738|Use by, for safety
+739|Best before, for quality
+740|Production date
+741|賞味期限 is about quality; 消費期限 is about safety.
+742|Something is stuck in the machine. First step?
+743|Turn off the machine
+744|Grab it quickly by hand
+745|Push it with a stick while running
+746|Make sure the machine has fully stopped before touching it.
+747|What is a CCP in HACCP?
+748|Critical control point
+749|Personal hygiene record
+750|A packing method
+751|A step that must be controlled so the hazard is removed or reduced to a safe level.
+752|What does 整頓 (seiton) mean?
+753|Arranging things so they are easy to find
+754|Throwing away what is not needed
+755|Mopping the floor
+756|Sorting and discarding what is not needed is 整理 (seiri).
+757|Which nutrient mainly grows leaves?
+758|Nitrogen
+759|Phosphate
+760|Potassium
+761|N for leaves and stems, P for flowers and fruit, K for roots.
+762|How much pesticide for 10 L of a 1,000-times diluted solution?
+766|10,000 mL ÷ 1,000 = 10 mL.
+767|The soil is too acidic. What do you add?
+768|Lime
+769|Salt
+770|Pesticide
+771|Lime (石灰) raises the soil pH.
+772|What are problems from growing the same crop repeatedly called?
+773|Rensaku shōgai. Prevent it with crop rotation.
+774|How long is a cow pregnant?
+775|280 days
+776|114 days
+777|21 days
+778|114 days is for pigs; 21 days is for chicken eggs.
+779|What is マルチ (mulch) for?
+780|Suppressing weeds and keeping moisture
+781|Scaring birds away
+782|Adding nitrogen
+783|Mulch also helps regulate soil temperature.
+784|Correct direction for spraying pesticide?
+785|With the wind from behind you
+786|Facing the wind
+787|Any direction
+788|So the spray does not blow back onto you.
+789|What is 追肥 (tsuihi)?
+790|Extra fertiliser while plants grow
+791|Base fertiliser before planting
+792|Paddy soil
+793|Base fertiliser is called 元肥 (motogoe).
+794|Detergent for urine scale in toilets?
+795|Acidic
+796|Alkaline
+797|Neutral
+798|Acid dissolves mineral scale.
+799|Chlorine cleaner must never be mixed with?
+800|Acidic cleaner
+801|Water
+802|A cleaning cloth
+803|The mixture produces toxic chlorine gas.
+804|Correct order for cleaning a room?
+805|From top to bottom
+806|From bottom to top
+807|Floor first, then shelves
+808|Dust falls down, so the floor comes last.
+809|Which sign do you put up before mopping the lobby?
+810|Seisōchū: cleaning in progress, so people do not slip.
+811|Detergent for oil stains?
+812|Water only
+813|Alkali breaks down oil and grease.
+814|Something that looks like rubbish is on a desk. You?
+815|Ask or report first
+816|Throw it away
+817|Take it home
+818|It may be something important to someone in the building.
+819|What must never touch a marble floor?
+820|Acidic detergent
+821|Neutral detergent
+822|Clean water
+823|Acid wears away marble.
+824|Oil in a pan catches fire. What is forbidden?
+825|Pouring water on it
+826|Turning off the stove
+827|Using an extinguisher
+828|Water makes the oil burst and the fire grow.
+829|A customer asks if a dish contains nuts and you are not sure. You?
+830|Confirm with the kitchen
+831|Answer “probably not”
+832|Tell the customer to try it
+833|Allergies can be fatal; never guess.
+834|Polite phrase when accepting an order?
+835|Kashikomarimashita: certainly, I understand.
+836|Which food goes on the bottom shelf of the fridge?
+837|Raw meat
+838|Ready-to-eat salad
+839|Cake
+840|So its drips do not contaminate ready-to-eat food.
+841|What does 「揚げる」 mean?
+842|To deep-fry
+843|To steam
+844|To grill
+845|Tempura and karaage are made by ageru.
+846|What is FIFO (先入先出)?
+847|First in is used first
+848|The newest is used first
+849|The biggest is used first
+850|So no ingredients pass their date.
+851|Safe way to thaw frozen meat?
+852|In the fridge
+853|On the table overnight
+854|In the sun
+855|At room temperature bacteria grow quickly.
+856|Pass the SSW test: {0}
+857|Finish the <a href="#{1}">{0} lessons</a> and the official textbook
+858|Get full marks in the {0} quiz
+859|Next target, stage {0}
+860|Now until {0}
+861|{0} to {1}
+862|Now
+864|Change the month if the exact date changes, and every date below moves with it. Some stages run at the same time.
+865|Gather your information
+866|Result:
+867|You know the exact dates and all documents are safe.
+868|Ask your kumiai for the exact date your training ends, then choose the month above
+869|Keep certificates and exam results in one folder
+870|Make sure tax, pension, and insurance are not overdue
+871|If things do not go to plan
+872|If you have overdue payments, go to city hall and ask about paying in instalments. Do not wait until you change status.
+873|Talk with your company and kumiai
+874|Your 3級 exam date and plan after training are clear.
+875|Kumiai: ask about the 3級 exam date and the rules after training ends
+876|Kumiai: ask how the new system from April 2027 affects your training
+877|Phrases you can use
+878|To the kumiai
+879|When is my 3級 exam?
+880|After my training ends, I would like to change to SSW in Japan. May I ask for advice?
+881|Be careful
+882|If asked about your target field, answer honestly. Do not say you want to quit midway, and do not sign papers you do not understand.
+883|If your company or kumiai refuses to help, ask Immigration directly. For serious problems, contact OTIT.
+885|Proof that you passed the skills test in your target field.
+886|Check dates, exam languages, and conditions on the organiser's site
+889|Register for the test, aiming for a first attempt early in this period
+890|Pass the test
+891|If you fail, retake it as soon as the rules allow. Plan B: SSW 1 in your current training field, if the type of work matches.
+892|Pass the 3級 exam and complete your training
+893|技能実習2号 completed well, so you are exempt from the Japanese test.
+894|Ask your company for 3級 practice questions and practical training
+895|Pass the 3級 practical exam on the kumiai's schedule
+896|Ask for copies of certificates and proof of completed training
+897|Take JFT-Basic or N4 as a backup
+898|Pass the kaigo Japanese test
+899|To your company
+900|Could you help me practise for the 3級 exam?
+901|If you fail 3級, ask your kumiai about retaking it and about the 評価調書.
+902|Job matching
+903|A job contract with a company that can accept SSW workers.
+904|Write a 履歴書 with all your certificates and work experience
+905|Search through Hello Work, licensed agencies, and direct applications
+906|Make sure the company can accept SSW workers in this field
+907|Have interviews, ideally with more than one company
+908|Compare pay, deductions, overtime, housing, and night shifts
+909|Sign the contract once the exam conditions are met
+910|Once the contract is certain, tell your company and kumiai you will not continue
+911|To the new company
+913|Would I be employed directly by the company?
+914|Job agencies in Japan generally may not charge job seekers. If asked for money for “guaranteed acceptance”, walk away.
+915|If you have not found one, widen the search to other prefectures and use more than one agency.
+916|Change status to SSW 1
+917|A new permission with your new company's name.
+918|Ask the new company to prepare its part of the documents
+919|Prepare your passport, residence card, photo, and proof of passing
+920|Get 課税証明書 and 納税証明書 at city hall
+921|Take a health check (健康診断)
+922|Apply to Immigration before your status expires
+923|Prepare the fee, for example ¥33,000 for a 1-year permission at the counter
+924|If documents are incomplete as your status nears its end, ask Immigration about 特定活動（6月・就労可）.
+925|Start work
+927|New permission in hand before your first working day
+928|Change your address and insurance at city hall
+929|Say a proper goodbye and ask for final documents, including 源泉徴収票
+930|First day at work
+931|If permission has not been granted, do not start, even if the contract is ready.
+932|{0}'s path to SSW
+933|Signed in as {0}.
+934|Finish one task, tick it, then move to the next target.
+935|Lives in
+936|Edit my details
+937|My roadmap
+938|Write a new question
+939|Question
+940|Example: which documents should I ask my kumiai for?
+941|Save question
+942|Copy all
+943|Your data
+944|Sign out
+945|Delete my account and all my data
+952|Find and study the official textbook for this field
+1003|{0} is a new field since January 2026. Make sure exams and hiring have started.
+1004|Company: ask for permission and days off for the forklift course
+1005|Company: ask whether they can help with the course fee
+1006|I would like to get a forklift certificate. May I have days off for the course?
+1007|Get a forklift licence
+1008|技能講習修了証 for 1 ton or more in hand.
+1009|Call the nearest training centre: make sure they accept foreigners
+1010|Choose dates that fit your days off, register, then pay
+1011|Take the course: 5 days, or 4 days with a Japanese car licence
+1012|Pass the final exam and keep the certificate
+1013|If courses are full, take it after the test or after starting work. This licence is not required for warehouse SSW.
+1015|Ask ClassNK: can you take it with your current status, and when is the computer exam
+1018|Make sure the company can accept SSW workers in this field and employ you directly
+1024|技能実習2号 completed well, so you are exempt from the skills and Japanese tests.
+1025|Graduation
+1026|Confirm your target date, then choose the month above
+1027|Make sure your status can be changed
+1028|Nothing that could get your application refused.
+1029|Ask Immigration (0570-013904) whether your status can change to SSW 1
+1030|Make sure part-time work stays within 28 hours a week
+1031|Keep up attendance and ask your school for attendance and grade records
+1032|If your case is complicated, consult a 行政書士 (licensed immigration consultant).
+1033|If you fail, retake it as soon as the rules allow.
+1034|Pass the Japanese test
+1035|JFT-Basic 200 points or JLPT N4.
+1036|Study <a>Japanese for work</a> and <a>vocabulary</a>
+1037|Pass JFT-Basic or JLPT N4
+1038|JFT-Basic is held more often than JLPT, so it is easier to retake.
+1039|Target month for new job
+1040|Check your current contract
+1041|You know the resignation rules and your remaining SSW 1 time.
+1042|Read the resignation rules in your contract
+1043|Work out your remaining SSW 1 time, 5 years in total at most
+1044|Do not quit before you have a new contract, and do not start at the new place before permission is granted.
+1045|If you have already quit, notify Immigration within 14 days and look for a new company quickly.
+1046|Once the contract is certain, tell your current company as your contract requires
+1047|Change your permission to the new company
+1048|Status of residence expires
+1049|Make sure your current work matches your permission
+1050|Read the lesson again, then retry.
+1051|To review
+1052|Retake the quiz
+1053|Read the lesson
+1054|Almost. Review the chapters for the questions you missed.
+1055|A daruma with both eyes filled in, a sign the goal was reached
+1056|Well done, you have mastered this part.
+1057|Correct.
+1058|Next question
+1059|Not quite.
+1060|Delete question {0}
+1061|Delete
+1062|Save changes
+1063|Cancel
+1064|Menu
+1065|Home
+1066|Change status
+1067|Vocabulary
+1068|Quiz
+1069|My path
+1070|This material is a summary for study, not an official textbook, and the quiz questions are our own, not real exam questions. Rules are summarised as of December 2026 and may change. Always check <a>Japan Immigration</a>, <a>JFT-Basic</a>, <a>Prometric</a>, and your field's exam organiser.
+1071|This translation has not been checked by a native speaker yet. If something looks wrong, compare it with the official Japanese text.
+1072|Do this right away
+1073|This month
+1074|All stages complete. Congratulations!
+1075|All stages complete
+1076|Done
+1077|Learn SSW
+1078|Are you sure? Press again to delete
+1079|The text is incomplete. Copy all of it again.
+1080|Copied.
+1081|Could not copy. Select the text and copy it yourself.
+1082|Question deleted.
+1083|Saved.
+1084|Not saved. Check your connection and try again.
+1085|Question added.
+1086|Could not save. Try again.
+1087|Saving…
+1088|No connection. Do not close this page yet.
+1089|The browser blocked the Google window. Allow pop-ups for this site and try again.
+1090|No connection. Try again.
+1091|This site's address is not registered in Firebase yet.
+1092|That did not work. If you opened this link inside LINE, Instagram, or Facebook, open it in Safari or Chrome.
+1093|Content

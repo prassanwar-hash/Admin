@@ -5,7 +5,7 @@ service cloud.firestore {
     match /pengguna/{uid} {
       function pemilik() { return request.auth != null && request.auth.uid == uid; }
       function wajar(d) {
-        return d.keys().hasOnly(['nama','status','bidang','tujuan','akhir','kota','cek','tanya','qa','skor','t'])
+        return d.keys().hasOnly(['nama','status','bidang','tujuan','akhir','kota','cek','tanya','qa','skor','bhs','t'])
           && d.keys().hasAll(['nama','cek','tanya','skor','t'])
           && d.nama is string && d.nama.size() <= 40
           && d.get('kota', '') is string && d.get('kota', '').size() <= 80
@@ -13,6 +13,7 @@ service cloud.firestore {
           && d.skor is map && d.skor.size() <= 50
           && d.tanya is list && d.tanya.size() <= 300
           && d.get('qa', []) is list && d.get('qa', []).size() <= 50
+          && d.get('bhs', '') is string && d.get('bhs', '').size() <= 5
           && d.t is number;
       }
       allow read, delete: if pemilik();

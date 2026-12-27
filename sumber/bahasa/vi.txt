@@ -1,0 +1,1010 @@
+0|Học SSW từ con số không đến khi sẵn sàng thi
+1|Dành cho người đang sống ở Nhật: bài học theo ngành, từ vựng, câu đố và lộ trình cá nhân bằng ngôn ngữ của bạn.
+2|Chờ một chút, đang mở tài khoản của bạn.
+3|Bãi biển Shonan với núi Phú Sĩ, tàu điện chạy qua và kho hàng logistics
+4|Dữ liệu được lưu
+5|Từ Google: tên tài khoản, địa chỉ email và ảnh đại diện, dùng để đăng nhập.
+6|Từ bạn: tên gọi, tư cách lưu trú, ngành, tháng mục tiêu, thành phố, việc đã đánh dấu, câu hỏi và điểm câu đố.
+7|Người dùng khác không xem được dữ liệu của bạn. Về mặt kỹ thuật, người quản lý trang có thể mở cơ sở dữ liệu.
+8|Bạn có thể xóa tài khoản và toàn bộ dữ liệu bất cứ lúc nào ở trang Lộ trình.
+9|Chưa mở được dữ liệu của bạn. Hãy kiểm tra kết nối mạng.
+10|Thử lại
+11|Trang này chưa được kết nối với Firebase. Hãy điền konfig.js trước.
+12|{0} chương, {1} từ vựng, {2} câu hỏi
+13|Hiện không nhận người mới.
+14|Dành cho người đang sống ở Nhật: cách đổi sang Tokutei Ginou, bài học theo ngành, từ vựng và câu đố bằng ngôn ngữ của bạn.
+15|Bắt đầu học
+16|Cách đổi tư cách
+17|Tạo lộ trình SSW của riêng bạn
+18|Nhập tư cách lưu trú và mục tiêu để nhận lịch trình và danh sách việc cần làm có thể đánh dấu.
+19|Nhập thông tin của tôi
+20|Chọn bài học
+21|Tiếng Nhật trong công việc
+22|Kiến thức cơ bản dùng cho mọi ngành: chào hỏi, báo cáo, biển báo và tình huống khẩn cấp.
+23|Kho vận logistics
+24|Luồng hàng, lấy hàng, xếp pallet, tính toán và an toàn xe nâng.
+25|Kaigo (chăm sóc người cao tuổi)
+26|Nguyên tắc chăm sóc, cơ thể và tâm lý người cao tuổi, giao tiếp và hỗ trợ hằng ngày.
+27|Chế biến thực phẩm
+28|Vệ sinh thực phẩm, HACCP và an toàn lao động trong nhà máy thực phẩm.
+29|Nông nghiệp và chăn nuôi
+30|Đất, phân bón, thuốc trừ sâu, vật nuôi và an toàn máy nông nghiệp.
+31|Vệ sinh tòa nhà
+32|Các loại chất tẩy rửa, trình tự làm việc, dụng cụ và an toàn khi vệ sinh tòa nhà.
+33|Nhà hàng
+34|Vệ sinh bếp, nấu ăn và phục vụ khách.
+35|Ngành nhà hàng đang đóng với người mới
+36|Từ ngày 13 tháng 4 năm 2026, về nguyên tắc việc đổi sang SSW 1 ngành nhà hàng không được chấp thuận vì chỉ tiêu 50.000 người gần đầy. Người đã có SSW 1 nhà hàng vẫn có thể chuyển việc trong ngành và gia hạn. Tính đến tháng 12 năm 2026 chưa rõ khi nào mở lại. Xem <a>thông báo của Cục Xuất nhập cảnh Nhật Bản</a>.
+37|SSW 1 và SSW 2
+39|Tổng thời gian lưu trú về nguyên tắc tối đa 5 năm.
+40|Thông thường không được đưa gia đình sang.
+41|Phải đỗ kỳ thi kỹ năng và kỳ thi tiếng Nhật. Người hoàn thành 技能実習2号 và đủ điều kiện có thể được miễn.
+42|Được công ty hoặc tổ chức hỗ trợ đã đăng ký hỗ trợ bắt buộc.
+44|Không giới hạn tổng thời gian lưu trú miễn là được gia hạn.
+45|Có thể đưa vợ/chồng và con sang nếu đủ điều kiện.
+46|Cần kỳ thi cấp cao hơn và kinh nghiệm làm việc.
+47|Không phải ngành nào cũng có SSW 2. Ví dụ, kaigo dùng visa điều dưỡng riêng.
+48|Đổi sang SSW ngay tại Nhật
+49|Bạn không cần về nước hay xin COE. Hồ sơ cần nộp là <b>在留資格変更許可申請</b> (xin đổi tư cách lưu trú) tại Cục Xuất nhập cảnh Nhật Bản.
+50|Bắt đầu từ tư cách hiện tại
+51|Du học sinh (留学)
+52|Phải đỗ kỳ thi kỹ năng và tiếng Nhật.
+53|Làm thêm quá 28 giờ mỗi tuần có thể khiến hồ sơ bị từ chối.
+54|Chuyên cần và điểm kém, hoặc bỏ học, cũng bị xem xét.
+55|Thực tập sinh (技能実習)
+56|Hoàn thành tốt 技能実習2号 và tiếp tục ngành liên quan: miễn cả hai kỳ thi.
+57|Chuyển sang ngành khác: vẫn cần kỳ thi kỹ năng của ngành đó.
+58|Thông thường hãy hoàn thành chương trình trước. Bỏ trốn khỏi nơi thực tập gây bất lợi rất lớn cho hồ sơ của bạn.
+59|Đã có SSW 1 và muốn chuyển việc
+60|Đổi công ty nghĩa là phải xin đổi tư cách lại, dù cùng ngành.
+61|Không bắt đầu làm ở nơi mới trước khi có giấy phép.
+62|Khác ngành: phải đỗ kỳ thi kỹ năng của ngành đó trước.
+63|Báo cho Cục Xuất nhập cảnh trong vòng 14 ngày sau khi hợp đồng cũ kết thúc và sau khi ký hợp đồng mới.
+64|Tư cách khác, ví dụ gia đình (家族滞在)
+65|Được dự thi tại Nhật nếu có tư cách lưu trú còn hiệu lực và đủ tuổi.
+66|Thi đỗ không đảm bảo sẽ được cấp phép.
+67|Hãy hỏi Cục Xuất nhập cảnh hoặc 行政書士 (chuyên viên tư vấn có giấy phép) nếu trường hợp của bạn đặc biệt.
+68|Năm bước
+69|Thi đỗ
+70|JFT-Basic từ 200 điểm hoặc JLPT N4, cộng với kỳ thi kỹ năng của ngành. Được thi từ 17 tuổi, đi làm từ 18 tuổi.
+71|Có hợp đồng lao động
+72|Qua Hello Work (miễn phí), nộp đơn trực tiếp hoặc công ty môi giới có giấy phép. Hãy chắc chắn công ty thật sự có thể nhận SSW trong ngành đó.
+73|Chuẩn bị giấy tờ
+74|Phần của công ty thường nhiều nhất. Hãy bắt đầu sớm trước khi hết hạn lưu trú.
+75|Nộp hồ sơ cho Cục Xuất nhập cảnh
+76|Tại văn phòng quản lý nơi bạn ở hoặc trực tuyến. Nộp trước khi thẻ cư trú hết hạn.
+77|Nộp phí, nhận thẻ, bắt đầu làm việc
+78|Tư cách và tên công ty được ghi trong giấy phép mới. Sau đó bạn mới được bắt đầu làm việc theo SSW.
+79|Giấy tờ và giai đoạn chuyển tiếp 6 tháng
+80|Thường do bạn tự chuẩn bị
+81|Đơn, ảnh, hộ chiếu và thẻ cư trú (在留カード).
+82|Giấy chứng nhận thi đỗ hoặc hoàn thành thực tập.
+83|Kết quả khám sức khỏe (健康診断).
+84|Thuế cư trú: 課税証明書 và 納税証明書 từ tòa thị chính, cùng 源泉徴収票 từ nơi làm việc.
+85|Giấy chứng nhận đóng lương hưu và bảo hiểm y tế.
+86|Danh sách chính xác tùy tư cách và công ty. Hãy đóng hết thuế, lương hưu và bảo hiểm còn nợ trước khi nộp. Xem <a>danh sách chính thức của Cục Xuất nhập cảnh</a>.
+87|Nếu giấy tờ chưa đủ
+88|Có <b>特定活動（6月・就労可）</b>: bạn được làm ở công ty sắp nhận mình trong lúc bổ sung giấy tờ.
+89|Có hiệu lực 6 tháng. Chỉ gia hạn được một lần và phải có lý do chính đáng.
+90|Về nguyên tắc không được đổi công ty trong giai đoạn này.
+91|Thời gian này tính vào giới hạn 5 năm của SSW 1.
+92|Chi tiết ở <a>trang của Cục Xuất nhập cảnh</a>.
+93|Lệ phí tăng từ ngày 1 tháng 10 năm 2026
+94|Trước đây là 6.000 yên. Nay tùy thời hạn được cấp, áp dụng cho cả đổi tư cách và gia hạn.
+95|Thời hạn
+96|Tại quầy
+97|Trực tuyến
+98|Đến 3 tháng
+99|Trên 3 đến 6 tháng
+100|Trên 6 tháng, dưới 1 năm
+101|1 năm
+102|Trên 1, dưới 3 năm
+103|3 năm, dưới 5 năm
+104|Từ 5 năm trở lên
+105|Trực tuyến cộng thêm phí thanh toán vài trăm yên. Số liệu này từ một số văn phòng tư vấn; hãy xác nhận với Cục Xuất nhập cảnh trước khi nộp.
+106|19 ngành SSW 1
+107|Ba ngành có dấu mới được thêm vào tháng 1 năm 2026. Kỳ thi kho vận logistics mở từ tháng 10 năm 2026, việc nhận lao động dự kiến bắt đầu khoảng tháng 4 năm 2027.
+108|Chăm sóc người cao tuổi (kaigo)
+109|Sản xuất sản phẩm công nghiệp
+110|Xây dựng
+111|Đóng tàu
+112|Bảo dưỡng ô tô
+113|Hàng không
+114|Khách sạn
+115|Vận tải ô tô (tài xế)
+116|Đường sắt
+117|Nông nghiệp
+118|Ngư nghiệp
+119|đang đóng
+120|Lâm nghiệp
+121|Công nghiệp gỗ
+122|Cung ứng đồ vải (linen)
+123|mới
+124|Tái chế tài nguyên
+125|Bảo vệ bản thân
+126|Quyền của bạn
+127|Lương bằng hoặc cao hơn người Nhật làm cùng công việc.
+128|Hộ chiếu và thẻ cư trú do chính bạn giữ.
+129|Hợp đồng và giải thích bằng ngôn ngữ bạn hiểu.
+130|Được chuyển việc theo đúng thủ tục.
+131|Dấu hiệu nguy hiểm
+132|Môi giới hứa chắc chắn được cấp phép.
+133|Bị bảo đi làm trước khi được cấp phép. Đó là lao động bất hợp pháp và bạn cũng chịu trách nhiệm.
+134|Được mời mua chứng chỉ thi hoặc thẻ cư trú giả.
+135|Bị đòi tiền mà không có bảng kê bằng văn bản.
+136|Nơi để hỏi
+137|Trung tâm thông tin Cục Xuất nhập cảnh: <b>0570-013904</b> (ngày làm việc).
+138|Cục Xuất nhập cảnh Nhật Bản: <a>trang SSW</a>.
+139|Đại sứ quán hoặc lãnh sự quán Việt Nam tại Nhật, về hộ chiếu và các thủ tục công dân.
+140|Bài học
+141|Bắt đầu với tiếng Nhật trong công việc, rồi học ngành bạn hướng tới.
+142|Thẻ {0} trên {1}
+143|Thẻ từ vựng
+144|Chọn ngành
+145|Chạm để xem nghĩa
+146|Trước
+147|Tiếp
+148|Xáo trộn
+149|Tìm từ
+150|Gõ nghĩa, romaji hoặc chữ Nhật
+151|nguy hiểm
+152|chú ý, cẩn thận
+153|cấm
+154|cấm vào
+155|cấm lửa
+156|cửa thoát hiểm
+157|đang hỏng
+158|chú ý bước chân
+159|coi chừng đầu
+160|báo cáo
+161|thông báo cho người liên quan
+162|trao đổi, xin ý kiến
+163|làm thêm giờ
+164|nghỉ giải lao
+165|tiền lương
+166|đi muộn
+167|nơi sơ tán
+168|kho hàng
+169|hàng hóa
+170|nhập kho
+171|xuất kho
+172|kiểm hàng
+173|lưu kho, bảo quản
+174|tồn kho
+175|kệ
+176|kiểm kê
+177|đóng gói
+178|phiếu, chứng từ hàng
+179|số lượng
+180|bốc dỡ hàng
+181|xếp, chất lên
+182|dỡ xuống
+183|xe đẩy
+184|đổ hàng
+185|không lật ngược
+186|hư hỏng, vỡ
+187|giày bảo hộ
+188|chăm sóc, điều dưỡng
+189|người sử dụng dịch vụ
+190|xe lăn
+191|gậy
+192|di chuyển (từ giường sang ghế)
+193|tắm
+194|đi vệ sinh
+195|thay quần áo
+196|hỗ trợ ăn uống
+197|nhiệt độ cơ thể
+198|huyết áp
+199|mạch
+200|sa sút trí tuệ
+201|liệt
+202|loét do tì đè
+203|sặc vào đường thở
+204|ngã
+205|mất nước
+206|vệ sinh
+207|ngộ độc thực phẩm
+208|rửa tay
+209|khử trùng
+210|diệt khuẩn
+211|gia nhiệt
+212|bảo quản lạnh
+213|đông lạnh
+214|lẫn dị vật
+215|nguyên liệu
+216|dùng ngon nhất trước (chất lượng)
+217|hạn sử dụng (an toàn)
+218|găng tay
+219|máy dò kim loại
+220|rửa, làm sạch
+221|phân loại, sàng lọc
+222|sắp xếp
+223|ruộng cạn
+224|ruộng lúa
+225|đất
+226|phân bón
+227|thuốc trừ sâu
+228|hạt giống
+229|cây con
+230|thu hoạch
+231|cỏ dại
+232|sâu hại
+233|tưới nước
+234|nhà kính
+235|bò
+236|lợn
+237|gà
+238|thức ăn chăn nuôi
+239|vắt sữa
+240|say nắng, sốc nhiệt
+241|dọn vệ sinh
+242|đang dọn vệ sinh
+243|sàn nhà
+244|cửa sổ
+245|chất tẩy rửa
+246|trung tính
+247|tính axit
+248|giẻ lau
+249|máy hút bụi
+250|thang gấp
+251|vết bẩn
+252|cặn nước
+253|thông gió
+254|rác đốt được
+255|đồ bỏ quên
+256|trơn trượt
+257|gọi món
+258|khách
+259|thanh toán
+260|đặt chỗ
+261|hết chỗ
+262|nhà bếp
+263|dao bếp
+264|thớt
+265|nướng
+266|kho, ninh
+267|chiên ngập dầu
+268|xào
+269|hấp
+270|thái sợi mảnh
+271|rửa bát
+272|cấm hút thuốc
+273|phiếu ăn
+274|Câu {0} trên {1}, đúng {2}
+275|Câu đố luyện tập
+276|Trả lời đúng từ 80% thì con mắt thứ hai của daruma sẽ được tô.
+277|Daruma một mắt, đang chờ đạt mục tiêu
+278|「電源を切ってから、掃除します」. Việc nào làm trước?
+279|Dọn vệ sinh
+280|Tắt nguồn điện
+281|Cả hai cùng lúc
+282|Tạo lộ trình đến SSW
+283|Điền thông tin này để nhận lịch trình, danh sách việc và câu tiếng Nhật phù hợp với hoàn cảnh của bạn.
+284|Tên gọi
+285|Tư cách hiện tại
+286|Đã có SSW 1
+287|Tư cách khác
+288|Ngành đang làm
+289|Không có hoặc khác
+290|Ngành SSW mục tiêu
+291|Kết thúc thực tập
+292|Thành phố (có thể bỏ trống)
+293|Tạo lộ trình
+294|Dữ liệu này được lưu trong tài khoản của bạn và mở được trên thiết bị khác sau khi đăng nhập. Người dùng khác không xem được. Về mặt kỹ thuật, người quản lý trang có thể mở cơ sở dữ liệu.
+295|Đừng nhập số thẻ cư trú hoặc số hộ chiếu.
+296|Chuyển dữ liệu từ phiên bản cũ
+297|Dán dữ liệu vào đây. Dữ liệu hiện tại sẽ bị thay thế.
+298|Dùng dữ liệu này
+299|Từ vựng: {0}
+300|JFT-Basic có bốn phần: chữ và từ vựng, hội thoại và diễn đạt, nghe, và đọc. Tất cả làm trên máy tính, không thi nói và không viết luận. Số câu và thời gian ở trên là của JFT-Basic.
+301|Kỳ thi
+302|JFT-Basic hoặc JLPT N4
+303|Số câu
+304|khoảng 50
+305|Thời gian
+306|60 phút
+307|Điểm đỗ JFT
+308|200 điểm
+309|Những câu chào cần thành phản xạ
+310|~: dùng khi vừa đến chỗ làm. Nhiều nơi vẫn dùng dù ca bắt đầu buổi chiều.
+311|~: lời chào đồng nghiệp trong và sau giờ làm.
+312|~: nói khi bạn về trước người khác.
+313|~: khi nhờ giúp, bắt đầu công việc hoặc làm quen.
+314|Hō-ren-sō: báo cáo, liên lạc, trao đổi
+315|~: báo kết quả hoặc sự cố cho cấp trên. Tin xấu phải báo đầu tiên.
+316|~: truyền thông tin cho người liên quan, ví dụ bạn sẽ đến muộn.
+317|~: khi phân vân, hãy hỏi trước khi tự quyết định.
+318|Câu an toàn khi chưa hiểu: <b>すみません、もう一度お願いします</b> (sumimasen, mō ichido onegai shimasu), “xin lỗi, làm ơn nói lại một lần nữa”.
+319|Mẫu câu chỉ dẫn tại nơi làm việc
+320|~: hãy làm. 手を洗ってください = hãy rửa tay.
+321|~: đừng làm. 触らないでください = xin đừng chạm vào.
+322|~: có được không? 休んでもいいですか = tôi nghỉ được không?
+323|~: phải làm. ヘルメットをかぶらなければなりません = phải đội mũ bảo hộ.
+324|~: thứ tự. 電源を切ってから、掃除します = tắt điện trước rồi mới dọn.
+325|Các trợ từ hay nhầm nhất
+326|~ cho thời gian và điểm đến: 8時に会社に行きます = đi đến công ty lúc 8 giờ.
+327|~ cho nơi diễn ra hoạt động và công cụ: 工場で働きます = làm việc ở nhà máy.
+328|~ cho tân ngữ: 薬を飲みます = uống thuốc.
+329|~ với thích, có thể, đau: 頭が痛いです = tôi đau đầu.
+330|Khẩn cấp
+331|Gọi <b>119</b> để gọi xe cấp cứu và cứu hỏa, <b>110</b> để gọi cảnh sát.
+332|<b>火事です</b> (kaji desu) = cháy. <b>救急です</b> (kyūkyū desu) = cấp cứu y tế.
+333|~ = xin hãy cứu tôi.
+334|Khi động đất: bảo vệ đầu, tránh xa kệ và kính, chờ hết rung, rồi theo nhân viên đến nơi sơ tán (避難所, hinanjo).
+335|Làm câu đố
+336|Học bằng thẻ
+337|Phải đỗ cả hai phần. Câu hỏi trắc nghiệm bằng tiếng Nhật có furigana, phần thực hành dùng hình ảnh chứ không vận hành thiết bị. Bài học dưới đây theo phạm vi thi chính thức nhưng là tóm tắt chung. Để ôn thi, dùng <a>giáo trình chính thức (PDF, tiếng Nhật)</a> và xem lịch tại <a>ClassNK</a>.
+338|Cách lấy bằng xe nâng
+339|Lý thuyết
+340|30 câu, 40 phút
+341|Đỗ lý thuyết
+342|18 câu đúng
+343|Thực hành
+344|20 câu, 40 phút
+345|Đỗ thực hành
+346|12 câu đúng
+347|Luồng hàng trong kho
+348|~: hàng đến rồi được đưa vào kho.
+349|~: đối chiếu loại, số lượng và tình trạng với chứng từ.
+350|~: cất ở vị trí được chỉ định.
+351|~: lấy hàng theo danh sách đơn.
+352|~: dán nhãn, ghép bộ và đóng gói (梱包, konpō).
+353|~: đưa hàng ra và gửi đi.
+354|Lấy hàng và vị trí
+355|~: địa chỉ kệ, ví dụ A-03-2 là lối đi, kệ và tầng. Ý nghĩa mã khác nhau ở mỗi kho.
+356|~: lấy hàng theo từng đơn. Hợp với nhiều loại hàng và đơn nhỏ.
+357|~: lấy tổng số của mọi đơn trước rồi chia theo điểm đến.
+358|~: hàng vào trước ra trước.
+359|~: đếm hàng thực tế và đối chiếu với dữ liệu. Nếu lệch thì báo cáo; không tự sửa số.
+360|Xếp hàng lên pallet
+361|Hàng nặng ở dưới, hàng nhẹ ở trên. Không vượt quá mép pallet.
+362|~: mọi lớp cùng một hướng. Dễ nhưng dễ đổ.
+363|~: mỗi lớp xoay 90 độ nên chắc hơn.
+364|~: xếp như gạch, khóa vào nhau.
+365|Quấn màng co để hàng không đổ (<b>荷崩れ</b>, nikuzure).
+366|Ký hiệu trên thùng (ケアマーク)
+367|~: không được lật ngược. Hay bị hiểu nhầm là “được lật ngược”.
+368|~: hàng dễ vỡ.
+369|~: tránh nước, có hình chiếc ô.
+370|~: nhẹ tay, cẩn thận.
+371|~: cấm chất hàng lên trên.
+372|Các phép tính cần thành thạo
+373|Thể tích: dài × rộng × cao tính bằng mét. Thùng 50 × 40 × 30 cm = 0,5 × 0,4 × 0,3 = <b>0,06 m³</b>.
+374|Số hàng trên pallet: số thùng mỗi lớp × số lớp. 8 thùng × 5 lớp = 40 thùng.
+375|Khối lượng: 40 thùng × 12 kg = 480 kg. So với giới hạn tải của kệ và thiết bị.
+376|1 tấn = 1.000 kg. 1 tá (ダース) = 12 cái.
+377|Xe nâng và thiết bị vận chuyển
+378|Xe nâng từ 1 tấn trở lên cần <b>技能講習</b> (ginō kōshū). Dưới 1 tấn cần <b>特別教育</b> (tokubetsu kyōiku). Bằng cấp ở Việt Nam không có hiệu lực. Cách lấy ở phần dưới.
+379|Một tấn ở đây là tải trọng tối đa của xe, không phải khối lượng hàng hôm đó.
+380|Không đứng dưới càng nâng đang giơ hoặc đứng lên càng.
+381|Nếu hàng che tầm nhìn, hãy chạy lùi. Khi đỗ: hạ càng, tắt máy, rút chìa khóa.
+382|~: đẩy bằng hai tay, không kéo, coi chừng kẹp tay chân.
+383|An toàn và khẩn cấp
+384|Đội mũ, đi giày bảo hộ và mặc áo phản quang theo quy định. Chỉ đi trong lối dành cho người đi bộ.
+385|Đống hàng cao từ 2 mét (はい) thuộc công việc nguy hiểm: đội mũ và làm theo người phụ trách.
+386|Không để hàng trước cửa thoát hiểm, bình chữa cháy hoặc lối sơ tán.
+387|~: chỉ tay, nói to và xác nhận, ví dụ “右よし、左よし”.
+388|Giữ hàng tránh dột nước, chuột và lửa. Báo ngay nếu thấy dấu hiệu.
+389|Cách lấy bằng xe nâng tại Nhật
+390|“Bằng xe nâng” thực ra là chứng chỉ khóa học. Loại chứng chỉ tùy <b>最大荷重</b> (saidai kajū, tải trọng tối đa) ghi trên xe, không phải khối lượng hàng đang nâng.
+391|Dưới 1 tấn: 特別教育
+392|Thời lượng
+393|12 giờ, khoảng 2 ngày
+394|Thi cuối khóa
+395|Không có
+396|Hãy hỏi công ty trước. Khóa này là trách nhiệm của công ty giao cho bạn dùng xe nâng và có thể tổ chức tại nơi làm việc.
+397|Nếu tự đăng ký, tìm trung tâm mở lớp フォークリフト特別教育.
+398|Học 6 giờ lý thuyết và 6 giờ thực hành.
+399|Nhận 修了証 (chứng chỉ) và giữ cẩn thận.
+400|Ví dụ chi phí: khoảng 8.200 yên cộng sách 2.000 yên tại một khóa của tỉnh Osaka. Nơi khác có thể khác.
+401|Từ 1 tấn trở lên: 技能講習
+402|11 đến 35 giờ
+403|Lý thuyết và thực hành
+404|Tìm 登録教習機関 (trung tâm đào tạo đã đăng ký) trong tỉnh của bạn.
+405|Hỏi xem có nhận người nước ngoài không, có tiếng Việt hoặc furigana không.
+406|Đăng ký bằng thẻ cư trú, ảnh và bằng lái Nhật nếu có.
+407|Học 11 giờ lý thuyết rồi thi viết.
+408|Thực hành tối đa 24 giờ rồi thi lái.
+409|Nhận 技能講習修了証. Chứng chỉ này cũng dùng được cho xe nâng dưới 1 tấn.
+410|Chọn khóa từ 1 tấn phù hợp với bạn
+411|Tình trạng của bạn
+412|Chi phí ước tính
+413|Không có bằng ô tô Nhật và chưa từng dùng xe nâng
+414|35 giờ
+415|Có bằng ô tô Nhật
+416|31 giờ
+417|Không có bằng, nhưng đã học 特別教育 và làm với xe nâng dưới 1 tấn ít nhất 6 tháng
+418|15 giờ
+419|Hãy hỏi
+420|Có bằng ô tô Nhật, đã học 特別教育 và làm xe nâng ít nhất 3 tháng; hoặc có bằng 大型特殊
+421|11 giờ
+422|Chi phí lấy từ tổng hợp của bên thứ ba và có thể đã tăng. Điều kiện lớp 11 và 15 giờ hơi khác nhau, thường cần giấy xác nhận kinh nghiệm của công ty. Bằng nước ngoài và bằng quốc tế thường được coi là không có bằng.
+423|Khóa học thân thiện với người nước ngoài
+424|<a>Tsukinowa</a>: có khóa tiếng Indonesia. Hãy hỏi xem có tiếng Việt không.
+425|<a>JAC</a>: khóa cho lao động ngành xây dựng. Kiểm tra ai được tham gia.
+426|<a>JC Forklift</a>: có hướng dẫn riêng cho người nước ngoài.
+427|Bộ Lao động Nhật có sách hỗ trợ bằng nhiều thứ tiếng. Hãy hỏi trung tâm đào tạo.
+428|Những điều hay nhầm
+429|Thông thường phải từ 18 tuổi trở lên.
+430|Chứng chỉ từ Việt Nam không có hiệu lực tại Nhật.
+431|Chứng chỉ này dùng trong khu vực làm việc. Lái xe nâng trên đường công cộng cần bằng lái phù hợp.
+432|Xe nâng đứng lái (リーチ) và xe đối trọng (カウンター) dùng cùng chứng chỉ nhưng cách lái khác nhau. Hãy xin luyện tập trước.
+433|Nếu bạn vẫn là thực tập sinh
+434|Hãy bàn trước với công ty và 監理団体 (kumiai), kể cả lịch nghỉ.
+435|Có chứng chỉ không có nghĩa là được làm thêm lái xe nâng.
+436|Chứng chỉ vẫn có hiệu lực sau khi bạn chuyển sang SSW.
+437|Mẫu câu gọi điện cho trung tâm đào tạo
+438|Tôi muốn học khóa xe nâng (từ 1 tấn trở lên).
+439|Người nước ngoài có học được không?
+440|Có sách tiếng Việt không?
+441|Tôi không có bằng lái Nhật. Tôi học khóa bao nhiêu giờ?
+442|Xin cho biết chi phí và giấy tờ cần thiết.
+443|Kaigo có thêm một kỳ thi: tiếng Nhật kaigo, ngoài JFT-Basic hoặc N4. Kỳ thi kỹ năng gồm 40 câu lý thuyết và 5 câu thực hành; ngôn ngữ thi có thể xem khi đăng ký. Điểm đỗ được quy định theo năm; số này dành cho năm tài chính 2026 (tháng 4/2026 đến tháng 3/2027).
+444|Thi kỹ năng
+445|45 câu, 60 phút
+446|Đỗ kỹ năng
+447|Tiếng Nhật kaigo
+448|15 câu, 30 phút
+449|Đỗ tiếng Nhật kaigo
+450|Nguyên tắc chăm sóc cơ bản
+451|~: giữ phẩm giá. Gọi bằng tên, không đối xử như trẻ con.
+452|~: hỗ trợ tự lập. Đừng làm thay việc họ vẫn tự làm được.
+453|~: người dùng tự quyết định. Đưa ra lựa chọn về quần áo, món ăn và hoạt động.
+454|Giữ riêng tư. Không nói về người dùng ngoài nơi làm việc và không đăng lên mạng xã hội.
+455|Cơ thể người cao tuổi và dấu hiệu sinh tồn
+456|Dấu hiệu sinh tồn: nhiệt độ, mạch, huyết áp và nhịp thở. Nếu khác thường, báo cho y tá.
+457|Người cao tuổi ít thấy khát nên dễ bị <b>脱水</b> (mất nước). Hãy mời uống nước đều đặn.
+458|<b>褥瘡</b> (jokusō, loét tì đè) hay xuất hiện ở xương cụt, gót chân và hông. Phòng ngừa bằng cách đổi tư thế, thường khoảng 2 giờ một lần, và giữ da sạch, khô.
+459|~: thức ăn hoặc chất lỏng lọt vào đường thở. Có thể gây viêm phổi.
+460|Sa sút trí tuệ và giao tiếp
+461|~: không chỉ trí nhớ mà cả nhận biết về thời gian, nơi chốn và con người cũng bị ảnh hưởng.
+462|Đừng cãi hay mắng. Hãy đón nhận cảm xúc trước, rồi nhẹ nhàng chuyển hướng.
+463|Nói từ phía trước, ngang tầm mắt, câu ngắn và chậm.
+464|~: lắng nghe chăm chú, kể cả nét mặt và giọng nói.
+465|Di chuyển và đi lại khi liệt nửa người
+466|Giải thích và xin phép trước khi chạm vào hoặc di chuyển.
+467|Từ giường sang xe lăn: đặt xe lăn ở bên <b>khỏe</b> (健側), khóa phanh và gập chỗ để chân.
+468|Khi đi bộ, người hỗ trợ đứng bên <b>liệt</b> (患側), hơi lùi về sau.
+469|Lên cầu thang với gậy: gậy, chân khỏe, chân liệt. Xuống: gậy, chân liệt, chân khỏe.
+470|Xuống dốc đứng bằng xe lăn: đi lùi chậm rãi.
+471|Ăn, mặc, tắm và vệ sinh
+472|Ăn: ngồi thẳng, cằm hơi cúi. Bắt đầu bằng đồ uống hoặc món ướt, đút miếng nhỏ và kiểm tra đã nuốt.
+473|Mặc quần áo: <b>脱健着患</b> (dakken chakkan). Cởi từ bên khỏe, mặc từ bên liệt.
+474|Tắm: nước khoảng 38 đến 40°C. Người hỗ trợ thử nhiệt độ trước, rồi dội từ chân.
+475|Vệ sinh: giữ riêng tư và đừng hối thúc. Lau từ trước ra sau để tránh nhiễm trùng.
+476|Rửa tay trước và sau mỗi việc. Đeo găng khi chạm vào dịch cơ thể.
+477|Thời gian và điểm đỗ lấy từ tổng hợp của bên thứ ba. Xem hướng dẫn mới nhất ở trang của đơn vị tổ chức, OTAFF.
+478|Hình thức
+479|80 phút
+480|Điểm đỗ
+481|Ngôn ngữ
+482|JFT-Basic hoặc N4
+483|Ba nguyên tắc phòng ngộ độc thực phẩm
+484|~: không để dính. Rửa tay, tách riêng dụng cụ cho đồ sống và đồ chín.
+485|~: không để sinh sôi. Bảo quản lạnh nhanh.
+486|~: tiêu diệt. Gia nhiệt và khử trùng.
+487|Chuẩn gia nhiệt: phần giữa đạt <b>75°C trong 1 phút</b> trở lên. Với nguy cơ norovirus, <b>85 đến 90°C trong 90 giây</b> trở lên.
+488|Chuẩn bảo quản: tủ mát 10°C trở xuống, tủ đông −15°C trở xuống.
+489|Nguyên nhân ngộ độc hay ra thi
+490|<b>Salmonella</b>: trứng và thịt.
+491|<b>Campylobacter</b>: thịt gà chưa chín.
+492|<b>Vibrio parahaemolyticus</b> (腸炎ビブリオ): cá biển và động vật có vỏ. Yếu với nước ngọt.
+493|<b>Staphylococcus aureus</b> (黄色ブドウ球菌): vết thương ở tay. Độc tố chịu nhiệt, nên người bị thương ở tay không được chạm vào thực phẩm.
+494|<b>Norovirus</b>: động vật có vỏ và người nhiễm, hay gặp vào mùa đông. Cồn ít hiệu quả; dùng clo (次亜塩素酸ナトリウム).
+496|Hệ thống kiểm soát mối nguy ở từng công đoạn, không chỉ kiểm tra thành phẩm.
+497|Ba loại mối nguy: <b>sinh học</b> (vi khuẩn, virus), <b>hóa học</b> (chất tẩy, chất gây dị ứng), <b>vật lý</b> (kim loại, thủy tinh, tóc).
+498|Bảy nguyên tắc: phân tích mối nguy, xác định điểm kiểm soát tới hạn (CCP), đặt giới hạn tới hạn, giám sát, khắc phục, kiểm chứng và ghi chép.
+499|Ví dụ CCP: gia nhiệt và dò kim loại.
+500|Vệ sinh cá nhân và 5S
+501|Trình tự vào xưởng: đồ làm việc và mũ trùm tóc, con lăn bụi, rửa tay, khử trùng, rồi đeo găng. Hãy theo trình tự của nhà máy bạn.
+502|Tháo nhẫn, đồng hồ và phụ kiện. Móng tay ngắn, không sơn.
+503|Nếu tiêu chảy, nôn, sốt hoặc tay bị thương, hãy báo trước khi làm việc.
+504|5S: <b>整理</b> seiri (sàng lọc), <b>整頓</b> seiton (sắp xếp), <b>清掃</b> seisō (sạch sẽ), <b>清潔</b> seiketsu (săn sóc), <b>しつけ</b> shitsuke (sẵn sàng). Ngành thực phẩm thường thêm rửa và khử trùng thành 7S.
+505|An toàn lao động
+506|Tắt máy và chắc chắn máy đã dừng hẳn trước khi vệ sinh hoặc lấy vật bị kẹt.
+507|Tuyệt đối không tháo tấm chắn bảo vệ của máy.
+508|Sàn ướt gây trượt ngã, một trong những tai nạn thường gặp nhất. Lau khô ngay.
+509|Nâng vật nặng bằng cách gập gối, lưng thẳng, giữ vật sát người.
+510|~: sự cố suýt xảy ra. Vẫn phải báo cáo dù không ai bị thương.
+511|Chọn một kỳ thi: trồng trọt tổng hợp (耕種農業全般) hoặc chăn nuôi tổng hợp (畜産農業全般). Giáo trình chính thức của Phòng Nông nghiệp Quốc gia Nhật Bản miễn phí bằng nhiều thứ tiếng. Hãy kiểm tra xem có tiếng Việt không.
+512|Lựa chọn
+513|Trồng trọt hoặc chăn nuôi
+514|Cách thi
+515|Máy tính (CBT)
+516|Ngôn ngữ thi
+517|Tiếng địa phương và tiếng Nhật
+518|Tiếng Nhật
+519|Đất tốt
+520|~: hạt đất kết thành viên nên thoát nước tốt mà vẫn giữ ẩm.
+521|Đất Nhật thường chua do mưa nhiều. Vôi (石灰, sekkai) dùng để tăng độ pH.
+522|Nhiều loại rau hợp với pH khoảng 6,0 đến 6,5. Việt quất và chè thích đất chua.
+523|~: trở ngại do trồng liên tục cùng một loại cây. Khắc phục bằng luân canh.
+524|Phân bón
+525|~: giúp lá và thân phát triển.
+526|~: cho hoa và quả.
+527|~: cho rễ và sức chống chịu của cây.
+528|<b>元肥</b> (motogoe): phân bón lót trước khi trồng. <b>追肥</b> (tsuihi): phân bón thúc trong lúc cây lớn.
+529|Trồng và chăm sóc
+530|Hạt thường cần ba điều để nảy mầm: nước, nhiệt độ thích hợp và oxy.
+531|~: màng phủ đất để hạn chế cỏ dại, giữ ẩm và điều hòa nhiệt độ.
+532|~: nhổ bớt cây con để có khoảng cách phù hợp.
+533|~: bấm ngọn để điều chỉnh sinh trưởng.
+534|~: ghép cây, ví dụ để tránh bệnh từ đất.
+535|Dùng thuốc trừ sâu an toàn
+536|Làm theo nhãn: cây được phép, liều lượng, số lần dùng và thời gian cách ly trước thu hoạch.
+537|Tính pha loãng: <b>thể tích dung dịch ÷ số lần pha</b>. Với 10 L dung dịch pha 1.000 lần, dùng 10 mL thuốc.
+538|Đeo khẩu trang, kính, găng tay và mặc áo dài tay. Phun khi gió thổi từ sau lưng và tránh giờ nóng.
+539|Không đổ thuốc sang chai nước uống. Cất trong tủ khóa và ghi lại mỗi lần dùng.
+540|Chăn nuôi
+541|Thời gian mang thai: bò khoảng 280 ngày, lợn khoảng 114 ngày. Trứng gà nở sau khoảng 21 ngày.
+542|Chu kỳ động dục của bò và lợn khoảng 21 ngày.
+543|Bò là động vật nhai lại có bốn dạ dày.
+544|Phòng bệnh: khử trùng ủng và xe ở lối vào, hạn chế người ngoài.
+545|Đến gần bò nhẹ nhàng, lên tiếng trước và không đứng ngay phía sau.
+546|An toàn máy móc
+547|Tai nạn chết người nhiều nhất là máy kéo bị lật. Dùng loại có khung an toàn (安全フレーム) và thắt dây an toàn.
+548|Tắt máy trước khi đổ nhiên liệu, vệ sinh hoặc lấy vật bị kẹt.
+549|Không đeo găng vải gần bộ phận quay.
+550|Mùa hè: bổ sung nước và muối đều đặn để phòng <b>熱中症</b> (sốc nhiệt).
+551|Số câu, thời gian và điểm đỗ của ngành này chưa được chúng tôi xác nhận từ nguồn chính thức. Xem hướng dẫn của đơn vị tổ chức trước khi đăng ký.
+552|Phán đoán và thực hành
+553|Nội dung thực hành
+554|Vệ sinh tòa nhà
+555|Xem chi tiết
+556|Hiệp hội tổ chức
+557|Trình tự làm việc
+558|Từ trên xuống dưới, để bụi rơi cũng được dọn.
+559|Từ trong ra phía cửa, để không giẫm lại lên sàn sạch.
+560|Đổ rác và dọn bụi khô trước, rồi mới lau ướt.
+561|Tách dụng cụ theo khu vực. Khăn nhà vệ sinh không dùng cho văn phòng hay bếp; thường phân biệt bằng màu.
+562|Chọn chất tẩy rửa
+563|<b>中性</b> (trung tính): vết bẩn nhẹ hằng ngày, an toàn với hầu hết vật liệu.
+564|<b>アルカリ性</b> (kiềm): dầu mỡ và vết bẩn cứng đầu, cũng làm bong lớp sáp.
+565|<b>酸性</b> (axit): cặn nước và cặn nước tiểu ở nhà vệ sinh. Làm hỏng đá hoa cương và kim loại.
+566|Pha theo nhãn, thử ở chỗ khuất rồi rửa lại bằng nước.
+567|Nguy hiểm khi trộn hóa chất
+568|~: không được trộn, nguy hiểm.
+569|Chất tẩy clo trộn với axit sinh ra khí clo độc, có thể chết người.
+570|Mở thông gió, đeo găng cao su và kính.
+571|Nếu dính vào mắt: rửa ngay bằng nước chảy thật lâu, rồi đi khám.
+572|Sàn, kính và nhà vệ sinh
+573|Đặt biển <b>清掃中</b> (seisōchū) trước khi lau sàn.
+574|Sàn đàn hồi như PVC được phủ sáp. Bôi mỏng và đều, để khô rồi phủ lớp tiếp.
+575|Kính: làm ướt bằng nước rửa, kéo bằng gạt kính, rồi lau mép.
+576|Nhà vệ sinh: đặt biển, thông gió, dọn từ chỗ ít bẩn đến chỗ bẩn nhất, bổ sung giấy và xà phòng.
+577|An toàn và thái độ
+578|Thang gấp: mở hết, khóa lại và không đứng ở bậc trên cùng.
+579|Máy đánh sàn: kiểm tra dây điện, không cán lên dây, rút ở phích cắm chứ không kéo dây.
+580|Chào người trong tòa nhà và nhường đường.
+581|Đồ có vẻ bị bỏ quên thì không vứt. Giao cho người phụ trách.
+582|Thời gian và điểm đỗ lấy từ tổng hợp của bên thứ ba. Xem hướng dẫn của OTAFF và kiểm tra có tiếng Việt không.
+583|Bài học
+584|Vệ sinh, nấu ăn, phục vụ
+585|Tuổi dự thi
+586|Từ 17 tuổi
+587|Phục vụ khách
+588|Khách đến: <b>いらっしゃいませ。何名様ですか</b> (irasshaimase, nan-mei-sama desu ka), “xin chào quý khách, mình đi mấy người ạ?”
+589|Nhận gọi món: <b>ご注文はお決まりですか</b> (go-chūmon wa okimari desu ka). Luôn nhắc lại món.
+590|Nhận lời: <b>かしこまりました</b> (kashikomarimashita).
+591|Nhờ khách chờ: <b>少々お待ちください</b> (shōshō omachi kudasai).
+592|Khách về: <b>ありがとうございました</b> (arigatō gozaimashita).
+593|Xử lý phàn nàn và dị ứng
+594|Phàn nàn: xin lỗi trước (<b>申し訳ございません</b>), nghe hết, rồi gọi người phụ trách.
+595|Dị ứng: không trả lời đoán chừng. Hãy xác nhận với bếp.
+596|Chất gây dị ứng chính gồm tôm, cua, óc chó, lúa mì, soba, trứng, sữa và lạc. Danh sách chính thức có thể tăng thêm.
+597|Một lượng rất nhỏ cũng có thể gây chết người, nên phải tách riêng dụng cụ nấu.
+598|Thuật ngữ nấu ăn
+599|<b>焼く</b> yaku (nướng), <b>煮る</b> niru (kho, ninh), <b>蒸す</b> musu (hấp), <b>揚げる</b> ageru (chiên ngập dầu), <b>炒める</b> itameru (xào), <b>茹でる</b> yuderu (luộc).
+600|Kiểu cắt: <b>千切り</b> sengiri (thái sợi), <b>みじん切り</b> mijingiri (băm nhỏ), <b>輪切り</b> wagiri (cắt khoanh).
+601|Tách riêng thớt cho thịt, cá và rau.
+602|Rã đông trong tủ mát, không để ở nhiệt độ phòng.
+603|Vệ sinh nhà bếp
+604|Giữ ba nguyên tắc: không để dính, không để sinh sôi, tiêu diệt.
+605|~: vào trước dùng trước.
+606|Đồ sống ở ngăn dưới tủ lạnh, đồ ăn ngay ở trên, để nước nhỏ xuống không làm bẩn.
+607|Rửa tay sau khi chạm thịt sống, tiền, rác và sau khi đi vệ sinh.
+608|An toàn trong bếp
+609|Dầu cháy: <b>không được dội nước</b>. Tắt bếp nếu an toàn, rồi dùng bình chữa cháy.
+610|Bỏng: làm mát ngay dưới vòi nước chảy.
+611|Không để dao trong bồn rửa có nước.
+612|Bình chữa cháy: rút chốt, hướng vòi vào gốc lửa, bóp cần.
+613|Công ty có nhận SSW ngành {0} không?
+614|Chính thức làm việc theo SSW 1 ngành {0}.
+615|Chụp ảnh 在留カード và ghi lại ngày hết hạn
+616|Mục tiêu tiếp theo của {0}
+617|Đã xong {0} trên {1} việc
+618|Điểm cao nhất {0} trên {1}
+619|Tiếp tục hành trình
+620|Biển 「立入禁止」 nghĩa là gì?
+621|Cấm vào
+622|Cấm hút thuốc
+623|Cửa thoát hiểm
+624|立入 = vào, 禁止 = cấm.
+625|Bạn về trước đồng nghiệp. Bạn nói gì?
+626|Osaki ni shitsurei shimasu: xin phép tôi về trước.
+627|Bạn lỡ làm hỏng dụng cụ. Việc đầu tiên?
+628|Báo ngay cho cấp trên
+629|Lặng lẽ tự sửa
+630|Chờ được hỏi
+631|Đây là hōkoku. Sự cố cần báo sớm nhất để không lớn thêm.
+632|Số gọi xe cấp cứu ở Nhật?
+633|119 cho cấp cứu và cứu hỏa, 110 cho cảnh sát.
+634|で chỉ nơi diễn ra hoạt động.
+635|「触らないでください」 nghĩa là gì?
+636|Xin đừng chạm vào
+637|Mời chạm vào
+638|Phải chạm vào
+639|Mẫu 〜ないでください là lời cấm lịch sự.
+640|Bộ phận cơ thể bị đau đi với が.
+641|〜てから nghĩa là làm A xong rồi mới làm B.
+642|「天地無用」 trên thùng nghĩa là gì?
+643|Không được lật ngược
+644|Được lật ngược
+645|Tránh nước
+646|Bẫy kinh điển: 無用 ở đây mang nghĩa cấm.
+647|Thùng 50 × 40 × 30 cm. Thể tích là bao nhiêu?
+652|Mỗi lớp 8 thùng, 5 lớp, mỗi thùng 12 kg. Tổng khối lượng?
+656|8 × 5 = 40 thùng, 40 × 12 = 480 kg.
+657|Để lái xe nâng 1,5 tấn, bạn cần gì?
+658|Bằng của Việt Nam
+659|Từ 1 tấn trở lên cần ginō kōshū tại Nhật.
+660|Xe nâng ghi 最大荷重 900 kg. Đào tạo tối thiểu bạn cần?
+661|Không cần đào tạo
+662|Dưới 1 tấn chỉ cần tokubetsu kyōiku. Căn cứ là tải trọng tối đa của xe.
+663|Khi 検品, số lượng thiếu 2 so với chứng từ. Bạn làm gì?
+664|Báo cho người phụ trách
+665|Sửa số trên chứng từ
+666|Cứ làm tiếp
+667|Chênh lệch phải được ghi lại và báo trước khi cất hàng.
+668|Cách xếp mỗi lớp xoay 90 độ gọi là gì?
+669|Kōgo retsuzumi chắc hơn bōzumi.
+670|Hàng trên xe nâng cao và che tầm nhìn phía trước. Lái thế nào?
+671|Chạy lùi
+672|Tiến nhanh hơn
+673|Tiến với càng giơ cao
+674|Tầm nhìn phải thoáng và hàng giữ ở thấp.
+675|Lấy tổng số của mọi đơn trước rồi chia theo điểm đến gọi là gì?
+676|Giống như gieo hạt (種まき) đến từng điểm đến.
+677|Người dùng liệt bên trái. Khi mặc áo, bắt đầu từ đâu?
+678|Tay trái
+679|Tay phải
+680|Cả hai tay cùng lúc
+681|Dakken chakkan: cởi từ bên khỏe, mặc từ bên liệt.
+682|Người dùng liệt bên phải sẽ chuyển sang xe lăn. Đặt xe lăn ở đâu?
+683|Bên trái người dùng
+684|Bên phải người dùng
+685|Phía sau giường
+686|Xe lăn ở bên khỏe để họ tự chống đỡ bằng sức mình.
+687|Tư thế ăn an toàn để tránh goen?
+688|Ngồi thẳng, cằm hơi cúi
+689|Nằm ngửa
+690|Ngửa đầu ra sau
+691|Cúi cằm giúp thức ăn vào thực quản, không vào đường thở.
+692|Người bị sa sút trí tuệ nói “Tôi muốn về nhà” dù đây là nhà họ. Cách ứng xử tốt nhất?
+693|Đón nhận cảm xúc và hỏi nhẹ nhàng
+694|Khẳng định là họ sai
+695|Phớt lờ
+696|Cãi lại làm họ lo thêm. Hãy lắng nghe trước rồi nhẹ nhàng chuyển hướng.
+697|Người dùng tự cài cúc áo được nhưng chậm. Bạn nên?
+698|Chờ và chỉ giúp phần không làm được
+699|Cài hết cho nhanh
+700|Đổi sang áo không có cúc
+701|Đây chính là jiritsu shien, hỗ trợ tự lập.
+702|Lên cầu thang với gậy, thứ tự đúng?
+703|Gậy, chân khỏe, chân liệt
+704|Gậy, chân liệt, chân khỏe
+705|Chân liệt, gậy, chân khỏe
+706|Lên thì chân khỏe trước, xuống thì chân liệt trước.
+707|Nơi hay bị jokusō khi nằm ngửa?
+708|Xương cụt
+709|Bụng
+710|Mặt trước đầu gối
+711|Vùng xương nhô ra và bị đè có nguy cơ cao nhất.
+712|Bạn thấy da người dùng đỏ khác thường. Bạn làm gì?
+713|Báo cho y tá hoặc cấp trên
+714|Tự bôi thuốc
+715|Đợi đến mai
+716|Điều trị không thuộc thẩm quyền nhân viên kaigo. Quan sát rồi báo cáo.
+717|Chuẩn chung về nhiệt độ và thời gian gia nhiệt phần giữa thực phẩm?
+718|75°C trong 1 phút trở lên
+719|50°C trong 1 phút
+720|60°C trong 10 giây
+721|Với nguy cơ norovirus dùng 85 đến 90°C trong 90 giây trở lên.
+722|Tóc lẫn vào sản phẩm. Đây là mối nguy loại gì?
+723|Vật lý
+724|Sinh học
+725|Hóa học
+726|Dị vật như tóc, kim loại và thủy tinh là mối nguy vật lý.
+727|Tay bạn bị thương. Phải làm gì?
+728|Báo trước khi bắt đầu làm
+729|Vẫn làm như thường
+730|Chỉ cần đeo nhẫn
+731|Vết thương có thể mang Staphylococcus aureus, độc tố của nó chịu nhiệt.
+732|Chất khử trùng hiệu quả với norovirus?
+733|Natri hypoclorit (clo)
+734|Nước lạnh
+735|Chỉ cồn
+736|Norovirus tương đối kháng cồn.
+737|「消費期限」 nghĩa là gì?
+738|Hạn sử dụng an toàn
+739|Dùng ngon nhất trước, về chất lượng
+740|Ngày sản xuất
+741|賞味期限 nói về chất lượng; 消費期限 nói về an toàn.
+742|Có vật kẹt trong máy. Bước đầu tiên?
+743|Tắt máy
+744|Lấy nhanh bằng tay
+745|Dùng gậy đẩy khi máy đang chạy
+746|Chắc chắn máy dừng hẳn rồi mới chạm vào.
+747|CCP trong HACCP là gì?
+748|Điểm kiểm soát tới hạn
+749|Sổ vệ sinh cá nhân
+750|Cách đóng gói
+751|Công đoạn bắt buộc kiểm soát để mối nguy bị loại bỏ hoặc giảm đến mức an toàn.
+752|整頓 (seiton) nghĩa là gì?
+753|Sắp xếp để dễ tìm
+754|Bỏ thứ không cần
+755|Lau sàn
+756|Phân loại và bỏ thứ không cần là 整理 (seiri).
+757|Chất nào trong phân bón chủ yếu giúp lá phát triển?
+758|Đạm (nitơ)
+759|Lân (phosphat)
+760|Kali
+761|N cho lá và thân, P cho hoa và quả, K cho rễ.
+762|Pha 10 L dung dịch thuốc loãng 1.000 lần cần bao nhiêu thuốc?
+767|Đất quá chua. Cần thêm gì?
+768|Vôi
+769|Muối
+770|Thuốc trừ sâu
+771|Vôi (石灰) làm tăng pH của đất.
+772|Trở ngại do trồng liên tục cùng loại cây gọi là gì?
+773|Rensaku shōgai. Phòng bằng luân canh.
+774|Bò mang thai khoảng bao lâu?
+775|280 ngày
+776|114 ngày
+777|21 ngày
+778|114 ngày là lợn; 21 ngày là trứng gà.
+779|マルチ (màng phủ) dùng để làm gì?
+780|Hạn chế cỏ dại và giữ ẩm
+781|Đuổi chim
+782|Bổ sung đạm
+783|Màng phủ còn giúp điều hòa nhiệt độ đất.
+784|Hướng phun thuốc trừ sâu đúng?
+785|Gió thổi từ sau lưng bạn
+786|Quay mặt ngược gió
+787|Hướng nào cũng được
+788|Để thuốc không bay ngược vào người bạn.
+789|追肥 (tsuihi) là gì?
+790|Phân bón thúc khi cây đang lớn
+791|Phân bón lót trước khi trồng
+792|Đất ruộng lúa
+793|Phân bón lót gọi là 元肥 (motogoe).
+794|Chất tẩy cho cặn nước tiểu ở nhà vệ sinh?
+795|Axit
+796|Kiềm
+797|Trung tính
+798|Axit hòa tan cặn khoáng.
+799|Chất tẩy clo không được trộn với gì?
+800|Chất tẩy axit
+801|Nước
+802|Giẻ lau
+803|Hỗn hợp sinh ra khí clo độc.
+804|Trình tự dọn phòng đúng?
+805|Từ trên xuống dưới
+806|Từ dưới lên trên
+807|Sàn trước, rồi kệ
+808|Bụi rơi xuống nên sàn làm cuối cùng.
+809|Trước khi lau sảnh, đặt biển gì?
+810|Seisōchū: đang dọn vệ sinh, để người khác không trượt ngã.
+811|Chất tẩy cho vết dầu?
+812|Chỉ nước
+813|Kiềm phân giải dầu mỡ.
+814|Trên bàn có thứ trông như rác. Bạn làm gì?
+815|Hỏi hoặc báo trước
+816|Vứt ngay
+817|Mang về nhà
+818|Có thể là đồ quan trọng của người trong tòa nhà.
+819|Sàn đá hoa cương không được dính gì?
+820|Chất tẩy axit
+821|Chất tẩy trung tính
+822|Nước sạch
+823|Axit ăn mòn đá hoa cương.
+824|Dầu trong chảo bốc cháy. Điều gì bị cấm?
+825|Dội nước
+826|Tắt bếp
+827|Dùng bình chữa cháy
+828|Nước làm dầu bắn tung và lửa bùng lớn.
+829|Khách hỏi món có đậu hạt không, bạn không chắc. Bạn làm gì?
+830|Xác nhận với bếp
+831|Trả lời “chắc là không”
+832|Bảo khách ăn thử
+833|Dị ứng có thể chết người; đừng đoán.
+834|Câu lịch sự khi nhận gọi món?
+835|Kashikomarimashita: vâng, tôi hiểu rồi ạ.
+836|Nguyên liệu nào để ở ngăn dưới cùng tủ lạnh?
+837|Thịt sống
+838|Salad ăn ngay
+839|Bánh ngọt
+840|Để nước nhỏ xuống không làm bẩn đồ ăn ngay.
+841|「揚げる」 nghĩa là gì?
+842|Chiên ngập dầu
+843|Hấp
+844|Nướng
+845|Tempura và karaage được làm bằng cách ageru.
+846|FIFO (先入先出) là gì?
+847|Vào trước dùng trước
+848|Hàng mới dùng trước
+849|Hàng to dùng trước
+850|Để không có nguyên liệu quá hạn.
+851|Cách rã đông thịt an toàn?
+852|Trong tủ mát
+853|Để trên bàn qua đêm
+854|Phơi nắng
+855|Ở nhiệt độ phòng vi khuẩn sinh sôi nhanh.
+856|Đỗ kỳ thi SSW: {0}
+857|Học xong <a href="#{1}">bài {0}</a> và giáo trình chính thức
+858|Đạt điểm tối đa câu đố {0}
+859|Mục tiêu tiếp theo, giai đoạn {0}
+860|Từ nay đến {0}
+861|{0} đến {1}
+862|Hiện tại
+864|Đổi tháng nếu ngày chính xác thay đổi, mọi lịch bên dưới sẽ đổi theo. Một số giai đoạn diễn ra cùng lúc.
+865|Thu thập thông tin cá nhân
+866|Kết quả:
+867|Bạn biết ngày chính xác và mọi giấy tờ đều an toàn.
+868|Hỏi kumiai ngày chính xác kết thúc thực tập, rồi chọn tháng ở trên
+869|Gom chứng chỉ và kết quả thi vào một bìa hồ sơ
+870|Đảm bảo không nợ thuế, lương hưu và bảo hiểm
+871|Nếu không theo kế hoạch
+872|Nếu còn nợ, hãy đến tòa thị chính hỏi cách trả góp. Đừng đợi đến lúc đổi tư cách.
+873|Nói chuyện với công ty và kumiai
+874|Lịch thi 3級 và kế hoạch sau thực tập đã rõ ràng.
+875|Kumiai: hỏi lịch thi 3級 và quy định sau khi hết thực tập
+876|Kumiai: hỏi chế độ mới từ tháng 4 năm 2027 ảnh hưởng thế nào đến bạn
+877|Mẫu câu có thể dùng
+878|Với kumiai
+879|Kỳ thi 3級 của tôi là khi nào?
+880|Sau khi hết thực tập, tôi muốn đổi sang SSW tại Nhật. Tôi xin tư vấn được không?
+881|Cẩn thận
+882|Nếu được hỏi về ngành mục tiêu, hãy trả lời thật. Đừng nói muốn bỏ giữa chừng và đừng ký giấy tờ bạn chưa hiểu.
+883|Nếu công ty hoặc kumiai từ chối giúp, hãy hỏi thẳng Cục Xuất nhập cảnh. Có vấn đề nghiêm trọng thì liên hệ OTIT.
+885|Giấy chứng nhận đỗ kỳ thi kỹ năng ngành mục tiêu.
+886|Xem lịch, ngôn ngữ thi và điều kiện ở trang của đơn vị tổ chức
+889|Đăng ký thi, nhắm lần thi đầu vào đầu giai đoạn này
+890|Thi đỗ
+891|Nếu trượt, thi lại sớm nhất theo quy định. Phương án B: SSW 1 ở ngành thực tập hiện tại nếu loại công việc phù hợp.
+892|Đỗ kỳ thi 3級 và hoàn thành thực tập
+893|技能実習2号 hoàn thành tốt nên được miễn thi tiếng Nhật.
+894|Nhờ công ty cho luyện đề và thực hành 3級
+895|Đỗ kỳ thi thực hành 3級 theo lịch của kumiai
+896|Xin bản sao chứng chỉ và giấy hoàn thành thực tập
+897|Lấy JFT-Basic hoặc N4 để dự phòng
+898|Đỗ kỳ thi tiếng Nhật kaigo
+899|Với công ty
+900|Có thể giúp tôi luyện thi 3級 không?
+901|Nếu trượt 3級, hỏi kumiai về thi lại và 評価調書.
+902|Tìm việc
+903|Hợp đồng lao động với công ty có thể nhận SSW.
+904|Viết 履歴書 với đầy đủ chứng chỉ và kinh nghiệm làm việc
+905|Tìm qua Hello Work, công ty môi giới có phép và nộp đơn trực tiếp
+906|Chắc chắn công ty nhận được SSW ngành này
+907|Phỏng vấn, nên hơn một công ty
+908|So sánh lương, khấu trừ, tăng ca, chỗ ở và ca đêm
+909|Ký hợp đồng sau khi đủ điều kiện thi
+910|Khi hợp đồng đã chắc, báo công ty và kumiai rằng bạn không tiếp tục
+911|Với công ty mới
+913|Tôi có được công ty tuyển dụng trực tiếp không?
+914|Công ty môi giới ở Nhật về nguyên tắc không được thu phí của người tìm việc. Nếu bị đòi tiền để “đảm bảo được nhận”, hãy từ chối.
+915|Nếu chưa tìm được, hãy mở rộng sang tỉnh khác và dùng nhiều hơn một công ty môi giới.
+916|Đổi sang SSW 1
+917|Giấy phép mới có tên công ty mới của bạn.
+918|Nhờ công ty mới chuẩn bị phần giấy tờ của họ
+919|Chuẩn bị hộ chiếu, thẻ cư trú, ảnh và giấy chứng nhận đỗ
+920|Lấy 課税証明書 và 納税証明書 ở tòa thị chính
+921|Khám sức khỏe (健康診断)
+922|Nộp cho Cục Xuất nhập cảnh trước khi hết hạn lưu trú
+923|Chuẩn bị lệ phí, ví dụ ¥33.000 cho giấy phép 1 năm tại quầy
+924|Nếu gần hết hạn mà giấy tờ chưa đủ, hỏi Cục Xuất nhập cảnh về 特定活動（6月・就労可）.
+925|Bắt đầu làm việc
+927|Có giấy phép mới trong tay trước ngày làm đầu tiên
+928|Làm thủ tục chuyển địa chỉ và bảo hiểm ở tòa thị chính
+929|Chia tay lịch sự và xin các giấy tờ cuối, gồm 源泉徴収票
+930|Ngày làm việc đầu tiên
+931|Nếu chưa có giấy phép thì chưa được làm, dù đã có hợp đồng.
+932|Lộ trình đến SSW của {0}
+933|Đăng nhập với {0}.
+934|Làm xong một việc, đánh dấu, rồi sang mục tiêu tiếp theo.
+935|Sống tại
+936|Sửa thông tin
+937|Lộ trình của tôi
+938|Viết câu hỏi mới
+939|Câu hỏi
+940|Ví dụ: cần xin kumiai giấy tờ gì?
+941|Lưu câu hỏi
+942|Sao chép tất cả
+943|Dữ liệu của bạn
+944|Đăng xuất
+945|Xóa tài khoản và toàn bộ dữ liệu
+952|Tìm và học giáo trình chính thức của ngành này
+1003|{0} là ngành mới từ tháng 1 năm 2026. Hãy chắc chắn kỳ thi và việc tiếp nhận đã bắt đầu.
+1004|Công ty: xin phép và xin nghỉ để học xe nâng
+1005|Công ty: hỏi xem có hỗ trợ học phí không
+1006|Tôi muốn lấy chứng chỉ xe nâng. Tôi xin nghỉ để học được không?
+1007|Lấy bằng xe nâng
+1008|Có 技能講習修了証 cho xe từ 1 tấn trở lên.
+1009|Gọi trung tâm đào tạo gần nhất: chắc chắn họ nhận người nước ngoài
+1010|Chọn ngày hợp với lịch nghỉ, đăng ký rồi đóng tiền
+1011|Học khóa: 5 ngày, hoặc 4 ngày nếu có bằng ô tô Nhật
+1012|Đỗ bài thi cuối và giữ chứng chỉ
+1013|Nếu hết chỗ, học sau kỳ thi hoặc sau khi đi làm. Bằng này không phải điều kiện của SSW kho vận.
+1015|Hỏi ClassNK: tư cách hiện tại có được thi không, và khi nào có thi máy tính
+1018|Chắc chắn công ty nhận được SSW ngành này và tuyển dụng trực tiếp
+1024|技能実習2号 hoàn thành tốt nên được miễn thi kỹ năng và tiếng Nhật.
+1025|Tốt nghiệp
+1026|Xác định ngày mục tiêu, rồi chọn tháng ở trên
+1027|Chắc chắn tư cách của bạn đổi được
+1028|Không có vấn đề nào khiến hồ sơ bị từ chối.
+1029|Hỏi Cục Xuất nhập cảnh (0570-013904) xem tư cách của bạn có đổi sang SSW 1 được không
+1030|Đảm bảo làm thêm không quá 28 giờ mỗi tuần
+1031|Giữ chuyên cần và xin trường giấy chuyên cần, bảng điểm
+1032|Nếu trường hợp phức tạp, hỏi 行政書士 (chuyên viên tư vấn có giấy phép).
+1033|Nếu trượt, thi lại sớm nhất theo quy định.
+1034|Đỗ kỳ thi tiếng Nhật
+1035|JFT-Basic 200 điểm hoặc JLPT N4.
+1036|Học <a>tiếng Nhật trong công việc</a> và <a>từ vựng</a>
+1037|Đỗ JFT-Basic hoặc JLPT N4
+1038|JFT-Basic tổ chức thường xuyên hơn JLPT nên dễ thi lại hơn.
+1039|Tháng muốn chuyển việc
+1040|Xem lại hợp đồng hiện tại
+1041|Bạn biết quy định nghỉ việc và thời gian SSW 1 còn lại.
+1042|Đọc quy định nghỉ việc trong hợp đồng
+1043|Tính thời gian SSW 1 còn lại, tổng tối đa 5 năm
+1044|Đừng nghỉ trước khi có hợp đồng mới và đừng làm ở nơi mới trước khi có giấy phép.
+1045|Nếu đã lỡ nghỉ, báo Cục Xuất nhập cảnh trong 14 ngày và nhanh chóng tìm công ty mới.
+1046|Khi hợp đồng đã chắc, báo công ty hiện tại theo quy định hợp đồng
+1047|Đổi giấy phép sang công ty mới
+1048|Hết hạn lưu trú
+1049|Đảm bảo công việc hiện tại đúng với giấy phép
+1050|Đọc lại bài rồi thử lại.
+1051|Cần ôn lại
+1052|Làm lại câu đố
+1053|Đọc bài học
+1054|Gần được rồi. Ôn lại chương của những câu sai.
+1055|Daruma đủ hai mắt, dấu hiệu đã đạt mục tiêu
+1056|Tốt lắm, bạn đã nắm vững phần này.
+1057|Đúng rồi.
+1058|Câu tiếp theo
+1059|Chưa đúng.
+1060|Xóa câu hỏi {0}
+1061|Xóa
+1062|Lưu thay đổi
+1063|Hủy
+1064|Menu
+1065|Trang chủ
+1066|Đổi tư cách
+1067|Từ vựng
+1068|Câu đố
+1069|Lộ trình
+1070|Nội dung ở đây là tóm tắt để học, không phải giáo trình chính thức, và câu đố do chúng tôi tự soạn, không phải đề thi thật. Quy định được tổng hợp đến tháng 12 năm 2026 và có thể thay đổi. Luôn kiểm tra <a>Cục Xuất nhập cảnh Nhật Bản</a>, <a>JFT-Basic</a>, <a>Prometric</a> và đơn vị tổ chức thi của ngành bạn.
+1071|Bản dịch này chưa được người bản ngữ kiểm tra. Nếu thấy lạ, hãy đối chiếu với văn bản tiếng Nhật chính thức.
+1072|Làm ngay bây giờ
+1073|Tháng này
+1074|Đã xong mọi giai đoạn. Chúc mừng!
+1075|Đã xong mọi giai đoạn
+1076|Xong
+1077|Học SSW
+1078|Bạn chắc chứ? Nhấn lần nữa để xóa
+1079|Dữ liệu chưa đủ. Hãy sao chép lại toàn bộ.
+1080|Đã sao chép.
+1081|Không sao chép được. Hãy bôi đen rồi tự sao chép.
+1082|Đã xóa câu hỏi.
+1083|Đã lưu.
+1084|Chưa lưu được. Kiểm tra kết nối rồi thử lại.
+1085|Đã thêm câu hỏi.
+1086|Chưa lưu được. Hãy thử lại.
+1087|Đang lưu…
+1088|Không có kết nối. Đừng đóng trang này vội.
+1089|Trình duyệt chặn cửa sổ Google. Hãy cho phép pop-up cho trang này rồi thử lại.
+1090|Không có kết nối. Hãy thử lại.
+1091|Địa chỉ trang này chưa được đăng ký trong Firebase.
+1092|Chưa thành công. Nếu bạn mở liên kết này trong LINE, Instagram hoặc Facebook, hãy mở bằng Safari hoặc Chrome.
+1093|Nội dung

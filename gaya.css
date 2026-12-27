@@ -15,7 +15,8 @@ p{margin:0;max-width:66ch}a{color:var(--link)}ul{padding-left:1.2em;margin:12px 
 .band{padding:clamp(40px,6vw,76px) max(16px,calc((100vw - 1160px)/2),4vw)}.soft{background:var(--soft)}
 .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.mut{color:var(--mut);font-size:16px}
 /* menu */
-nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:10px max(12px,calc((100vw - 1160px)/2),4vw);background:var(--bg);position:sticky;top:0;z-index:5;box-shadow:0 1px 0 var(--line)}
+header{display:flex;align-items:center;position:sticky;top:0;z-index:5;background:var(--bg);box-shadow:0 1px 0 var(--line);padding-left:max(12px,calc((100vw - 1160px)/2),4vw);min-height:64px}.bhs{flex:none;display:flex;align-items:center;gap:6px}.bhs select{min-height:44px;width:7.4em;padding:6px 8px;background:var(--soft);color:var(--ink);text-overflow:ellipsis}
+nav{position:relative;flex:1;min-width:0;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:10px 12px}nav[hidden]{display:none}
 nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:900;font-size:16px;padding:8px 16px;min-height:44px;display:flex;align-items:center;border-radius:22px}nav a:hover{background:var(--soft)}nav a[aria-current]{background:var(--sea);color:#fff}
 /* tombol */
 .btn,button{font-family:inherit;font-size:17px;font-weight:900;line-height:1.25;min-height:50px;padding:11px 24px;border-radius:26px;border:0;background:var(--blue);color:var(--on);box-shadow:0 5px 0 var(--tekan);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:transform .1s,box-shadow .1s}
@@ -75,3 +76,13 @@ details{padding:14px 0}summary{cursor:pointer}.th{background:var(--bg);border-ra
 #tanya{margin-top:18px;max-width:760px}#tanya label{font-weight:900}.tl{list-style:none;padding:0;max-width:760px}.tl li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center;background:var(--bg);border-radius:20px;padding:16px 20px;margin:0 0 12px;overflow-wrap:anywhere}
 footer{background:#08364f;color:#e6f2f8;font-size:15px}footer.band{padding-bottom:100px}footer a{color:#fff}footer p{max-width:85ch}
 @media(prefers-reduced-motion:reduce){*,.kereta{animation:none!important;transition:none!important}}
+
+/* huruf per bahasa */
+:lang(vi){--badan:"Nunito"}:lang(th){--badan:"Noto Sans Thai"}:lang(km){--badan:"Noto Sans Khmer"}:lang(my){--badan:"Noto Sans Myanmar"}
+html:lang(vi) body,html:lang(th) body,html:lang(km) body,html:lang(my) body{font-family:var(--badan),"Zen Maru Gothic",system-ui,sans-serif}
+html:lang(th),html:lang(km),html:lang(my){--dela:var(--badan),"Zen Maru Gothic",sans-serif}
+html:lang(km) :is(h1,h2,h3,strong,.btn,button),html:lang(my) :is(h1,h2,h3,strong,.btn,button){line-height:1.6}html:lang(th) :is(h1,h2){line-height:1.35}
+html:lang(km) body,html:lang(my) body{line-height:1.95}html:lang(km) h1,html:lang(my) h1{font-size:clamp(28px,4.2vw,44px)}
+[lang=ja]{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Noto Sans JP",sans-serif}
+.btn,button{max-width:100%}@media(max-width:480px){.bhs select{width:92px}}
+@media(max-width:480px){th,td{padding:10px 10px;overflow-wrap:break-word;hyphens:auto}th{font-size:15px;overflow-wrap:anywhere}}

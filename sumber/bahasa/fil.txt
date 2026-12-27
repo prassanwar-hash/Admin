@@ -1,0 +1,1014 @@
+0|Matuto ng SSW mula sa simula hanggang handa sa exam
+1|Para sa mga nakatira na sa Japan: mga aralin ayon sa larangan, bokabularyo, quiz, at sariling roadmap sa wika mo.
+2|Sandali lang, binubuksan ang account mo.
+3|Dalampasigan ng Shonan na may Mount Fuji, dumaraang tren, at bodega ng logistics
+4|Ano ang sine-save
+5|Mula sa Google: pangalan ng account, email address, at profile photo, para sa pag-sign in.
+6|Mula sa iyo: palayaw, status, larangan, target na buwan, lungsod, mga natapos na gawain, tanong, at score sa quiz.
+7|Hindi makikita ng ibang user ang data mo. Teknikal na kayang buksan ng may-ari ng site ang database.
+8|Puwede mong burahin ang account at lahat ng data mo anumang oras sa page na Landas ko.
+9|Hindi mabuksan ang data mo. Tingnan ang internet connection.
+10|Subukan ulit
+11|Hindi pa nakakonekta sa Firebase ang site na ito. Punan muna ang konfig.js.
+12|{0} kabanata, {1} salita, {2} tanong
+13|Sarado para sa mga bagong aplikante.
+14|Para sa mga nakatira na sa Japan: paano magpalit ng status sa Tokutei Ginou, mga aralin ayon sa larangan, bokabularyo, at quiz sa wika mo.
+15|Magsimulang mag-aral
+16|Paano magpalit ng status
+17|Gumawa ng sarili mong roadmap papuntang SSW
+18|Ilagay ang status at target mo para makakuha ng iskedyul at listahan ng gagawin na puwedeng i-check.
+19|Ilagay ang data ko
+20|Pumili ng aralin
+21|Japanese sa trabaho
+22|Mga pangunahing kailangan sa lahat ng larangan: pagbati, pag-uulat, mga karatula, at emergency.
+23|Logistics sa bodega
+24|Daloy ng produkto, picking, pagpapatong sa pallet, pagkalkula, at kaligtasan sa forklift.
+25|Kaigo (pag-aalaga ng matatanda)
+26|Mga prinsipyo ng pag-aalaga, katawan at isip ng matatanda, komunikasyon, at araw-araw na tulong.
+27|Paggawa ng pagkain
+28|Kalinisan ng pagkain, HACCP, at kaligtasan sa pabrika ng pagkain.
+29|Agrikultura at paghahayop
+30|Lupa, pataba, pestisidyo, mga hayop, at kaligtasan sa makinang pansaka.
+31|Paglilinis ng gusali
+32|Mga uri ng detergent, pagkakasunod ng gawain, gamit, at kaligtasan sa paglilinis ng gusali.
+33|Restawran
+34|Kalinisan sa kusina, pagluluto, at paglilingkod sa customer.
+35|Sarado ang larangan ng restawran para sa mga baguhan
+36|Mula Abril 13, 2026, sa pangkalahatan ay hindi na inaaprubahan ang pagpapalit sa SSW 1 restawran dahil halos puno na ang quota na 50,000 tao. Ang may SSW 1 restawran na ay puwede pa ring lumipat ng trabaho sa larangan at magpa-extend. Hanggang Disyembre 2026, walang petsa kung kailan muling bubuksan. Tingnan ang <a>anunsyo ng Japan Immigration</a>.
+37|SSW 1 at SSW 2
+39|Sa pangkalahatan, hanggang 5 taon lang ang kabuuang pananatili.
+40|Karaniwang hindi puwedeng isama ang pamilya.
+41|Kailangang pumasa sa skills test at Japanese test. Puwedeng ma-exempt ang nakatapos ng 技能実習2号 na pasok sa mga kondisyon.
+42|Makakatanggap ng obligadong suporta mula sa kompanya o rehistradong organisasyon.
+44|Walang limitasyon ang kabuuang pananatili basta nare-renew ang permit.
+45|Puwedeng isama ang asawa at anak kung pasok sa kondisyon.
+46|Kailangan ng mas mataas na exam at karanasan sa trabaho.
+47|Hindi lahat ng larangan ay may SSW 2. Halimbawa, sariling care worker visa ang gamit sa kaigo.
+48|Pagpapalit ng status sa SSW mula sa loob ng Japan
+49|Hindi mo kailangang umuwi o kumuha ng COE. Ang ia-apply mo ay <b>在留資格変更許可申請</b> (permiso na magpalit ng status of residence) sa Japan Immigration.
+50|Magsimula sa status mo ngayon
+51|Estudyante (留学)
+52|Kailangang pumasa sa skills test at Japanese test.
+53|Puwedeng tanggihan ang aplikasyon kapag lampas 28 oras bawat linggo ang part-time.
+54|Tinitingnan din ang mababang attendance o grado, o pagtigil sa pag-aaral.
+55|Technical intern (技能実習)
+56|Maayos na natapos ang 技能実習2号 at kaugnay na larangan: exempt sa dalawang test.
+57|Lilipat sa ibang larangan: kailangan pa rin ang skills test ng larangang iyon.
+58|Karaniwang tapusin muna ang programa. Malaking sagabal sa aplikasyon mo ang pagtakas sa lugar ng training.
+59|SSW 1 na at lilipat ng trabaho
+60|Bagong kompanya, bagong aplikasyon ng pagpapalit, kahit parehong larangan.
+61|Huwag magsimula sa bagong lugar bago lumabas ang permit.
+62|Ibang larangan: ipasa muna ang skills test ng larangang iyon.
+63|Ipaalam sa Immigration sa loob ng 14 na araw pagkatapos matapos ang lumang kontrata at pagkatapos ng bagong kontrata.
+64|Ibang status, halimbawa pamilya (家族滞在)
+65|Puwedeng mag-exam sa Japan kung may valid na status of residence at sapat ang edad.
+66|Hindi garantiya ng permit ang pagpasa sa exam.
+67|Magtanong sa Immigration o sa 行政書士 (lisensiyadong consultant) kung kakaiba ang kaso mo.
+68|Limang hakbang
+69|Pumasa sa exam
+70|JFT-Basic na 200 puntos o JLPT N4, kasama ang skills test ng larangan. Puwedeng mag-exam mula 17 taong gulang at magtrabaho mula 18.
+71|Kumuha ng kontrata sa trabaho
+72|Sa Hello Work (libre), direktang aplikasyon, o lisensiyadong ahensiya. Siguraduhing talagang puwedeng tumanggap ng SSW ang kompanya sa larangang iyon.
+73|Ihanda ang mga dokumento
+74|Kadalasang pinakamarami ang bahagi ng kompanya. Magsimula nang maaga bago mapaso ang status mo.
+75|Mag-apply sa Immigration
+76|Sa opisina na sakop ng tirahan mo o online. Isumite bago mapaso ang residence card.
+77|Magbayad, kunin ang card, magsimula sa trabaho
+78|Nakatala sa bagong permit ang status at pangalan ng kompanya. Saka ka lang puwedeng magsimula bilang SSW.
+79|Mga dokumento at 6 na buwang tulay
+80|Karaniwang ikaw ang maghahanda
+81|Form, litrato, passport, at residence card (在留カード).
+82|Patunay ng pagpasa sa exam o pagtapos ng training.
+83|Resulta ng medical check-up (健康診断).
+84|Residence tax: 課税証明書 at 納税証明書 mula sa city hall, at 源泉徴収票 mula sa trabaho.
+85|Patunay ng bayad sa pension at health insurance.
+86|Depende sa status at kompanya ang eksaktong listahan. Bayaran muna ang nahuling tax, pension, at insurance bago mag-apply. Tingnan ang <a>opisyal na listahan ng Immigration</a>.
+87|Kung kulang ang dokumento
+88|May <b>特定活動（6月・就労可）</b>: puwede kang magtrabaho sa magiging kompanya mo habang kinukumpleto ang mga dokumento.
+89|Valid nang 6 na buwan. Isang beses lang puwedeng i-extend at dapat may mabigat na dahilan.
+90|Sa pangkalahatan, hindi puwedeng magpalit ng kompanya sa panahong ito.
+91|Kasama ito sa bilang ng 5 taong limit ng SSW 1.
+92|Detalye sa <a>page ng Immigration</a>.
+93|Tumaas ang bayad noong Oktubre 1, 2026
+94|Dati ay 6,000 yen. Ngayon ay depende sa haba ng ibinigay na panahon, para sa pagpapalit at extension.
+95|Panahon
+96|Sa counter
+97|Online
+98|Hanggang 3 buwan
+99|Higit 3 hanggang 6 na buwan
+100|Higit 6 na buwan, mas mababa sa 1 taon
+101|1 taon
+102|Higit 1, mas mababa sa 3 taon
+103|3 taon, mas mababa sa 5 taon
+104|5 taon o higit pa
+105|Kapag online, may dagdag na bayad na ilang daang yen. Galing ang mga halagang ito sa ilang consultant; kumpirmahin sa Immigration bago magbayad.
+106|19 na larangan ng SSW 1
+107|Idinagdag noong Enero 2026 ang tatlong larangang may markang bago. Nagbukas ang exam sa logistics ng bodega noong Oktubre 2026 at inaasahang magsisimula ang pagtanggap bandang Abril 2027.
+108|Pag-aalaga ng matatanda (kaigo)
+109|Paggawa ng produktong industriyal
+110|Konstruksiyon
+111|Paggawa ng barko
+112|Pagmentena ng sasakyan
+113|Abyasyon
+114|Hotel at tuluyan
+115|Transportasyon sa kalsada (driver)
+116|Riles
+117|Agrikultura
+118|Pangingisda
+119|sarado
+120|Panggugubat
+121|Industriya ng kahoy
+122|Supply ng linen
+123|bago
+124|Pag-recycle ng yaman
+125|Protektahan ang sarili
+126|Mga karapatan mo
+127|Suweldong katumbas o mas mataas sa Hapon na pareho ang trabaho.
+128|Ikaw mismo ang may hawak ng passport at residence card mo.
+129|Kontrata at paliwanag sa wikang naiintindihan mo.
+130|Puwedeng lumipat ng trabaho kung susunod sa proseso.
+131|Mga senyales ng panganib
+132|Nangangako ang ahente na siguradong lalabas ang permit.
+133|Pinagtatrabaho ka bago lumabas ang permit. Ilegal iyon at mananagot ka rin.
+134|Inaalok ka ng pekeng sertipiko ng exam o residence card.
+135|Hinihingan ka ng pera nang walang nakasulat na detalye.
+136|Saan magtatanong
+137|Information center ng Immigration: <b>0570-013904</b> (araw ng trabaho).
+138|Japan Immigration: <a>SSW page</a>.
+139|Embahada o konsulado ng Pilipinas sa Japan, para sa passport at rehistro. Magtanong din sa Migrant Workers Office tungkol sa mga papeles bilang OFW.
+140|Mga aralin
+141|Magsimula sa Japanese sa trabaho, saka lumipat sa larangang target mo.
+142|Card {0} ng {1}
+143|Mga card ng bokabularyo
+144|Pumili ng larangan
+145|Pindutin para makita ang kahulugan
+146|Nakaraan
+147|Susunod
+148|Balasahin
+149|Maghanap ng salita
+150|I-type ang kahulugan, romaji, o Japanese
+151|panganib
+152|mag-ingat, atensiyon
+153|bawal
+154|bawal pumasok
+155|bawal ang apoy
+156|emergency exit
+157|sira
+158|mag-ingat sa hakbang
+159|mag-ingat sa ulo
+160|mag-ulat
+161|magbigay-alam sa mga kasangkot
+162|kumonsulta, magtanong
+163|overtime
+164|pahinga
+165|suweldo
+166|huli sa oras
+167|lugar ng evacuation
+168|bodega
+169|kargamento, produkto
+170|pagpasok ng produkto sa bodega
+171|paglabas ng produkto sa bodega
+172|inspeksiyon ng produkto
+173|pag-iimbak
+174|stock
+175|istante, rack
+176|pagbilang ng stock (inventory)
+177|pag-iimpake
+178|slip, dokumento ng produkto
+179|dami
+180|pagkarga at pagbaba
+181|magkarga, magpatong
+182|magbaba
+183|troli
+184|pagguho ng kargamento
+185|huwag baligtarin
+186|sira, basag
+187|safety shoes
+188|pag-aalaga, caregiving
+189|gumagamit ng serbisyo
+190|wheelchair
+191|tungkod
+192|paglipat (mula kama sa upuan)
+193|pagligo
+194|pagdumi at pag-ihi
+195|pagpapalit ng damit
+196|tulong sa pagkain
+197|temperatura ng katawan
+198|presyon ng dugo
+199|pulso
+200|dementia
+201|paralisis
+202|bedsore
+203|pagpasok ng pagkain sa daanan ng hangin
+204|pagkadapa
+205|dehydration
+206|kalinisan
+207|food poisoning
+208|paghuhugas ng kamay
+209|pagdidisimpekta
+210|pagpatay ng mikrobyo
+211|pag-iinit
+212|pagpapalamig
+213|pag-freeze
+214|paghalo ng dayuhang bagay
+215|hilaw na materyales
+216|best before (kalidad)
+217|use by (kaligtasan)
+218|guwantes
+219|metal detector
+220|paghuhugas, paglilinis
+221|pagbubukod
+222|pag-aayos
+223|bukid
+224|palayan
+225|lupa
+226|pataba
+227|pestisidyo
+228|buto
+229|punla
+230|ani
+231|damong ligaw
+232|peste
+233|pagdidilig
+234|greenhouse
+235|baka
+236|baboy
+237|manok
+238|pakain sa hayop
+239|paggagatas
+240|heatstroke
+241|paglilinis
+242|kasalukuyang naglilinis
+243|sahig
+244|bintana
+245|detergent
+246|neutral
+247|acidic
+248|basahan
+249|vacuum cleaner
+250|hagdang natitiklop
+251|dumi
+252|limescale
+253|bentilasyon
+254|basurang nasusunog
+255|naiwang gamit
+256|madulas
+257|order
+258|customer
+259|pagbabayad
+260|reserbasyon
+261|puno na
+262|kusina
+263|kutsilyo sa kusina
+264|sangkalan
+265|mag-ihaw
+266|magpakulo na may timpla
+267|magprito nang lubog sa mantika
+268|maggisa
+269|magpasingaw
+270|manipis na hiwang pahaba
+271|paghuhugas ng pinggan
+272|bawal manigarilyo
+273|meal ticket
+274|Tanong {0} ng {1}, tama {2}
+275|Practice quiz
+276|Kumuha ng 80% pataas at mapipinturahan ang ikalawang mata ng daruma.
+277|Daruma na may isang mata, naghihintay na maabot ang target
+278|「電源を切ってから、掃除します」. Alin ang uunahin?
+279|Maglinis
+280|Patayin ang kuryente
+281|Sabay
+282|Gumawa ng roadmap papuntang SSW
+283|Punan ito para makakuha ng iskedyul, listahan ng gagawin, at mga pangungusap na Japanese na bagay sa sitwasyon mo.
+284|Palayaw
+285|Status ngayon
+286|SSW 1 na
+287|Ibang status
+288|Larangan ng trabaho ngayon
+289|Wala o iba pa
+290|Target na larangan ng SSW
+291|Tapos ng training
+292|Lungsod (opsiyonal)
+293|Gawin ang roadmap ko
+294|Naka-save ang data na ito sa account mo at mabubuksan sa ibang device pagkatapos mag-sign in. Hindi ito makikita ng ibang user. Teknikal na kayang buksan ng may-ari ng site ang database.
+295|Huwag ilagay ang numero ng residence card o passport.
+296|Ilipat ang data mula sa lumang bersiyon
+297|I-paste dito ang text ng data mo. Mapapalitan ang data ngayon.
+298|Gamitin ang data na ito
+299|Bokabularyo: {0}
+300|May apat na bahagi ang JFT-Basic: titik at bokabularyo, usapan at ekspresyon, pakikinig, at pagbasa. Lahat ay sa computer, walang speaking test at walang essay. Ang dami ng tanong at oras sa itaas ay para sa JFT-Basic.
+301|Exam
+302|JFT-Basic o JLPT N4
+303|Mga tanong
+304|mga 50
+305|Oras
+306|60 minuto
+307|Pasado sa JFT
+308|200 puntos
+309|Mga pagbating dapat kabisado
+310|~: gamit kapag dumating sa trabaho. Ginagamit ng marami kahit hapon ang simula ng shift.
+311|~: pagbati sa katrabaho habang at pagkatapos ng trabaho.
+312|~: sinasabi kapag nauna kang umuwi sa iba.
+313|~: kapag humihingi ng tulong, magsisimula ng trabaho, o nagpapakilala.
+314|Hō-ren-sō: mag-ulat, magbigay-alam, kumonsulta
+315|~: iulat ang resulta o problema sa nakatataas. Unahin ang masamang balita.
+316|~: ipasa ang impormasyon sa mga kasangkot, halimbawa na mahuhuli ka.
+317|~: kapag nagdududa, magtanong muna bago magdesisyon mag-isa.
+318|Ligtas na sabihin kapag hindi naintindihan: <b>すみません、もう一度お願いします</b> (sumimasen, mō ichido onegai shimasu), “pasensiya na, pakiulit po”.
+319|Mga pattern ng utos sa trabaho
+320|~: pakigawa. 手を洗ってください = pakihugasan ang kamay.
+321|~: huwag gawin. 触らないでください = huwag po hawakan.
+322|~: puwede ba? 休んでもいいですか = puwede ba akong magpahinga?
+323|~: kailangan. ヘルメットをかぶらなければなりません = kailangang magsuot ng helmet.
+324|~: pagkakasunod. 電源を切ってから、掃除します = patayin muna ang kuryente, saka maglinis.
+325|Mga particle na madalas mapagpalit
+326|~ para sa oras at destinasyon: 8時に会社に行きます = pupunta sa kompanya nang alas-8.
+327|~ para sa lugar ng gawain at gamit: 工場で働きます = nagtatrabaho sa pabrika.
+328|~ para sa layon: 薬を飲みます = umiinom ng gamot.
+329|~ sa gusto, kaya, masakit: 頭が痛いです = masakit ang ulo ko.
+330|Emergency
+331|Tumawag sa <b>119</b> para sa ambulansiya at bumbero, <b>110</b> para sa pulis.
+332|<b>火事です</b> (kaji desu) = may sunog. <b>救急です</b> (kyūkyū desu) = medical emergency.
+333|~ = tulungan po ninyo ako.
+334|Kapag lumindol: protektahan ang ulo, lumayo sa istante at salamin, hintaying tumigil, saka sumunod sa staff papunta sa evacuation site (避難所, hinanjo).
+335|Gawin ang quiz
+336|Mag-aral gamit ang card
+337|Dapat pumasa sa dalawang bahagi. Multiple choice sa Japanese na may furigana, at larawan ang gamit sa praktikal, hindi totoong kagamitan. Sumusunod ang aralin sa opisyal na saklaw pero buod lang ito. Sa paghahanda, gamitin ang <a>opisyal na aklat (PDF, Japanese)</a> at tingnan ang iskedyul sa <a>ClassNK</a>.
+338|Paano kumuha ng lisensiya sa forklift
+339|Teorya
+340|30 tanong, 40 minuto
+341|Pasado sa teorya
+342|18 tama
+343|Praktikal
+344|20 tanong, 40 minuto
+345|Pasado sa praktikal
+346|12 tama
+347|Daloy ng produkto sa bodega
+348|~: dumarating ang produkto at ipinapasok sa bodega.
+349|~: itugma ang uri, dami, at kondisyon sa dokumento.
+350|~: itago sa itinakdang lokasyon.
+351|~: kunin ang produkto ayon sa listahan ng order.
+352|~: lagyan ng label, buuin ang set, at iimpake (梱包, konpō).
+353|~: ilabas at ipadala ang produkto.
+354|Picking at lokasyon
+355|~: address ng istante, halimbawa A-03-2 para sa daanan, rack, at palapag. Iba-iba ang kahulugan ng code sa bawat bodega.
+356|~: kunin ang produkto bawat order. Bagay sa maraming uri ng produkto at maliliit na order.
+357|~: kunin muna ang kabuuan ng lahat ng order, saka hatiin ayon sa destinasyon.
+358|~: ang unang pumasok ang unang lalabas.
+359|~: bilangin ang totoong stock at itugma sa data. Kapag magkaiba, iulat; huwag baguhin ang numero nang mag-isa.
+360|Pagpapatong sa pallet
+361|Mabigat sa ilalim, magaan sa ibabaw. Huwag lumampas sa gilid ng pallet.
+362|~: iisang direksiyon ang lahat ng patong. Madali pero madaling gumuho.
+363|~: iniikot nang 90 digri ang bawat patong kaya mas matatag.
+364|~: parang ladrilyo, nagkakabitan sa isa't isa.
+365|Balutin ng stretch film para hindi gumuho (<b>荷崩れ</b>, nikuzure).
+366|Mga marka sa kahon (ケアマーク)
+367|~: hindi puwedeng baligtarin. Madalas akalaing “puwedeng baligtarin”.
+368|~: babasagin.
+369|~: huwag mabasa, may larawan ng payong.
+370|~: hawakan nang maingat.
+371|~: bawal magpatong sa ibabaw.
+372|Mga kalkulasyong dapat kabisado
+373|Volume: haba × lapad × taas sa metro. Kahong 50 × 40 × 30 cm = 0.5 × 0.4 × 0.3 = <b>0.06 m³</b>.
+374|Laman ng pallet: bilang bawat patong × dami ng patong. 8 kahon × 5 patong = 40 kahon.
+375|Bigat: 40 kahon × 12 kg = 480 kg. Ikumpara sa limit ng rack at kagamitan.
+376|1 tonelada = 1,000 kg. 1 dosena (ダース) = 12 piraso.
+377|Forklift at gamit sa paghahakot
+378|Ang forklift na 1 tonelada pataas ay kailangan ng <b>技能講習</b> (ginō kōshū). Mas mababa sa 1 tonelada ay <b>特別教育</b> (tokubetsu kyōiku). Hindi valid ang lisensiya mula sa Pilipinas. Nasa ibaba kung paano kumuha.
+379|Ang isang tonelada ay ang maximum na karga ng forklift, hindi ang bigat ng produkto sa araw na iyon.
+380|Huwag tumayo sa ilalim ng nakataas na fork o sumakay dito.
+381|Kapag natakpan ng karga ang paningin, umatras habang nagmamaneho. Kapag nakaparada: ibaba ang fork, patayin ang makina, bunutin ang susi.
+382|~: itulak gamit ang dalawang kamay, huwag hilahin, at ingatang maipit ang kamay at paa.
+383|Kaligtasan at emergency
+384|Magsuot ng helmet, safety shoes, at vest ayon sa patakaran. Maglakad lang sa daanan ng tao.
+385|Mapanganib na trabaho ang patong ng produkto na 2 metro pataas (はい): magsuot ng helmet at sumunod sa namamahala.
+386|Huwag maglagay ng produkto sa harap ng emergency exit, fire extinguisher, o daanan ng evacuation.
+387|~: ituro, sabihin nang malakas, at tiyakin, halimbawa “右よし、左よし”.
+388|Ingatan ang produkto sa tulo, daga, at apoy. Iulat agad kapag may palatandaan.
+389|Paano kumuha ng lisensiya sa forklift sa Japan
+390|Ang tinatawag na “lisensiya sa forklift” ay sertipiko ng kurso. Depende ang uri sa <b>最大荷重</b> (saidai kajū, maximum na karga) na nakasulat sa forklift, hindi sa bigat ng binubuhat.
+391|Mas mababa sa 1 tonelada: 特別教育
+392|Haba
+393|12 oras, mga 2 araw
+394|Huling exam
+395|Wala
+396|Magtanong muna sa kompanya. Responsibilidad ito ng kompanyang nagpapagamit sa iyo ng forklift at puwedeng gawin sa trabaho.
+397|Kung mag-isang magpapalista, maghanap ng training center na may フォークリフト特別教育.
+398|Kumuha ng 6 na oras ng teorya at 6 na oras ng praktikal.
+399|Tanggapin ang 修了証 (sertipiko) at itagong mabuti.
+400|Halimbawa ng gastos: mga 8,200 yen at 2,000 yen na aklat sa isang kurso ng Osaka Prefecture. Puwedeng iba sa ibang lugar.
+401|1 tonelada pataas: 技能講習
+402|11 hanggang 35 oras
+403|Teorya at praktikal
+404|Maghanap ng 登録教習機関 (rehistradong training center) sa prefecture mo.
+405|Itanong kung tumatanggap ng dayuhan at kung may Filipino, English, o furigana.
+406|Magpalista gamit ang residence card, litrato, at lisensiya sa pagmamaneho sa Japan kung mayroon.
+407|Kumuha ng 11 oras ng teorya, saka written exam.
+408|Kumuha ng hanggang 24 oras na praktikal, saka driving exam.
+409|Tanggapin ang 技能講習修了証. Valid din ito sa forklift na mas mababa sa 1 tonelada.
+410|Piliin ang kursong 1 tonelada na bagay sa iyo
+411|Sitwasyon mo
+412|Tinatayang gastos
+413|Walang lisensiya ng kotse sa Japan at hindi pa nakagamit ng forklift
+414|35 oras
+415|May lisensiya ng kotse sa Japan
+416|31 oras
+417|Walang lisensiya, pero may 特別教育 at hindi bababa sa 6 na buwang trabaho sa forklift na mas mababa sa 1 tonelada
+418|15 oras
+419|Itanong
+420|May lisensiya ng kotse sa Japan, may 特別教育, at hindi bababa sa 3 buwang trabaho sa forklift; o may lisensiyang 大型特殊
+421|11 oras
+422|Galing sa buod ng ibang partido ang gastos at puwedeng tumaas na. Bahagyang iba-iba ang kondisyon ng 11 at 15 oras na kurso, at karaniwang kailangan ang sulat ng karanasan mula sa kompanya. Karaniwang itinuturing na walang lisensiya ang may dayuhan o international na lisensiya.
+423|Mga kursong bukas sa dayuhan
+424|<a>Tsukinowa</a>: may kurso sa Indonesian. Itanong kung may Filipino o English.
+425|<a>JAC</a>: kurso para sa manggagawa sa konstruksiyon. Alamin kung sino ang puwede.
+426|<a>JC Forklift</a>: may gabay para sa mga dayuhang aplikante.
+427|May mga karagdagang aklat ang Ministry of Labour ng Japan sa ilang wika. Magtanong sa training center.
+428|Mga madalas mapagkamalan
+429|Karaniwang dapat ay 18 taong gulang pataas.
+430|Hindi valid sa Japan ang sertipiko mula sa Pilipinas.
+431|Para sa lugar ng trabaho ang sertipiko. Kailangan ng tamang lisensiya ng sasakyan para magmaneho ng forklift sa pampublikong kalsada.
+432|Pareho ang sertipiko ng reach forklift (リーチ) at counterbalance (カウンター) pero iba ang pagmamaneho. Humingi muna ng practice.
+433|Kung intern ka pa
+434|Kausapin muna ang kompanya at 監理団体 (kumiai), pati tungkol sa day off.
+435|Ang pagkakaroon ng sertipiko ay hindi nangangahulugang puwede kang mag-sideline sa forklift.
+436|Valid pa rin ang sertipiko kapag naging SSW ka.
+437|Mga pangungusap sa pagtawag sa training center
+438|Gusto ko pong kumuha ng forklift course (1 tonelada pataas).
+439|Puwede po ba ang dayuhan?
+440|May aklat po ba sa Filipino?
+441|Wala po akong lisensiya sa Japan. Ilang oras po ang kurso ko?
+442|Pakisabi po ang bayad at mga kailangang dokumento.
+443|May dagdag na exam ang kaigo: Japanese para sa kaigo, bukod sa JFT-Basic o N4. May 40 tanong sa teorya at 5 sa praktikal ang skills test, at makikita ang wika sa pagpaparehistro. Itinatakda bawat taon ang pasadong marka; para sa fiscal year 2026 ang mga ito (Abril 2026 hanggang Marso 2027).
+444|Skills test
+445|45 tanong, 60 minuto
+446|Pasado sa skills
+447|Japanese sa kaigo
+448|15 tanong, 30 minuto
+449|Pasado sa Japanese sa kaigo
+450|Mga pangunahing prinsipyo ng pag-aalaga
+451|~: ingatan ang dignidad. Tawagin sa pangalan, huwag tratuhing parang bata.
+452|~: suportahan ang pagsasarili. Huwag agawin ang kaya pa nilang gawin.
+453|~: ang gumagamit ang nagpapasya. Magbigay ng pagpipilian sa damit, pagkain, at gawain.
+454|Ingatan ang privacy. Huwag pag-usapan ang gumagamit sa labas ng trabaho o i-post sa social media.
+455|Katawan ng matatanda at vital signs
+456|Vital signs: temperatura, pulso, presyon, at paghinga. Kapag iba sa karaniwan, iulat sa nurse.
+457|Hindi gaanong nauuhaw ang matatanda kaya madaling magka-<b>脱水</b> (dehydration). Mag-alok ng inumin nang regular.
+458|Madalas lumitaw ang <b>褥瘡</b> (jokusō, bedsore) sa tailbone, sakong, at balakang. Iwasan sa pagpapalit ng posisyon, karaniwang bawat 2 oras, at panatilihing malinis at tuyo ang balat.
+459|~: pumasok ang pagkain o likido sa daanan ng hangin. Puwedeng magdulot ng pulmonya.
+460|Dementia at komunikasyon
+461|~: hindi lang memorya kundi pati pagkilala sa oras, lugar, at tao ang apektado.
+462|Huwag makipagtalo o magalit. Tanggapin muna ang nararamdaman, saka ilihis nang mahinahon.
+463|Magsalita mula sa harap, kapantay ng mata, maikli at mabagal.
+464|~: makinig nang buo, pati sa mukha at tono ng boses.
+465|Paglipat at paglakad na may paralisis sa isang panig
+466|Magpaliwanag at humingi ng pahintulot bago humawak o maglipat.
+467|Mula kama sa wheelchair: ilagay ang wheelchair sa <b>malakas</b> na panig (健側), i-lock ang preno, at itaas ang patungan ng paa.
+468|Kapag naglalakad, nasa <b>paralisadong</b> panig (患側) ang tumutulong, bahagyang nasa likod.
+469|Pag-akyat sa hagdan na may tungkod: tungkod, malakas na paa, mahinang paa. Pagbaba: tungkod, mahinang paa, malakas na paa.
+470|Pagbaba sa matarik na daan gamit ang wheelchair: umatras nang dahan-dahan.
+471|Pagkain, pagbibihis, pagligo, at palikuran
+472|Pagkain: umupo nang tuwid, bahagyang nakayuko ang baba. Magsimula sa inumin o basang pagkain, maliliit na subo, at tiyaking nalunok na.
+473|Pagbibihis: <b>脱健着患</b> (dakken chakkan). Hubarin mula sa malakas na panig, isuot mula sa mahinang panig.
+474|Pagligo: tubig na mga 38 hanggang 40°C. Tinitingnan muna ng tumutulong ang init, saka binubuhusan mula sa paa.
+475|Palikuran: ingatan ang privacy at huwag madaliin. Punasan mula harap papuntang likod para iwas impeksiyon.
+476|Maghugas ng kamay bago at pagkatapos ng bawat gawain. Magguwantes kapag hahawak ng likido ng katawan.
+477|Galing sa buod ng ibang partido ang oras at pasadong marka. Tingnan ang pinakabagong gabay sa site ng organizer, OTAFF.
+478|Format
+479|80 minuto
+480|Pasadong marka
+481|Wika
+482|JFT-Basic o N4
+483|Tatlong prinsipyo laban sa food poisoning
+484|~: huwag ikalat. Maghugas ng kamay at ihiwalay ang gamit sa hilaw at luto.
+485|~: huwag hayaang dumami. Palamigin agad.
+486|~: patayin. Initin at disimpektahin.
+487|Pamantayan ng pag-iinit: gitna sa <b>75°C nang 1 minuto</b> pataas. Kapag may panganib ng norovirus, <b>85 hanggang 90°C nang 90 segundo</b> pataas.
+488|Pamantayan ng pag-iimbak: refrigerator 10°C pababa, freezer −15°C pababa.
+489|Mga sanhi ng food poisoning na madalas lumabas
+490|<b>Salmonella</b>: itlog at karne.
+491|<b>Campylobacter</b>: manok na hindi lutong-luto.
+492|<b>Vibrio parahaemolyticus</b> (腸炎ビブリオ): isdang-dagat at shellfish. Mahina sa tubig-tabang.
+493|<b>Staphylococcus aureus</b> (黄色ブドウ球菌): sugat sa kamay. Hindi nasisira sa init ang lason nito, kaya bawal humawak ng pagkain ang may sugat sa kamay.
+494|<b>Norovirus</b>: shellfish at taong may impeksiyon, madalas sa taglamig. Hindi gaanong epektibo ang alcohol; gumamit ng chlorine (次亜塩素酸ナトリウム).
+496|Sistemang kumokontrol sa panganib sa bawat hakbang, hindi lang sa pagsusuri ng tapos na produkto.
+497|Tatlong uri ng panganib: <b>biyolohikal</b> (bakterya, virus), <b>kemikal</b> (detergent, allergen), <b>pisikal</b> (metal, salamin, buhok).
+498|Pitong prinsipyo: suriin ang panganib, tukuyin ang critical control point (CCP), magtakda ng critical limit, magmonitor, magtama, magberipika, at magtala.
+499|Halimbawa ng CCP: pag-iinit at metal detection.
+500|Personal na kalinisan at 5S
+501|Pagkakasunod sa pagpasok: damit-pantrabaho at takip sa buhok, lint roller, hugas-kamay, disimpekta, saka guwantes. Sundin ang ayos ng pabrika mo.
+502|Alisin ang singsing, relo, at alahas. Maikli at walang kolorete ang kuko.
+503|Kung may pagtatae, pagsusuka, lagnat, o sugat sa kamay, iulat bago magsimula.
+504|5S: <b>整理</b> seiri (magbukod), <b>整頓</b> seiton (mag-ayos), <b>清掃</b> seisō (maglinis), <b>清潔</b> seiketsu (panatilihing malinis), <b>しつけ</b> shitsuke (disiplina). Sa industriya ng pagkain, madalas idagdag ang paghuhugas at disimpekta kaya 7S.
+505|Kaligtasan sa trabaho
+506|Patayin ang makina at tiyaking huminto nang tuluyan bago maglinis o mag-alis ng nakabara.
+507|Huwag kailanman alisin ang proteksiyon ng makina.
+508|Nakadudulas ang basang sahig, isa sa pinakamadalas na aksidente. Patuyuin agad.
+509|Magbuhat ng mabigat nang nakabaluktot ang tuhod, tuwid ang likod, at malapit sa katawan ang karga.
+510|~: muntik nang maaksidente. Iulat pa rin kahit walang nasaktan.
+511|Pumili ng isang exam: pagtatanim sa kabuuan (耕種農業全般) o paghahayop sa kabuuan (畜産農業全般). Libre sa ilang wika ang opisyal na aklat ng National Chamber of Agriculture ng Japan. Alamin kung mayroon sa wika mo.
+512|Pagpipilian
+513|Pagtatanim o paghahayop
+514|Paraan
+515|Computer (CBT)
+516|Wika ng exam
+517|Lokal na wika at Japanese
+518|Japanese
+519|Magandang lupa
+520|~: nagbubuo-buo ang butil ng lupa, kaya maganda ang agos ng tubig pero nananatili ang halumigmig.
+521|Karaniwang acidic ang lupa sa Japan dahil sa malakas na ulan. Gumagamit ng apog (石灰, sekkai) para itaas ang pH.
+522|Maraming gulay ang bagay sa pH na mga 6.0 hanggang 6.5. Gusto ng blueberry at tsaa ang acidic na lupa.
+523|~: problema dahil sa paulit-ulit na pagtatanim ng parehong pananim. Solusyon ang crop rotation.
+524|Pataba
+525|~: paglaki ng dahon at tangkay.
+526|~: bulaklak at bunga.
+527|~: ugat at tibay ng halaman.
+528|<b>元肥</b> (motogoe): panimulang pataba bago magtanim. <b>追肥</b> (tsuihi): dagdag na pataba habang lumalaki.
+529|Pagtatanim at pag-aalaga
+530|Karaniwang tatlo ang kailangan ng buto para tumubo: tubig, tamang temperatura, at oxygen.
+531|~: takip sa lupa na pumipigil sa damo, nagpapanatili ng halumigmig, at nagkokontrol ng temperatura.
+532|~: pagbunot ng ilang punla para tama ang pagitan.
+533|~: pagputol ng usbong para kontrolin ang paglaki.
+534|~: paghuhugpong ng halaman, halimbawa para iwas sa sakit mula sa lupa.
+535|Ligtas na paggamit ng pestisidyo
+536|Sundin ang label: pinapayagang pananim, dosis, bilang ng gamit, at hintay bago mag-ani.
+537|Pagkalkula ng pagbabanto: <b>dami ng solusyon ÷ beses ng pagbabanto</b>. Para sa 10 L na 1,000 beses, gumamit ng 10 mL ng pestisidyo.
+538|Magsuot ng mask, goggles, guwantes, at mahabang manggas. Mag-spray nang nasa likod ang hangin at iwasan ang mainit na oras.
+539|Huwag kailanman ilipat ang pestisidyo sa bote ng inumin. Itago sa naka-lock na cabinet at itala ang bawat gamit.
+540|Paghahayop
+541|Pagbubuntis: baka mga 280 araw, baboy mga 114 araw. Napipisa ang itlog ng manok sa mga 21 araw.
+542|Mga 21 araw ang siklo ng paglalandi ng baka at baboy.
+543|Ruminant ang baka na may apat na tiyan.
+544|Iwas-sakit: disimpektahin ang bota at sasakyan sa pasukan at limitahan ang bisita.
+545|Lapitan ang baka nang mahinahon, magparinig muna, at huwag tumayo sa mismong likod.
+546|Kaligtasan sa makina
+547|Pinakamaraming namamatay sa pagtaob ng traktora. Gumamit ng may safety frame (安全フレーム) at magsuot ng seat belt.
+548|Patayin ang makina bago magkarga ng gasolina, maglinis, o mag-alis ng nakabara.
+549|Huwag magsuot ng telang guwantes malapit sa umiikot na bahagi.
+550|Tag-init: uminom ng tubig at kumuha ng asin nang regular para iwas <b>熱中症</b> (heatstroke).
+551|Hindi pa namin nakumpirma sa opisyal na source ang dami ng tanong, oras, at pasadong marka ng larangang ito. Tingnan ang gabay ng organizer bago magparehistro.
+552|Paghuhusga at praktikal
+553|Laman ng praktikal
+554|Paglilinis ng gusali
+555|Tingnan ang detalye
+556|Asosasyong nag-oorganisa
+557|Pagkakasunod ng gawain
+558|Mula itaas pababa, para malinis din ang nahuhulog na alikabok.
+559|Mula loob papuntang labasan, para hindi na matapakan ang malinis na sahig.
+560|Itapon muna ang basura at tuyong alikabok, saka magpunas nang basa.
+561|Ihiwalay ang gamit bawat lugar. Hindi ginagamit sa opisina o kusina ang basahan ng palikuran; karaniwang kulay ang pagkakaiba.
+562|Pagpili ng detergent
+563|<b>中性</b> (neutral): magaan na dumi araw-araw, ligtas sa karamihan ng materyal.
+564|<b>アルカリ性</b> (alkaline): mantika at matigas na dumi, natatanggal din ang wax.
+565|<b>酸性</b> (acidic): limescale at namuong ihi sa palikuran. Nakakasira ng marmol at metal.
+566|Bantuan ayon sa label, subukan sa tagong bahagi, saka banlawan.
+567|Panganib ng paghahalo ng kemikal
+568|~: huwag paghaluin, mapanganib.
+569|Ang panlinis na chlorine na hinalo sa acid ay naglalabas ng nakalalasong chlorine gas na puwedeng makamatay.
+570|Buksan ang bentilasyon, magsuot ng guwantes na goma at goggles.
+571|Kapag natalsikan ang mata: banlawan agad nang matagal sa umaagos na tubig, saka magpadoktor.
+572|Sahig, salamin, at palikuran
+573|Maglagay ng karatulang <b>清掃中</b> (seisōchū) bago magmop.
+574|Nilalagyan ng wax ang malambot na sahig gaya ng PVC. Manipis at pantay, patuyuin, saka isa pang patong.
+575|Salamin: basain ng panlinis, hilahin gamit ang squeegee, saka punasan ang gilid.
+576|Palikuran: maglagay ng karatula, magbukas ng bentilasyon, linisin mula di-gaanong marumi hanggang pinakamarumi, dagdagan ang tissue at sabon.
+577|Kaligtasan at asal
+578|Hagdang natitiklop: buksan nang buo, i-lock, at huwag tumapak sa pinakamataas na baitang.
+579|Floor polisher: tingnan ang kable, huwag itong daanan, at hugutin sa plug, hindi sa kable.
+580|Batiin ang mga tao sa gusali at magbigay-daan.
+581|Huwag itapon ang mukhang naiwan. Ibigay sa namamahala.
+582|Galing sa buod ng ibang partido ang oras at pasadong marka. Tingnan ang gabay ng OTAFF at alamin kung mayroon sa wika mo.
+583|Mga aralin
+584|Kalinisan, pagluluto, serbisyo
+585|Edad para sa exam
+586|17 taon pataas
+587|Paglilingkod sa customer
+588|Pagdating ng customer: <b>いらっしゃいませ。何名様ですか</b> (irasshaimase, nan-mei-sama desu ka), “welcome po, ilan po kayo?”
+589|Pagkuha ng order: <b>ご注文はお決まりですか</b> (go-chūmon wa okimari desu ka). Laging ulitin ang order.
+590|Pagtanggap: <b>かしこまりました</b> (kashikomarimashita).
+591|Pagpapahintay: <b>少々お待ちください</b> (shōshō omachi kudasai).
+592|Pag-alis ng customer: <b>ありがとうございました</b> (arigatō gozaimashita).
+593|Pagharap sa reklamo at allergy
+594|Reklamo: humingi muna ng paumanhin (<b>申し訳ございません</b>), makinig hanggang dulo, saka tawagin ang namamahala.
+595|Allergy: huwag sumagot nang hula. Kumpirmahin sa kusina.
+596|Kabilang sa pangunahing allergen ang hipon, alimango, walnut, trigo, soba, itlog, gatas, at mani. Puwedeng madagdagan ang opisyal na listahan.
+597|Kahit napakaliit na dami ay puwedeng makamatay, kaya dapat hiwalay ang gamit sa pagluluto.
+598|Mga salita sa pagluluto
+599|<b>焼く</b> yaku (ihaw), <b>煮る</b> niru (pakuluan na may timpla), <b>蒸す</b> musu (pasingawan), <b>揚げる</b> ageru (prito), <b>炒める</b> itameru (gisa), <b>茹でる</b> yuderu (laga).
+600|Hiwa: <b>千切り</b> sengiri (manipis na pahaba), <b>みじん切り</b> mijingiri (tadtad), <b>輪切り</b> wagiri (bilog).
+601|Ihiwalay ang sangkalan ng karne, isda, at gulay.
+602|Magpalusaw ng frozen sa refrigerator, hindi sa temperatura ng kuwarto.
+603|Kalinisan sa kusina
+604|Sundin ang tatlong prinsipyo: huwag ikalat, huwag paramihin, patayin.
+605|~: ang unang pumasok ang unang gamitin.
+606|Hilaw sa ilalim ng refrigerator, handa nang kainin sa itaas, para hindi matuluan.
+607|Maghugas ng kamay pagkatapos humawak ng hilaw na karne, pera, at basura, at pagkagaling sa palikuran.
+608|Kaligtasan sa kusina
+609|Sunog sa mantika: <b>huwag kailanman buhusan ng tubig</b>. Patayin ang apoy kung ligtas, saka gumamit ng fire extinguisher.
+610|Paso: palamigin agad sa umaagos na tubig.
+611|Huwag mag-iwan ng kutsilyo sa lababong may tubig.
+612|Fire extinguisher: hugutin ang pin, itutok ang hose sa puno ng apoy, pisilin ang hawakan.
+613|Puwede po ba kayong tumanggap ng SSW sa larangang {0}?
+614|Opisyal nang nagtatrabaho bilang SSW 1 sa {0}.
+615|Kunan ng litrato ang 在留カード at itala ang petsa ng pagkapaso
+616|Susunod na target ni {0}
+617|{0} sa {1} gawain ang tapos
+618|Pinakamataas na score {0} sa {1}
+619|Ituloy ang paglalakbay
+620|Ano ang ibig sabihin ng karatulang 「立入禁止」?
+621|Bawal pumasok
+622|Bawal manigarilyo
+623|Emergency exit
+624|立入 = pagpasok, 禁止 = bawal.
+625|Mauuna kang umuwi sa mga katrabaho. Ano ang sasabihin mo?
+626|Osaki ni shitsurei shimasu: mauna na po ako.
+627|Hindi sinasadyang nasira mo ang gamit. Unang gagawin?
+628|Iulat agad sa nakatataas
+629|Ayusin nang palihim
+630|Hintaying tanungin
+631|Hōkoku ito. Iulat agad ang problema para hindi lumaki.
+632|Anong numero para sa ambulansiya sa Japan?
+633|119 para sa ambulansiya at bumbero, 110 para sa pulis.
+634|Ang で ay tanda ng lugar kung saan nangyayari ang gawain.
+635|Ano ang ibig sabihin ng 「触らないでください」?
+636|Huwag po hawakan
+637|Sige, hawakan
+638|Kailangang hawakan
+639|Magalang na pagbabawal ang 〜ないでください.
+640|May が ang bahagi ng katawan na masakit.
+641|Ang 〜てから ay nangangahulugang gawin muna ang A, saka ang B.
+642|Ano ang ibig sabihin ng 「天地無用」 sa kahon?
+643|Huwag baligtarin
+644|Puwedeng baligtarin
+645|Huwag mabasa
+646|Klasikong patibong: pagbabawal ang 無用 dito.
+647|Kahong 50 × 40 × 30 cm. Ano ang volume?
+648|0.06 m³
+649|0.6 m³
+651|0.5 × 0.4 × 0.3 = 0.06 m³.
+652|8 kahon bawat patong, 5 patong, 12 kg bawat kahon. Kabuuang bigat?
+656|8 × 5 = 40 kahon, 40 × 12 = 480 kg.
+657|Para magmaneho ng 1.5 toneladang forklift, ano ang kailangan?
+658|Lisensiya mula sa Pilipinas
+659|Ang 1 tonelada pataas ay kailangan ng ginō kōshū sa Japan.
+660|Nakasulat sa forklift ang 最大荷重 900 kg. Ano ang minimum na training?
+661|Hindi kailangan ng training
+662|Mas mababa sa 1 tonelada, sapat na ang tokubetsu kyōiku. Ang batayan ay maximum na karga ng forklift.
+663|Sa 検品, kulang ng 2 kumpara sa dokumento. Ano ang gagawin mo?
+664|Iulat sa namamahala
+665|Palitan ang numero sa dokumento
+666|Ituloy lang
+667|Dapat itala at iulat ang pagkakaiba bago itago ang produkto.
+668|Ano ang tawag sa pagpapatong na iniikot nang 90 digri bawat patong?
+669|Mas matatag ang kōgo retsuzumi kaysa bōzumi.
+670|Mataas ang karga ng forklift at natatakpan ang harap. Paano magmaneho?
+671|Paatras
+672|Paabante, mas mabilis
+673|Paabante na nakataas ang fork
+674|Dapat malinaw ang paningin at mababa ang karga.
+675|Ano ang tawag sa pagkuha muna ng kabuuan ng lahat ng order, saka hatiin ayon sa destinasyon?
+676|Parang paghahasik ng buto (種まき) sa bawat destinasyon.
+677|Paralisado ang kaliwang panig ng gumagamit. Sa pagsusuot ng damit, saan magsisimula?
+678|Kaliwang braso
+679|Kanang braso
+680|Dalawang braso nang sabay
+681|Dakken chakkan: hubarin mula sa malakas, isuot mula sa mahinang panig.
+682|Lilipat sa wheelchair ang gumagamit na paralisado sa kanan. Saan ilalagay ang wheelchair?
+683|Sa kaliwa ng gumagamit
+684|Sa kanan ng gumagamit
+685|Sa likod ng kama
+686|Nasa malakas na panig ang wheelchair para makatukod siya sa sariling lakas.
+687|Ligtas na posisyon sa pagkain para iwas goen?
+688|Tuwid na upo, bahagyang nakayuko ang baba
+689|Nakahigang tihaya
+690|Nakatingala
+691|Tumutulong ang nakayukong baba para sa esophagus pumunta ang pagkain, hindi sa daanan ng hangin.
+692|Sabi ng may dementia, “Gusto ko nang umuwi”, pero ito ang bahay niya. Pinakamabuting tugon?
+693|Tanggapin ang damdamin at magtanong nang mahinahon
+694|Igiit na mali siya
+695|Huwag pansinin
+696|Nakadaragdag ng pagkabalisa ang pakikipagtalo. Makinig muna, saka ilihis nang marahan.
+697|Kaya ng gumagamit na magbutones mag-isa, pero mabagal. Ano ang dapat mong gawin?
+698|Maghintay at tumulong lang sa hindi kaya
+699|Ibutones lahat para mabilis
+700|Palitan ng damit na walang butones
+701|Ito ang jiritsu shien, pagsuporta sa pagsasarili.
+702|Tamang pagkakasunod sa pag-akyat gamit ang tungkod?
+703|Tungkod, malakas na paa, mahinang paa
+704|Tungkod, mahinang paa, malakas na paa
+705|Mahinang paa, tungkod, malakas na paa
+706|Sa pag-akyat, malakas na paa muna; sa pagbaba, mahina muna.
+707|Saan madalas lumitaw ang jokusō kapag nakatihaya?
+708|Tailbone
+709|Tiyan
+710|Harap ng tuhod
+711|Pinakamapanganib ang bahaging nakausli ang buto at naiipit.
+712|May nakita kang kakaibang pamumula sa balat ng gumagamit. Ano ang gagawin mo?
+713|Iulat sa nurse o nakatataas
+714|Pahiran ng gamot nang mag-isa
+715|Maghintay hanggang bukas
+716|Hindi trabaho ng kaigo ang manggamot. Magmasid, saka iulat.
+717|Karaniwang pamantayan ng init sa gitna at tagal sa pag-iinit ng pagkain?
+718|75°C nang 1 minuto pataas
+719|50°C nang 1 minuto
+720|60°C nang 10 segundo
+721|Para sa norovirus, 85 hanggang 90°C nang 90 segundo pataas.
+722|May buhok na nahulog sa produkto. Anong uri ng panganib ito?
+723|Pisikal
+724|Biyolohikal
+725|Kemikal
+726|Pisikal na panganib ang buhok, metal, at salamin.
+727|May sugat ang kamay mo. Ano ang dapat gawin?
+728|Iulat bago magsimula
+729|Magtrabaho gaya ng dati
+730|Magsuot lang ng singsing
+731|Puwedeng may Staphylococcus aureus ang sugat, at hindi nasisira sa init ang lason nito.
+732|Mabisang pandisimpekta sa norovirus?
+733|Sodium hypochlorite (chlorine)
+734|Malamig na tubig
+735|Alcohol lang
+736|Matibay ang norovirus sa alcohol.
+737|Ano ang ibig sabihin ng 「消費期限」?
+738|Use by, para sa kaligtasan
+739|Best before, para sa kalidad
+740|Petsa ng paggawa
+741|Tungkol sa kalidad ang 賞味期限; tungkol sa kaligtasan ang 消費期限.
+742|May nakabara sa makina. Unang hakbang?
+743|Patayin ang makina
+744|Kunin agad ng kamay
+745|Itulak ng patpat habang umaandar
+746|Tiyaking tuluyang huminto ang makina bago hawakan.
+747|Ano ang CCP sa HACCP?
+748|Critical control point
+749|Tala ng personal na kalinisan
+750|Paraan ng pag-iimpake
+751|Hakbang na dapat kontrolin para maalis o mabawasan ang panganib sa ligtas na antas.
+752|Ano ang ibig sabihin ng 整頓 (seiton)?
+753|Pag-aayos para madaling mahanap
+754|Pagtatapon ng hindi kailangan
+755|Pagmo-mop ng sahig
+756|整理 (seiri) ang pagbubukod at pagtatapon ng hindi kailangan.
+757|Aling sustansiya ang pangunahing nagpapalago ng dahon?
+758|Nitrogen
+759|Phosphate
+760|Potassium
+761|N para sa dahon at tangkay, P para sa bulaklak at bunga, K para sa ugat.
+762|Ilang pestisidyo para sa 10 L na 1,000 beses ang pagbabanto?
+766|10,000 mL ÷ 1,000 = 10 mL.
+767|Masyadong acidic ang lupa. Ano ang idadagdag?
+768|Apog
+769|Asin
+770|Pestisidyo
+771|Itinataas ng apog (石灰) ang pH ng lupa.
+772|Ano ang tawag sa problema ng paulit-ulit na pagtatanim ng parehong pananim?
+773|Rensaku shōgai. Iwasan sa crop rotation.
+774|Gaano katagal magbuntis ang baka?
+775|280 araw
+776|114 araw
+777|21 araw
+778|114 araw sa baboy; 21 araw sa itlog ng manok.
+779|Para saan ang マルチ (mulch)?
+780|Pigilan ang damo at panatilihin ang halumigmig
+781|Itaboy ang ibon
+782|Magdagdag ng nitrogen
+783|Tumutulong din ang mulch sa temperatura ng lupa.
+784|Tamang direksiyon sa pag-spray ng pestisidyo?
+785|Galing sa likod mo ang hangin
+786|Paharap sa hangin
+787|Kahit saan
+788|Para hindi bumalik sa iyo ang spray.
+789|Ano ang 追肥 (tsuihi)?
+790|Dagdag na pataba habang lumalaki
+791|Panimulang pataba bago magtanim
+792|Lupa ng palayan
+793|元肥 (motogoe) ang tawag sa panimulang pataba.
+794|Detergent para sa namuong ihi sa palikuran?
+795|Acidic
+796|Alkaline
+797|Neutral
+798|Tinutunaw ng acid ang namuong mineral.
+799|Saan hindi kailanman puwedeng ihalo ang panlinis na chlorine?
+800|Acidic na panlinis
+801|Tubig
+802|Basahan
+803|Naglalabas ng nakalalasong chlorine gas ang halo.
+804|Tamang pagkakasunod sa paglilinis ng kuwarto?
+805|Mula itaas pababa
+806|Mula ibaba pataas
+807|Sahig muna, saka istante
+808|Nahuhulog ang alikabok kaya huli ang sahig.
+809|Bago mag-mop sa lobby, anong karatula ang ilalagay?
+810|Seisōchū: naglilinis ngayon, para walang madulas.
+811|Detergent para sa mantsa ng mantika?
+812|Tubig lang
+813|Tinutunaw ng alkaline ang mantika at taba.
+814|May mukhang basura sa ibabaw ng mesa. Ano ang gagawin mo?
+815|Magtanong o mag-ulat muna
+816|Itapon
+817|Iuwi
+818|Baka mahalaga iyon sa tao sa gusali.
+819|Ano ang hindi dapat tumama sa sahig na marmol?
+820|Acidic na detergent
+821|Neutral na detergent
+822|Malinis na tubig
+823|Kinakain ng acid ang marmol.
+824|Nagliyab ang mantika sa kawali. Ano ang bawal?
+825|Buhusan ng tubig
+826|Patayin ang kalan
+827|Gumamit ng fire extinguisher
+828|Napapatalsik ng tubig ang mantika at lumalaki ang apoy.
+829|Tinanong ng customer kung may mani, at hindi ka sigurado. Ano ang gagawin mo?
+830|Kumpirmahin sa kusina
+831|Sumagot ng “wala yata”
+832|Patikimin na lang
+833|Nakamamatay ang allergy; huwag manghula.
+834|Magalang na sagot sa pagtanggap ng order?
+835|Kashikomarimashita: opo, naintindihan ko.
+836|Aling pagkain ang nasa pinakailalim ng refrigerator?
+837|Hilaw na karne
+838|Salad na handa nang kainin
+839|Cake
+840|Para hindi matuluan ang pagkaing handa na.
+841|Ano ang ibig sabihin ng 「揚げる」?
+842|Magprito nang lubog sa mantika
+843|Magpasingaw
+844|Mag-ihaw
+845|Ageru ang paraan ng tempura at karaage.
+846|Ano ang FIFO (先入先出)?
+847|Unang pumasok, unang gamitin
+848|Pinakabago ang unang gamitin
+849|Pinakamalaki ang unang gamitin
+850|Para walang sangkap na lumampas sa petsa.
+851|Ligtas na paraan ng pagpapalusaw ng karne?
+852|Sa refrigerator
+853|Sa mesa magdamag
+854|Sa araw
+855|Mabilis dumami ang bakterya sa temperatura ng kuwarto.
+856|Pumasa sa SSW test: {0}
+857|Tapusin ang <a href="#{1}">aralin sa {0}</a> at ang opisyal na aklat
+858|Kumuha ng perpektong score sa quiz ng {0}
+859|Susunod na target, yugto {0}
+860|Mula ngayon hanggang {0}
+861|{0} hanggang {1}
+862|Ngayon
+864|Palitan ang buwan kung magbago ang eksaktong petsa, at susunod ang lahat ng iskedyul sa ibaba. May mga yugtong sabay tumatakbo.
+865|Tipunin ang data mo
+866|Resulta:
+867|Alam mo ang eksaktong petsa at maayos ang lahat ng dokumento.
+868|Itanong sa kumiai ang eksaktong petsa ng tapos ng training, saka piliin ang buwan sa itaas
+869|Pagsamahin sa isang folder ang mga sertipiko at resulta ng exam
+870|Tiyaking walang nahuling tax, pension, at insurance
+871|Kung hindi masunod ang plano
+872|Kung may utang, pumunta sa city hall at magtanong tungkol sa hulugan. Huwag hintayin ang pagpapalit ng status.
+873|Kausapin ang kompanya at kumiai
+874|Malinaw ang iskedyul ng 3級 exam at plano pagkatapos ng training.
+875|Kumiai: itanong ang iskedyul ng 3級 exam at patakaran pagkatapos ng training
+876|Kumiai: itanong ang epekto sa iyo ng bagong sistema mula Abril 2027
+877|Mga pangungusap na magagamit
+878|Sa kumiai
+879|Kailan po ang 3級 exam ko?
+880|Pagkatapos ng training, gusto ko pong lumipat sa SSW dito sa Japan. Puwede po bang magpakonsulta?
+881|Mag-ingat
+882|Kung tanungin ang target na larangan, sumagot nang tapat. Huwag sabihing gusto mong tumigil sa gitna, at huwag pumirma sa papel na hindi mo naiintindihan.
+883|Kung ayaw tumulong ng kompanya o kumiai, magtanong nang direkta sa Immigration. Sa mabigat na problema, kontakin ang OTIT.
+885|Patunay ng pagpasa sa skills test ng target na larangan.
+886|Tingnan ang iskedyul, wika ng exam, at kondisyon sa site ng organizer
+889|Magparehistro sa exam, target ang unang subok sa simula ng panahong ito
+890|Pumasa sa exam
+891|Kung bumagsak, umulit agad ayon sa patakaran. Plan B: SSW 1 sa larangan ng training mo ngayon, kung tugma ang uri ng trabaho.
+892|Pumasa sa 3級 exam at tapusin ang training
+893|Maayos na natapos ang 技能実習2号 kaya exempt sa Japanese test.
+894|Humingi sa kompanya ng practice sa mga tanong at praktikal ng 3級
+895|Pumasa sa praktikal na 3級 exam ayon sa iskedyul ng kumiai
+896|Humingi ng kopya ng sertipiko at patunay ng pagtapos ng training
+897|Kumuha ng JFT-Basic o N4 bilang reserba
+898|Pumasa sa Japanese test ng kaigo
+899|Sa kompanya
+900|Puwede po ba ninyo akong tulungang mag-practice para sa 3級 exam?
+901|Kung bumagsak sa 3級, itanong sa kumiai ang pag-ulit at ang 評価調書.
+902|Paghahanap ng trabaho
+903|Kontrata sa kompanyang puwedeng tumanggap ng SSW.
+904|Isulat ang 履歴書 na may lahat ng sertipiko at karanasan sa trabaho
+905|Maghanap sa Hello Work, lisensiyadong ahensiya, at direktang aplikasyon
+906|Tiyaking puwedeng tumanggap ang kompanya ng SSW sa larangang ito
+907|Mag-interview, mas mabuti kung higit sa isang kompanya
+908|Ikumpara ang suweldo, bawas, overtime, tirahan, at night shift
+909|Pumirma ng kontrata pagkatapos matugunan ang kondisyon ng exam
+910|Kapag sigurado na ang kontrata, sabihin sa kompanya at kumiai na hindi ka magpapatuloy
+911|Sa bagong kompanya
+913|Direkta po ba akong kukunin ng kompanya?
+914|Sa pangkalahatan, bawal maningil ang ahensiya sa Japan sa naghahanap ng trabaho. Kapag hiningan ka ng pera para “siguradong tanggap”, umalis ka na.
+915|Kung wala pang nakikita, palawakin sa ibang prefecture at gumamit ng higit sa isang ahensiya.
+916|Magpalit ng status sa SSW 1
+917|Bagong permit na may pangalan ng bago mong kompanya.
+918|Hilingin sa bagong kompanya na ihanda ang bahagi nila ng mga dokumento
+919|Ihanda ang passport, residence card, litrato, at patunay ng pagpasa
+920|Kumuha ng 課税証明書 at 納税証明書 sa city hall
+921|Magpa-medical check-up (健康診断)
+922|Mag-apply sa Immigration bago mapaso ang status
+923|Ihanda ang bayad, halimbawa ¥33,000 para sa 1 taong permit sa counter
+924|Kung kulang ang dokumento malapit sa pagkapaso, itanong sa Immigration ang 特定活動（6月・就労可）.
+925|Magsimula sa trabaho
+927|Hawak ang bagong permit bago ang unang araw ng trabaho
+928|Ayusin ang paglipat ng tirahan at insurance sa city hall
+929|Magpaalam nang maayos at hingin ang huling mga dokumento, kasama ang 源泉徴収票
+930|Unang araw ng trabaho
+931|Kung wala pang permit, hindi puwedeng magsimula kahit may kontrata na.
+932|Landas ni {0} papuntang SSW
+933|Naka-sign in bilang {0}.
+934|Tapusin ang isang gawain, i-check, saka lumipat sa susunod na target.
+935|Nakatira sa
+936|Baguhin ang data ko
+937|Roadmap ko
+938|Magsulat ng bagong tanong
+939|Tanong
+940|Halimbawa: anong dokumento ang hihingin sa kumiai?
+941|I-save ang tanong
+942|Kopyahin lahat
+943|Data mo
+944|Mag-sign out
+945|Burahin ang account at lahat ng data ko
+952|Hanapin at pag-aralan ang opisyal na aklat ng larangang ito
+1003|Bagong larangan ang {0} mula Enero 2026. Tiyaking nagsimula na ang exam at pagtanggap.
+1004|Kompanya: humingi ng permiso at day off para sa forklift course
+1005|Kompanya: itanong kung makakatulong sa bayad ng kurso
+1006|Gusto ko pong kumuha ng sertipiko sa forklift. Puwede po ba akong mag-day off para sa kurso?
+1007|Kumuha ng lisensiya sa forklift
+1008|Hawak ang 技能講習修了証 para sa 1 tonelada pataas.
+1009|Tawagan ang pinakamalapit na training center: tiyaking tumatanggap ng dayuhan
+1010|Pumili ng petsang tugma sa day off, magparehistro, saka magbayad
+1011|Kumuha ng kurso: 5 araw, o 4 na araw kung may lisensiya ng kotse sa Japan
+1012|Pumasa sa huling exam at itago ang sertipiko
+1013|Kung puno na, kunin pagkatapos ng exam o pagkatapos magsimula sa trabaho. Hindi ito kondisyon ng SSW sa bodega.
+1015|Itanong sa ClassNK: puwede ba sa status ko ngayon, at kailan ang computer exam
+1018|Tiyaking puwedeng tumanggap ang kompanya ng SSW sa larangang ito at direkta kang kukunin
+1024|Maayos na natapos ang 技能実習2号 kaya exempt sa skills test at Japanese test.
+1025|Pagtatapos
+1026|Tiyakin ang target na petsa, saka piliin ang buwan sa itaas
+1027|Tiyaking puwedeng palitan ang status mo
+1028|Walang bagay na magpapatanggi sa aplikasyon.
+1029|Itanong sa Immigration (0570-013904) kung puwedeng gawing SSW 1 ang status mo
+1030|Tiyaking hindi lampas 28 oras bawat linggo ang part-time
+1031|Panatilihin ang attendance at humingi sa paaralan ng patunay ng attendance at grado
+1032|Kung komplikado ang kaso, kumonsulta sa 行政書士 (lisensiyadong consultant).
+1033|Kung bumagsak, umulit agad ayon sa patakaran.
+1034|Pumasa sa Japanese test
+1035|JFT-Basic 200 puntos o JLPT N4.
+1036|Pag-aralan ang <a>Japanese sa trabaho</a> at <a>bokabularyo</a>
+1037|Pumasa sa JFT-Basic o JLPT N4
+1038|Mas madalas ang JFT-Basic kaysa JLPT kaya mas madaling umulit.
+1039|Target na buwan ng lipat
+1040|Tingnan ang kontrata ngayon
+1041|Alam mo ang patakaran sa pag-resign at natitirang panahon ng SSW 1.
+1042|Basahin ang patakaran sa pag-resign sa kontrata
+1043|Kuwentahin ang natitirang panahon ng SSW 1, hanggang 5 taon sa kabuuan
+1044|Huwag mag-resign bago may bagong kontrata, at huwag magsimula sa bagong lugar bago lumabas ang permit.
+1045|Kung nakaalis ka na, ipaalam sa Immigration sa loob ng 14 na araw at maghanap agad ng bagong kompanya.
+1046|Kapag sigurado na ang kontrata, sabihan ang kompanya ngayon ayon sa kontrata
+1047|Ilipat ang permit sa bagong kompanya
+1048|Pagkapaso ng status of residence
+1049|Tiyaking tugma sa permit ang trabaho mo ngayon
+1050|Basahin muli ang aralin, saka subukan ulit.
+1051|Kailangang balikan
+1052|Ulitin ang quiz
+1053|Basahin ang aralin
+1054|Malapit na. Balikan ang kabanata ng mga maling sagot.
+1055|Daruma na buo ang dalawang mata, tanda na naabot ang target
+1056|Magaling, kabisado mo na ang bahaging ito.
+1057|Tama.
+1058|Susunod na tanong
+1059|Hindi pa tama.
+1060|Burahin ang tanong {0}
+1061|Burahin
+1062|I-save ang pagbabago
+1063|Kanselahin
+1064|Menu
+1065|Home
+1066|Palit-status
+1067|Bokabularyo
+1068|Quiz
+1069|Landas ko
+1070|Buod ito para sa pag-aaral, hindi opisyal na aklat, at sarili naming gawa ang mga tanong sa quiz, hindi mula sa totoong exam. Binuod ang mga patakaran noong Disyembre 2026 at puwedeng magbago. Laging tingnan ang <a>Japan Immigration</a>, <a>JFT-Basic</a>, <a>Prometric</a>, at ang organizer ng exam ng larangan mo.
+1071|Hindi pa nasusuri ng native speaker ang saling ito. Kung may kakaiba, ikumpara sa opisyal na tekstong Japanese.
+1072|Gawin ito ngayon na
+1073|Ngayong buwan
+1074|Tapos na ang lahat ng yugto. Binabati kita!
+1075|Tapos na ang lahat ng yugto
+1076|Tapos
+1077|Matuto ng SSW
+1078|Sigurado ka? Pindutin ulit para burahin
+1079|Kulang ang text. Kopyahin ulit lahat.
+1080|Nakopya na.
+1081|Hindi makopya. Piliin ang text at kopyahin mo mismo.
+1082|Nabura ang tanong.
+1083|Na-save na.
+1084|Hindi na-save. Tingnan ang connection at subukan ulit.
+1085|Naidagdag ang tanong.
+1086|Hindi ma-save. Subukan ulit.
+1087|Sine-save…
+1088|Walang connection. Huwag munang isara ang page na ito.
+1089|Hinarang ng browser ang Google window. Payagan ang pop-up sa site na ito at subukan ulit.
+1090|Walang connection. Subukan ulit.
+1091|Hindi pa nakarehistro sa Firebase ang address ng site na ito.
+1092|Hindi gumana. Kung binuksan mo ang link sa loob ng LINE, Instagram, o Facebook, buksan ito sa Safari o Chrome.
+1093|Laman

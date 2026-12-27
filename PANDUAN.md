@@ -23,4 +23,16 @@ Di GitHub: Settings > Pages > Deploy from a branch > `main` dan `/ (root)`.
 npm install firebase@13.5.1 esbuild && npx esbuild sumber/firebase.js --bundle --minify --format=iife --target=es2020 --define:EMU=false --outfile=firebase.js
 ```
 
+## Bahasa
+- Teks asli memakai bahasa Indonesia. `bahasa.js` memilih bahasa, `bahasa/<kode>.json` berisi terjemahan yang dibaca web.
+- Untuk memperbaiki terjemahan, ubah `sumber/bahasa/<kode>.txt` (satu baris satu kalimat, `nomor|terjemahan`, nomor sesuai urutan di `kunci.json` mulai dari 0), lalu jalankan:
+
+```bash
+node sumber/bangun-bahasa.js
+```
+
+- Kalau teks Indonesia diubah, ubah juga kalimat yang sama di `sumber/bahasa/kunci.json`. Kalimat yang belum diterjemahkan tampil dalam bahasa Indonesia.
+- Terjemahan belum diperiksa penutur asli.
+- Setelah `firestore.rules` berubah, tempel ulang isinya di Firebase dan klik Publish.
+
 Jangan pernah menaruh data pribadi, kunci service account, atau kata sandi di repositori ini.
