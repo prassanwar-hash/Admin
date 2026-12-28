@@ -1032,3 +1032,1536 @@
 2022|Área nova, janeiro de 2026
 2660|Nesta página
 2661|Algumas lições novas desta página ainda estão em inglês. A tradução virá depois.
+1098|30 questões, 60 minutos
+1099|65% em cada parte
+1100|Civil, edificação, infraestrutura
+1101|Escolha um de três grupos: engenharia civil (土木), edificação (建築) ou infraestrutura e instalações (ライフライン・設備). As lições abaixo resumem o livro oficial da JAC, que pode ser baixado de graça em vários idiomas.
+1102|Os três grupos de trabalho
+1103|~: estradas, pontes, túneis, barragens e rios.
+1104|~: casas e prédios, da estrutura ao acabamento.
+1105|~: eletricidade, água, gás, telecomunicações e ar-condicionado.
+1106|~: a empreiteira principal. <b>下請</b> (shitauke) é a subcontratada que trabalha para ela.
+1107|~: o encarregado da sua equipe. Comunique todo problema primeiro a essa pessoa.
+1108|Partes da construção e ordem do trabalho
+1109|~: a fundação, que transmite a carga do prédio ao solo.
+1110|~: coluna vertical. <b>梁</b> (hari) é a viga horizontal que une as colunas.
+1111|~: concreto armado (RC). O concreto resiste bem à compressão e o aço à tração, por isso um compensa o outro.
+1112|Ordem comum do concreto: colocar as barras (鉄筋), montar a fôrma (型枠), concretar (打設), curar (養生) e retirar a fôrma.
+1113|~: manter o concreto úmido e na temperatura certa até ficar resistente. A palavra também significa cobrir coisas para não estragar nem sujar.
+1114|Concretar uma camada sobre outra: em até 150 minutos se a temperatura externa for abaixo de 25°C, e em até 120 minutos com 25°C ou mais.
+1115|Medição e ferramentas manuais
+1116|~: nível de bolha, para verificar se algo está nivelado ou aprumado.
+1117|~: prumo, para verificar a linha vertical.
+1118|~: marcar linhas e medidas na obra antes de começar.
+1119|~: trena. <b>スパナ</b> (supana) é a chave de boca para porcas e parafusos.
+1120|~: esmerilhadeira. Use proteção nos olhos e nunca retire a capa do disco.
+1121|Trabalho em altura
+1122|A queda de altura é a maior causa de morte na construção no Japão: 110 de 288 mortes em 2021.
+1123|Trabalho a 2 metros ou mais exige proteção contra queda, como plataforma e guarda-corpo. O piso do andaime deve ter pelo menos 40 cm de largura.
+1124|~: equipamento contra queda. O cinto tipo paraquedista é obrigatório acima de 6,75 metros e, na construção, recomendado acima de 5 metros.
+1125|Prenda o gancho em algo firme e o mais alto possível. Usar o cinto sem prender é o mesmo que não usar.
+1126|Apoie a escada a cerca de 75 graus. Muito em pé, você cai para trás; muito deitada, ela escorrega.
+1127|Máquinas pesadas e certificados
+1128|~: amarração de carga no gancho do guindaste. Guindastes de 1 tonelada ou mais exigem o curso <b>技能講習</b>; abaixo de 1 tonelada, o treinamento especial <b>特別教育</b>.
+1129|Operar escavadeira ou niveladora de 3 toneladas ou mais exige 技能講習. Abaixo de 3 toneladas, basta o 特別教育.
+1130|Montar ou desmontar andaimes exige 特別教育.
+1131|Nunca fique embaixo de carga suspensa nem dentro do raio de giro da escavadeira.
+1132|Atividades diárias de segurança
+1133|~: a reunião da manhã: plano do dia, perigos e como todos estão se sentindo.
+1134|~: conversar sobre os possíveis perigos do dia e como evitá-los, antes de começar.
+1135|~: treinamento de segurança para quem é novo na obra. Quase metade dos acidentes fatais acontece na primeira semana.
+1136|~: separar, organizar, limpar, manter limpo e ter disciplina. Obra arrumada tem menos tropeços.
+1137|No verão, descanse na sombra, tome água e sal e avise se sentir tontura, para evitar <b>熱中症</b> (insolação).
+1141|andaime
+1142|fôrma de concreto
+1143|barra de aço, vergalhão
+1144|escavação
+1145|soldagem
+1146|pintura
+1147|impermeabilização
+1148|tubulação
+1149|desenho, planta
+1150|obra, local de trabalho
+1151|queda de altura
+1152|choque elétrico
+1153|máquina pesada
+1154|encarregado
+1155|O que mais causa mortes na construção?
+1156|Queda de altura
+1157|Insolação
+1158|Choque elétrico
+1159|Em 2021, 110 de 288 mortes foram por queda.
+1160|A partir de que altura a proteção contra queda é obrigatória?
+1161|2 metros
+1162|5 metros
+1163|10 metros
+1164|A partir de 2 metros é preciso plataforma, guarda-corpo ou equipamento contra queda.
+1165|Por que se colocam barras de aço no concreto?
+1166|O concreto é fraco à tração
+1167|Para deixar o concreto mais leve
+1168|Para o concreto secar mais rápido
+1169|O concreto resiste à compressão, mas é fraco à tração; o aço cobre essa fraqueza.
+1170|Qual ferramenta verifica se a superfície está nivelada?
+1171|水平器 é o nível de bolha.
+1172|O que é preciso para amarrar carga em um guindaste de 2,9 toneladas?
+1173|Nada
+1174|Em guindastes de 1 tonelada ou mais, a amarração exige 技能講習.
+1175|Qual é o ângulo seguro de uma escada apoiada?
+1176|Cerca de 75 graus
+1177|Cerca de 45 graus
+1178|Cerca de 90 graus
+1179|Cerca de 75 graus: nem muito em pé, nem muito deitada.
+1180|Como se chama a conversa sobre perigos antes do trabalho?
+1181|KY vem de 危険予知, prever o perigo.
+1182|Qual ordem está certa?
+1183|Fôrma, concretagem, cura
+1184|Concretagem, fôrma, cura
+1185|Cura, fôrma, concretagem
+1186|A fôrma precisa estar pronta antes, e o concreto é curado depois de lançado.
+1188|30 de certo ou errado, 40 minutos
+1189|65 de 100
+1190|10 questões, 40 minutos
+1191|60 de 100
+1192|A prova é dividida por tipo de trabalho, como usinagem de metal, montagem eletrônica, tratamento de superfície, papelão, concreto, impressão, têxtil e costura. Estas lições cobrem o básico comum a muitos tipos. Escrevemos por conta própria, seguindo o conteúdo oficial.
+1193|Processamento de metal
+1194|~: despejar metal derretido em um molde. <b>ダイカスト</b> (fundição sob pressão) injeta o metal com pressão em molde metálico.
+1195|~: dar forma ao metal batendo ou prensando.
+1196|~: torno. A peça gira.
+1197|~: fresadora. A ferramenta gira.
+1198|~: unir metal derretendo-o. Use máscara de solda, porque a luz machuca os olhos.
+1199|~: aquecer e resfriar o metal para mudar a dureza. 焼入れ (têmpera) deixa o aço mais duro.
+1200|Medição e inspeção
+1201|~: paquímetro, para medidas externas, internas e profundidade. Normalmente lê até 0,05 mm.
+1202|~: micrômetro, mais preciso. Normalmente lê até 0,01 mm.
+1203|~: tolerância, a diferença que ainda é aceita. Em 20 ± 0,1 mm, passam peças de 19,9 a 20,1 mm.
+1204|Verifique o zero antes de medir e limpe cavacos e óleo da peça.
+1205|~: verificar só amostras. <b>全数検査</b> (zensū kensa) verifica todas as peças.
+1206|Controle de qualidade
+1207|~: as sete ferramentas de QC, como gráfico de Pareto, diagrama de causa e efeito, histograma e carta de controle.
+1208|~: planejar, fazer, verificar, agir e repetir.
+1209|~: pessoa, máquina, material e método. Quando a qualidade muda, procure a mudança em um desses quatro.
+1210|~: produto com defeito. Separe, marque e comunique. Nunca misture com os bons.
+1211|~: o modo padrão de trabalhar. Não mude a ordem por conta própria; sugira antes.
+1212|Leitura de desenho técnico
+1213|Os desenhos japoneses usam projeção no terceiro diedro (<b>第三角法</b>): a vista de cima fica acima da vista frontal.
+1214|Linha cheia grossa: aresta visível. Linha tracejada: aresta oculta. Linha fina de traço e ponto: linha de centro.
+1215|φ é diâmetro, R é raio e C é chanfro de 45 graus.
+1216|Quando não há unidade escrita, as medidas são em milímetros.
+1217|Elétrica e montagem
+1218|Lei de Ohm: tensão = corrente × resistência. 100 V em 50 Ω dá 2 A.
+1219|Potência = tensão × corrente. 100 V × 2 A = 200 W.
+1220|~: solda com estanho. Aqueça primeiro o terminal e a placa, depois aplique a solda.
+1221|~: a eletricidade estática pode estragar componentes. Use pulseira antiestática.
+1222|Segurança na fábrica
+1223|Não use luva de pano com furadeira ou máquina giratória; ela pode puxar sua mão.
+1224|Antes de limpar ou consertar: pare a máquina, corte a energia e pendure a placa <b>点検中</b> (em inspeção).
+1225|Nunca retire nem desative proteções de máquina ou sensores de segurança.
+1226|Se algo estiver errado: <b>止める・呼ぶ・待つ</b> (tomeru, yobu, matsu), parar, chamar, esperar.
+1229|máquina
+1230|peça, componente
+1231|montagem
+1232|inspeção
+1233|medição
+1234|produto com defeito
+1235|qualidade
+1236|medidas
+1237|molde metálico
+1238|usinagem, corte
+1239|lixamento, polimento
+1240|galvanização
+1241|parada de emergência
+1242|verificação, inspeção
+1243|prazo de entrega
+1244|A medida é 20 ± 0,1 mm. Qual peça é rejeitada?
+1245|São aceitas peças de 19,9 a 20,1 mm.
+1246|O que significa a linha tracejada no desenho?
+1247|Aresta oculta
+1248|Aresta visível
+1249|Linha de centro
+1250|Arestas que não se veem são desenhadas tracejadas.
+1251|No torno (旋盤), o que gira?
+1252|A peça
+1253|A ferramenta de corte
+1254|A mesa da máquina
+1255|No torno gira a peça; na fresadora, a ferramenta.
+1256|A tensão é 100 V e a resistência, 50 Ω. Qual é a corrente?
+1257|Corrente = tensão ÷ resistência = 100 ÷ 50.
+1258|Você encontra um produto com defeito. O que faz?
+1259|Separa, marca e comunica
+1260|Conserta sem avisar ninguém
+1261|Mistura com os bons
+1262|Os defeitos devem ficar separados para não serem enviados.
+1263|Luva de pano ao usar a furadeira?
+1264|Não usar
+1265|É obrigatório usar
+1266|Usar duas
+1267|O pano pode prender e puxar sua mão.
+1268|O que são os 4M do controle de qualidade?
+1269|Pessoa, máquina, material, método
+1270|Dinheiro, máquina, mercado, método
+1271|Manhã, meio-dia, tarde, noite
+1272|Verifique esses quatro quando a qualidade mudar.
+1274|30 de certo ou errado, 60 minutos
+1275|Prova prática real
+1276|6 tipos de trabalho
+1277|Escolha um: soldagem (溶接), pintura (塗装), caldeiraria (鉄工), acabamento (仕上げ), usinagem (機械加工) ou montagem elétrica (電気機器組立て). A prova prática usa uma peça real. Escrevemos as lições abaixo por conta própria, seguindo o conteúdo oficial.
+1278|Partes do navio e como é construído
+1279|~: a proa, na frente. <b>船尾</b> (senbi) é a popa, atrás.
+1280|~: boreste, o lado direito. <b>左舷</b> (sagen) é bombordo, o lado esquerdo, olhando para a frente.
+1281|~: construção em blocos: o navio é feito em grandes blocos unidos no dique.
+1282|Ordem comum: cortar as chapas, curvar, montar os blocos, colocar no dique, soldar, pintar, lançar ao mar (進水) e fazer a prova de mar.
+1283|Soldagem
+1284|~: solda a arco manual com eletrodo revestido.
+1285|~: semiautomática: o arame avança sozinho e um gás como CO₂ protege a solda.
+1286|~: solda TIG com eletrodo de tungstênio e argônio. Dá bom acabamento e serve para inox e alumínio.
+1287|Defeitos comuns: <b>ブローホール</b> (porosidade), <b>アンダーカット</b> (mordedura), <b>溶込み不良</b> (falta de penetração) e <b>割れ</b> (trinca).
+1288|Limpe antes ferrugem, óleo e água, porque causam porosidade. Vento forte também atrapalha o gás de proteção.
+1289|A solda a arco exige <b>特別教育</b> (treinamento especial).
+1290|Pintura
+1291|~: remover ferrugem e óleo antes de pintar. É o que mais influi na duração da tinta.
+1292|Camadas: primer (下塗り), intermediária (中塗り) e acabamento (上塗り). Deixe cada uma secar antes da próxima.
+1293|O fundo do casco recebe tinta anti-incrustante para que cracas e algas não grudem.
+1294|Os solventes pegam fogo fácil e fazem mal ao respirar. Ventile, use máscara para vapor orgânico e afaste o fogo.
+1295|Espaço confinado e altura
+1296|~: falta de oxigênio. O ar normal tem cerca de 21%; abaixo de 18% é perigoso.
+1297|Antes de entrar em um tanque: meça o oxigênio e gases tóxicos, ligue a ventilação e garanta alguém vigiando do lado de fora.
+1298|Se um colega desmaiar no tanque, não entre correndo sem equipamento de respiração. Chame ajuda.
+1299|No andaime, use o cinto e prenda-o. Não deixe ferramentas na beirada; podem cair em quem está embaixo.
+1300|Prevenção de incêndio e choque
+1301|As faíscas da solda voam vários metros. Afaste o que queima e deixe um extintor pronto.
+1302|Não solde perto de serviço de pintura.
+1303|Corpo suado leva choque fácil. Use luva de couro seca e verifique cabos danificados.
+1304|Feche a válvula do cilindro de gás após o uso e guarde-o em pé e amarrado.
+1306|navio
+1307|estaleiro
+1308|chapa de aço
+1309|convés
+1310|casco
+1311|ferrugem
+1312|faíscas
+1313|falta de oxigênio
+1314|máscara de solda
+1315|corte
+1316|carga suspensa
+1317|linha de vida
+1318|Abaixo de que nível de oxigênio é perigoso?
+1319|Abaixo de 18%
+1320|Abaixo de 21%
+1321|Só abaixo de 10%
+1322|O ar normal tem cerca de 21%. Abaixo de 18% é falta de oxigênio.
+1323|Um colega desmaia dentro do tanque. O que fazer primeiro?
+1324|Chamar ajuda e não entrar sem equipamento de respiração
+1325|Entrar logo e puxá-lo
+1326|Esperar que acorde
+1327|Muitos socorristas morrem por entrar direto.
+1328|Que lado é 右舷?
+1329|Direito
+1330|Esquerdo
+1331|Traseiro
+1332|右 é direita, olhando para a frente do navio.
+1333|Como se chama o furo de gás na solda?
+1334|Costuma vir de ferrugem, óleo, água ou gás de proteção perturbado.
+1335|O que mais influi na duração da tinta?
+1336|Preparação da superfície
+1337|A cor
+1338|O tamanho da lata
+1339|A tinta não adere sobre ferrugem ou óleo.
+1340|Qual solda usa eletrodo de tungstênio e argônio?
+1341|A TIG usa eletrodo de tungstênio que não se derrete.
+1342|Por que não se pode soldar perto da pintura?
+1343|O vapor do solvente pode pegar fogo
+1344|A tinta desbota
+1345|A solda fica mais lenta
+1346|O vapor do solvente inflama fácil com faíscas.
+1348|3 tarefas, 20 minutos
+1349|O nível equivale ao exame japonês de mecânico grau 3 (自動車整備士3級). Cobre chassi e motor: estrutura, inspeção, reparo, instrumentos de medição, óleos e materiais. Escrevemos as lições abaixo por conta própria, seguindo o conteúdo oficial.
+1350|Três tipos de inspeção
+1351|~: verificação diária: pneus, luzes, freios, óleo e líquido de arrefecimento.
+1352|~: inspeção periódica. Em carros particulares, normalmente a cada 12 e 24 meses.
+1353|~: serviço que desmonta sistemas importantes como motor, freios e direção. A oficina deve ser certificada.
+1354|~: a vistoria oficial do veículo. Carro particular novo: após 3 anos e depois a cada 2 anos.
+1355|Como o motor funciona
+1356|Os quatro tempos do motor a gasolina: <b>吸入</b> (admissão), <b>圧縮</b> (compressão), <b>燃焼</b> (combustão), <b>排気</b> (escape).
+1357|Em um ciclo de quatro tempos, o virabrequim gira duas vezes e o comando de válvulas uma.
+1358|O motor a gasolina usa vela de ignição. O diesel inflama sozinho porque o ar comprimido fica muito quente.
+1359|O óleo do motor lubrifica, resfria, limpa, veda e evita ferrugem.
+1360|Não abra a tampa do radiador com o motor quente; a água quente pode espirrar.
+1361|Freios e pneus
+1362|~: as pastilhas apertam o disco. No <b>ドラムブレーキ</b> (freio a tambor), as sapatas pressionam o interior do tambor.
+1363|Ar na linha de freio deixa o pedal mole. Retire com <b>エア抜き</b> (sangria).
+1364|O fluido de freio estraga a pintura. Se derramar, lave com água na hora.
+1365|O limite do sulco em carros de passeio é 1,6 mm. Quando aparecer o <b>スリップサイン</b> (indicador de desgaste), troque o pneu.
+1366|Pressão baixa gasta as bordas do pneu; pressão alta gasta o centro.
+1367|Parte elétrica
+1368|Para tirar a bateria, solte primeiro o cabo <b>negativo (−)</b>. Para colocar, ligue primeiro o <b>positivo (+)</b>. Isso evita curto-circuito.
+1369|Carregar bateria libera hidrogênio. Afaste o fogo e ventile.
+1370|~: alternador, gera eletricidade com o motor ligado. O <b>スターター</b> (sutātā) gira o motor para dar partida.
+1371|Se um fusível queimar, ache a causa primeiro e troque por um de mesma amperagem. Nunca coloque um maior.
+1372|Carros híbridos e elétricos usam alta tensão com cabos laranja. Não toque sem treinamento especial.
+1373|Ferramentas e medição
+1374|~: torquímetro, para apertar no valor definido. Não use para soltar parafusos.
+1375|Aperte as porcas da roda aos poucos e em cruz, não em círculo.
+1376|~: calibre de lâminas, para medir folgas pequenas.
+1377|~: multímetro, para tensão, corrente e resistência.
+1378|Segurança na oficina
+1379|Depois de levantar o carro, coloque <b>リジッドラック</b> (cavaletes) antes de entrar embaixo. Só o macaco não basta.
+1380|Use calços nas rodas (輪止め) e o freio de estacionamento.
+1381|Ligar o motor em local fechado é perigoso, porque o monóxido de carbono não tem cheiro.
+1382|Panos com óleo podem pegar fogo sozinhos. Guarde em lixeira de metal com tampa.
+1384|manutenção
+1385|troca
+1386|desmontagem
+1387|ajuste, regulagem
+1388|apertar
+1389|afrouxar
+1390|desgaste
+1391|vazamento
+1392|líquido de arrefecimento
+1393|lubrificação
+1394|gás de escape
+1395|luzes do veículo
+1396|barulho estranho
+1397|Qual é a ordem dos quatro tempos?
+1398|Admissão, compressão, combustão, escape
+1399|Compressão, admissão, escape, combustão
+1400|Admissão, combustão, compressão, escape
+1401|Qual cabo da bateria sai primeiro?
+1402|Negativo (−)
+1403|Positivo (+)
+1404|Tanto faz
+1405|Começando pelo positivo, a chave encostada na lataria pode causar curto.
+1406|O pedal do freio está mole. Qual é a causa provável?
+1407|Ar na linha de freio
+1408|Pneus novos demais
+1409|Bateria cheia
+1410|O ar se comprime, e a pressão não chega aos freios.
+1411|Qual é o limite do sulco em carros de passeio?
+1412|Pneus abaixo de 1,6 mm não podem ser usados.
+1413|O centro do pneu gasta mais rápido. Como está a pressão?
+1414|Alta demais
+1415|Baixa demais
+1416|Certa
+1417|Pneu cheio demais toca o chão quase só no centro.
+1418|Antes de entrar embaixo de um carro levantado?
+1419|Colocar os cavaletes
+1420|Ligar o motor
+1421|Soltar o freio de estacionamento
+1422|O macaco pode descer de repente.
+1423|Como apertar as porcas da roda?
+1424|Em cruz, aos poucos
+1425|Em círculo, de uma vez
+1426|Só uma bem apertada
+1427|Assim a roda assenta por igual.
+1428|Um fusível de 15 A queima. Troca por qual?
+1429|Um pedaço de fio
+1430|Um fusível maior pode deixar a fiação queimar.
+1432|Teórica (solo)
+1433|30 questões, 45 minutos
+1434|Prática (solo)
+1435|Solo ou manutenção
+1436|Há duas provas: serviços de solo (空港グランドハンドリング) e manutenção de aeronaves (航空機整備). Os números acima são dos serviços de solo. A de manutenção tem cerca de 30 questões teóricas e prática de fixação e medição elétrica. Escrevemos as lições abaixo por conta própria, seguindo o conteúdo oficial.
+1437|Trabalhos de solo
+1438|~: orientar a aeronave na chegada (マーシャリング) e empurrá-la na saída (プッシュバック).
+1439|~: receber, separar, carregar e descarregar bagagem e carga.
+1440|~: limpar a cabine rápido, procurando objetos esquecidos e suspeitos.
+1441|Há também atendimento a passageiros, transporte de refeições e abastecimento.
+1442|Áreas de perigo ao redor da aeronave
+1443|~: a aeronave sempre tem prioridade. Os veículos param e dão passagem.
+1444|Na frente do motor a jato, pessoas e objetos podem ser sugados. Atrás, o jato pode arremessar pessoas e veículos.
+1445|Luz vermelha piscando na aeronave (<b>衝突防止灯</b>, luz anticolisão) significa motores ligados ou prestes a ligar. Fique longe.
+1446|~: objetos soltos como parafusos, plástico ou pedras. Recolha sempre, porque podem destruir um motor.
+1447|Peso, equilíbrio e artigos perigosos
+1448|~: o peso total e o centro de gravidade devem ficar no limite. Carregue conforme o plano e nunca mude itens por conta própria.
+1449|~: como inflamáveis, baterias de lítio e gás comprimido. Têm etiquetas e regras especiais.
+1450|Trave bem contêineres (ULD) e redes para a carga não se mover no voo.
+1451|Se um volume perigoso vazar, afaste-se e comunique. Não toque.
+1452|Segurança do aeroporto
+1453|~: prevenir sequestro e sabotagem. Use o crachá em lugar visível.
+1454|Não empreste o crachá e não deixe ninguém passar pela porta atrás de você.
+1455|Objeto suspeito: não toque, não mova e comunique na hora.
+1456|Veículos, clima e roupa
+1457|Respeite o limite de velocidade no pátio e use um guia ao aproximar o veículo da aeronave.
+1458|Assim que parar, puxe o freio e calce as rodas.
+1459|Raios: o trabalho externo para conforme as regras do aeroporto. Vento forte: amarre equipamentos e contêineres vazios.
+1460|Use colete refletivo, sapato de segurança e protetor de ouvido.
+1461|Como evitar erros
+1462|~: apontar e falar em voz alta para confirmar.
+1463|~: quase acidente. Comunique para não acontecer com outra pessoa.
+1464|Não pule etapas mesmo com o voo atrasado. A segurança vem antes da pontualidade.
+1465|Se encostar na aeronave, mesmo de leve, é obrigatório comunicar. Um risco pequeno pode ser perigoso no voo.
+1466|Básico de manutenção de aeronaves
+1467|~: fixar parafusos e porcas com a ferramenta certa e o torque indicado.
+1468|~: travar para as porcas não soltarem, como arame de segurança (セーフティワイヤ) ou contrapino.
+1469|~: controle de ferramentas: conte antes e depois do serviço. Se faltar uma, a aeronave não voa até ser encontrada.
+1470|Trabalhe pelo manual, depois registre e assine. Não confie na memória.
+1473|aeronave
+1474|aeroporto
+1475|pista
+1476|pátio de aeronaves
+1477|bagagem
+1478|carga
+1479|carregamento
+1480|descarregamento
+1481|trator de reboque
+1482|abastecimento
+1483|área de perigo
+1484|inspeção de segurança
+1485|partida
+1486|chegada
+1487|atraso
+1488|A luz vermelha da aeronave está piscando. O que significa?
+1489|Motores ligados ou prestes a ligar
+1490|A aeronave está sendo limpa
+1491|Já pode carregar a bagagem
+1492|Fique longe da aeronave enquanto pisca.
+1493|Você vê um parafuso no pátio. O que faz?
+1494|Recolhe e comunica
+1495|Deixa lá
+1496|Chuta para o lado
+1497|É FOD e pode ser sugado pelo motor.
+1498|Seu veículo de bagagem encontra uma aeronave. Quem passa primeiro?
+1499|A aeronave
+1500|O veículo de bagagem
+1501|Quem for mais rápido
+1502|航空機優先: a aeronave sempre tem prioridade.
+1503|Seu carrinho encosta na aeronave, mas você não vê dano. O que faz?
+1504|Comunica mesmo assim
+1505|Não diz nada
+1506|Comunica amanhã
+1507|Um dano pequeno pode ser invisível, mas perigoso.
+1508|Há uma mala abandonada no corredor. O que é certo?
+1509|Não tocar e comunicar na hora
+1510|Abrir para procurar um nome
+1511|Mover para o lado
+1512|Objetos suspeitos não podem ser movidos.
+1513|Por que não se pode mudar a carga por conta própria?
+1514|Muda o equilíbrio da aeronave
+1515|Deixa a cabine fria
+1516|Suja as malas
+1517|O centro de gravidade deve seguir o plano de carga.
+1518|Falta uma ferramenta após a manutenção. O que acontece?
+1519|A aeronave fica retida até encontrar
+1520|Basta comprar outra
+1521|Anota-se no mês seguinte
+1522|Uma ferramenta esquecida pode travar os comandos ou danificar o motor.
+1524|Cerca de 30 de múltipla escolha
+1525|Recepção, hóspedes, restaurante
+1526|A prova cobre quatro trabalhos: recepção, divulgação, atendimento ao hóspede e serviço de restaurante, além de postura e segurança. Escrevemos as lições abaixo por conta própria, seguindo o conteúdo oficial.
+1527|Postura e aparência
+1528|~: cabelo arrumado, unhas curtas, uniforme limpo, crachá e nada de perfume forte.
+1529|Três reverências: <b>会釈</b> (eshaku) cerca de 15 graus, <b>敬礼</b> (keirei) cerca de 30 graus e <b>最敬礼</b> (saikeirei) cerca de 45 graus.
+1530|Quando um hóspede passar, pare, dê espaço e cumprimente. Não passe entre os hóspedes.
+1531|Indique o caminho com a mão aberta, não com um dedo.
+1532|Nunca passe dados do hóspede a outros, nem o número do quarto.
+1533|Linguagem formal com o hóspede
+1534|~: bem-vindo.
+1535|~: certamente. Use ao aceitar um pedido, em vez de わかった.
+1536|~: aguarde um momento, por favor.
+1537|~: pedimos sinceras desculpas.
+1538|~: desculpe incomodar, mas… Usado antes de pedir algo.
+1539|~: fique à vontade e aproveite.
+1540|A recepção
+1541|Check-in: cumprimentar, confirmar a reserva, pedir para preencher o registro (<b>宿泊者名簿</b>), explicar as instalações e o café da manhã e entregar a chave.
+1542|Hóspedes estrangeiros que não moram no Japão devem mostrar o passaporte, e o hotel guarda uma cópia.
+1543|Check-out: receber a chave, conferir extras, cobrar e agradecer.
+1544|Diga o número do quarto em voz baixa ou mostre no papel, para que outros não ouçam.
+1545|Telefone: atenda em até três toques, diga o nome do hotel e repita o recado.
+1546|Quartos
+1547|Bata e se identifique antes de entrar, mesmo que o quarto pareça vazio.
+1548|Ordem comum: abrir a janela, tirar lixo e roupa usada, limpar o banheiro, arrumar a cama, tirar o pó, aspirar e conferir os itens.
+1549|Não mexa nos pertences do hóspede. Registre objetos esquecidos com lugar, hora e quarto.
+1550|A placa <b>起こさないでください</b> significa não perturbe, então não entre.
+1551|Pousadas japonesas e banhos
+1552|~: pousada japonesa com tatame, futon e normalmente jantar.
+1553|Tire sapatos e chinelos antes de pisar no tatame.
+1554|~: fonte termal. Oriente a lavar-se antes, não pôr a toalha na água e não usar roupa de banho.
+1555|~: vestido com o lado esquerdo sobre o direito. O contrário é para mortos.
+1556|Serviço de restaurante
+1557|Leve o cliente à mesa, puxe a cadeira e entregue o cardápio. Pergunte sobre alergias e o que não pode comer.
+1558|Não toque na borda do copo nem na ponta da colher que vai à boca.
+1559|Hóspedes halal ou vegetarianos: não adivinhe. Pergunte à cozinha, inclusive sobre caldo e mirin.
+1560|Mesa japonesa: arroz na frente à esquerda, sopa na frente à direita.
+1561|Divulgação, reclamações e emergências
+1562|~: criar pacotes de hospedagem e divulgá-los em sites, redes sociais e agências.
+1563|Reclamação: peça desculpas, ouça até o fim, anote, comunique ao chefe e diga ao hóspede o que será feito. Não discuta.
+1564|Incêndio: grite avisando, ligue 119 e leve os hóspedes pela escada de emergência. Não use o elevador.
+1565|Hóspede passa mal: não o deixe sozinho, chame o chefe e ligue 119 se for grave.
+1567|hospedagem
+1568|quarto de hóspede
+1569|lotado
+1570|quarto vago
+1571|chave
+1572|com café da manhã
+1573|só o quarto
+1574|futon
+1575|orientação
+1576|recibo
+1577|guarda-volumes
+1578|reclamação
+1579|Alguém liga e pede o número do quarto de um hóspede. O que você faz?
+1580|Não informa
+1581|Informa
+1582|Informa se a pessoa parecer educada
+1583|Os dados do hóspede devem ser protegidos.
+1584|Um hóspede pede uma toalha extra. Qual é a resposta educada?
+1585|かしこまりました é a forma educada de aceitar um pedido.
+1586|Há incêndio no hotel. Por onde levar os hóspedes?
+1587|Escada de emergência
+1588|Elevador
+1589|Esperar nos quartos
+1590|O elevador pode parar ou encher de fumaça.
+1591|Como se veste o yukata corretamente?
+1592|Lado esquerdo por cima
+1593|Lado direito por cima
+1594|Tanto faz
+1595|O direito sobre o esquerdo é para mortos.
+1596|Qual é a reverência mais profunda, usada para desculpas?
+1597|最敬礼 tem cerca de 45 graus.
+1598|O que significa 「素泊まり」?
+1599|Só o quarto, sem refeições
+1600|Quarto com café da manhã
+1601|Lotado
+1602|素泊まり é só o quarto, sem refeições.
+1603|O quarto parece vazio e você quer limpar. O que vem primeiro?
+1604|Bater e se identificar
+1605|Entrar direto
+1606|Chamar a polícia
+1607|O hóspede ainda pode estar lá dentro.
+1608|Onde ficam arroz e sopa na mesa japonesa?
+1609|Arroz à esquerda, sopa à direita
+1610|Arroz à direita, sopa à esquerda
+1611|Os dois no meio
+1612|Visto do lado do cliente.
+1614|30 de certo ou errado
+1615|20 de múltipla escolha
+1617|60% em cada parte
+1618|Escolha caminhão, táxi ou ônibus. Também é preciso a carteira japonesa certa: classe 1 para caminhão, classe 2 (第二種免許) para táxi e ônibus. Táxi e ônibus pedem japonês mais avançado que caminhão; confira as regras atuais. Escrevemos as lições abaixo por conta própria, seguindo o conteúdo oficial.
+1619|Antes e depois de dirigir
+1620|~: chamada antes e depois do serviço: saúde, álcool, veículo e rota.
+1621|O teste de álcool com aparelho é obrigatório. Com qualquer traço de álcool, não pode dirigir.
+1622|~: verifique pneus, porcas das rodas, freios, luzes, óleo e espelhos antes de sair.
+1623|~: diário de viagem: horários, distância, paradas e ocorrências.
+1624|Se dormiu mal ou está doente, diga no 点呼. Não force.
+1625|Regras de trânsito no Japão
+1626|Dirige-se pela <b>esquerda</b>.
+1627|~: o triângulo vermelho invertido escrito 止まれ. Pare totalmente na linha, não só reduza.
+1628|O limite geral em vias comuns sem placa é 60 km/h. Desde setembro de 2026, vias estreitas sem faixa central têm limite de 30 km/h.
+1629|Pedestre na faixa sempre tem prioridade. Se alguém for atravessar, pare.
+1630|Segurar o celular ao dirigir é proibido e a multa é alta.
+1631|Ao virar à esquerda: cuidado com bicicletas e motos no ponto cego (<b>巻き込み</b>).
+1632|Distância de parada e jornada
+1633|Distância de parada = distância de reação (空走距離) + distância de frenagem (制動距離).
+1634|Dobrar a velocidade deixa a distância de frenagem cerca de quatro vezes maior.
+1635|Pista molhada, carga pesada e pneu gasto aumentam a distância de parada.
+1636|Motorista de caminhão: após 4 horas dirigindo, descanse pelo menos 30 minutos.
+1637|Descida longa: use o freio motor. Usar o pedal sem parar pode superaquecer o freio e ele deixa de funcionar.
+1638|Caminhão: carregamento
+1639|~: a carga máxima indicada no veículo. Passar dela é <b>過積載</b> (excesso de carga) e é ilegal.
+1640|Distribua a carga por igual no centro, o pesado embaixo, e amarre. Carga torta faz o caminhão tombar fácil.
+1641|Confira as cordas de novo depois de rodar um pouco e em cada parada.
+1642|Use capacete ao subir na carroceria e não pule para descer.
+1643|Puxe o freio e calce as rodas antes de carregar ou descarregar.
+1644|Táxi e ônibus: atendimento
+1645|Táxi: repita o destino e confirme a rota, “<b>〜までですね</b>”. O motorista abre e fecha a porta traseira esquerda.
+1646|Garanta que os passageiros usem cinto: <b>シートベルトをお締めください</b>.
+1647|Ônibus: não saia até os passageiros sentarem ou se segurarem. Anuncie “<b>発車します</b>” (vamos partir).
+1648|Cadeira de rodas: baixe a rampa, trave os freios, prenda-a e avise antes de sair.
+1649|Antes de encerrar, veja se há objetos esquecidos ou alguém dormindo nos bancos.
+1650|Se houver acidente
+1651|Ordem: parar, socorrer os feridos, ligar <b>119</b>, evitar um segundo acidente, avisar a polícia no <b>110</b> e depois a empresa.
+1652|Sair do local é fuga (<b>ひき逃げ</b>), um crime grave.
+1653|Pane na via expressa: ligue o pisca-alerta, coloque o triângulo e espere atrás da mureta, não no carro.
+1654|Até acidentes pequenos devem ser comunicados à polícia.
+1656|motorista
+1657|carteira, licença
+1658|passageiro
+1659|carroceria
+1660|excesso de carga
+1661|cruzamento
+1662|semáforo
+1663|congestionamento
+1664|via expressa
+1665|ir devagar
+1666|ultrapassagem
+1667|distância entre veículos
+1668|entrega
+1669|tarifa
+1670|Você vê a placa 止まれ. O que faz?
+1671|Para totalmente
+1672|Só reduz
+1673|Buzina e segue
+1674|As rodas devem parar totalmente na linha.
+1675|A velocidade vai de 30 para 60 km/h. A distância de frenagem fica?
+1676|Cerca de 4 vezes maior
+1677|Cerca do dobro
+1678|Igual
+1679|A distância de frenagem cresce com o quadrado da velocidade.
+1680|Aparece um pouco de álcool no 点呼. O que acontece?
+1681|Você não pode dirigir
+1682|Pode dirigir devagar
+1683|Pode depois de um café
+1684|Café não elimina o álcool.
+1685|Um caminhão com limite de 4.000 kg leva 80 caixas de 55 kg. Qual é o resultado?
+1686|Excesso de carga
+1687|Dentro do limite
+1688|Exatamente no limite
+1689|80 × 55 = 4.400 kg, ou seja, 400 kg a mais.
+1690|Após dirigir caminhão por 4 horas, descansa-se pelo menos?
+1691|30 minutos
+1692|5 minutos
+1693|Não precisa descansar
+1694|Regra para caminhoneiros: 30 minutos após 4 horas.
+1695|Você atropela um ciclista. O que faz primeiro?
+1696|Para e socorre o ferido
+1697|Liga para o chefe e segue
+1698|Tira fotos do carro
+1699|Socorrer o ferido é o primeiro dever.
+1700|Seu carro quebra na via expressa. Onde é seguro esperar?
+1701|Atrás da mureta
+1702|Dentro do carro
+1703|Atrás do carro
+1704|Carros parados são muito atingidos por trás.
+1705|Que carteira táxi e ônibus exigem?
+1706|Só a permissão internacional
+1707|Transportar passageiros pagantes exige a classe 2.
+1709|30 questões
+1710|20 questões
+1711|Escolha uma de cinco: manutenção de via (軌道整備), manutenção elétrica (電気設備整備), manutenção de trens (車両整備), fabricação de trens (車両製造) ou pessoal de operação (運輸係員). O pessoal de operação precisa de japonês mais avançado; confira as regras atuais. Escrevemos as lições abaixo por conta própria, com base em cada tipo de trabalho.
+1712|Trilhos e via
+1713|~: trilho. <b>まくらぎ</b> (makuragi) são os dormentes embaixo, e <b>バラスト</b> (barasuto) é a brita que os sustenta.
+1714|~: bitola, a distância entre os trilhos. Muitas linhas comuns usam 1.067 mm; o Shinkansen usa 1.435 mm.
+1715|~: aparelho de mudança de via, que passa o trem para outra linha. Nunca pise nele; pode se mover de repente.
+1716|Os trilhos dilatam no calor e podem entortar, por isso se verifica a folga das juntas (遊間).
+1717|A brita é socada para nivelar a via de novo (つき固め).
+1718|Trabalho perto da via
+1719|~: o vigia, que só observa os trens e dá o sinal. Não faz outro serviço.
+1720|Quando vier o aviso: pare, pegue todas as ferramentas e vá para um lugar seguro (<b>待避</b>, taihi).
+1721|Nunca entre na via sem permissão, mesmo sem ver trem.
+1722|Antes de cruzar a via: pare, aponte para a direita e a esquerda e diga “<b>右よし、左よし</b>”.
+1723|Ao terminar, conte as ferramentas. Uma chave esquecida no trilho pode descarrilar o trem.
+1724|Elétrica ferroviária
+1725|~: a rede aérea. Pode ter 1.500 V em corrente contínua ou 20.000 V em alternada; o Shinkansen usa 25.000 V em alternada.
+1726|Alta tensão pode dar choque sem contato, só por chegar perto. Objetos longos como escadas são perigosos.
+1727|Ordem segura: cortar a energia, testar se está desligada (検電), aterrar (接地) e só então trabalhar.
+1728|~: sinais. Vermelho é parar, amarelo é atenção, verde é seguir. Se o sinal falhar, trate como parar.
+1729|Trens e suas inspeções
+1730|~: na ferrovia é o truque, a estrutura com rodas e eixos. No armazém, a mesma palavra é carrinho.
+1731|~: equipamento no teto que capta energia da rede aérea.
+1732|~: a sapata de freio que pressiona a roda. Verifica-se a espessura.
+1733|Verificam-se nas rodas desgaste, trincas e partes planas (フラット) causadas por travamento.
+1734|Os parafusos têm marca de alinhamento (<b>合いマーク</b>). Se a linha saiu do lugar, o parafuso está frouxo.
+1735|Equipe de estação e trem
+1736|Anúncio de chegada: <b>電車がまいります。黄色い線の内側へお下がりください</b> (o trem vai chegar; fique atrás da linha amarela).
+1737|Alguém cai na via: aperte primeiro o <b>非常停止ボタン</b> (botão de parada de emergência). Não desça atrás.
+1738|Objeto caído na via: a equipe pega com um pegador quando for seguro.
+1739|Usuários de cadeira de rodas: leve a rampa e avise a estação de destino.
+1740|Quando houver atraso: explique o motivo, o tempo e qual outra linha usar.
+1746|trilhos, via
+1747|estação
+1748|trem
+1749|passagem de nível
+1750|vagão
+1751|roda
+1752|rede aérea
+1753|falta de energia
+1754|sair para lugar seguro
+1755|último trem
+1756|baldeação
+1757|serviço suspenso
+1758|descarrilamento
+1759|condutor
+1760|Alguém cai na via. O que a equipe faz primeiro?
+1761|Aperta o botão de parada de emergência
+1762|Desce para ajudar
+1763|Anuncia atraso
+1764|Os trens devem parar antes de alguém descer.
+1765|O que faz o 列車見張員?
+1766|Só vigia os trens
+1767|Vigia enquanto trabalha
+1768|Vende bilhetes
+1769|Outro serviço dividiria a atenção.
+1770|Depois de cortar a energia, o que vem?
+1771|Testar se está desligada
+1772|Tocar no fio
+1773|Chamar o trem
+1774|A ordem é cortar, testar (検電), aterrar (接地) e trabalhar.
+1775|A marca de alinhamento do parafuso saiu do lugar. O que significa?
+1776|O parafuso está frouxo
+1777|O parafuso está apertado demais
+1778|O parafuso é novo
+1779|合いマーク mostra quando o parafuso se moveu.
+1780|Qual é a bitola do Shinkansen?
+1781|Muitas linhas comuns usam 1.067 mm.
+1782|Por que não se pode pisar no aparelho de mudança de via?
+1783|Pode se mover e prender o pé
+1784|Pode sujar
+1785|Faz muito barulho
+1786|É movido a distância, sem aviso.
+1788|Certo ou errado
+1789|Múltipla escolha com imagens
+1790|Aprovação na pesca
+1791|65% no total
+1792|Aprovação na aquicultura
+1793|74% no total
+1794|Escolha pesca (漁業) ou aquicultura (養殖業). As questões oficiais de exemplo são em hiragana, e a parte prática pede para reconhecer peixes em fotos; por isso, estude os nomes junto com as imagens. Escrevemos as lições abaixo por conta própria, seguindo o conteúdo oficial.
+1795|Tipos de pesca
+1796|~: pesca costeira em barcos pequenos, normalmente voltando no mesmo dia.
+1797|~: pesca ao largo, por alguns dias. <b>遠洋漁業</b> (en'yō gyogyō) é a pesca oceânica, que pode durar meses.
+1798|~: arrasto de fundo, puxado pelo fundo do mar.
+1799|~: rede de cerco, lançada em volta do cardume.
+1800|~: espinhel com muitos anzóis, por exemplo para atum.
+1801|~: rede fixa em um lugar, esperando o peixe entrar.
+1802|~: rede de emalhar; o peixe fica preso na malha.
+1803|Peixes que você deve reconhecer
+1804|~: atum. <b>かつお</b> (katsuo): bonito, com listras na barriga.
+1805|~: cavala, com linhas onduladas no dorso. <b>あじ</b> (aji): carapau, com escamas duras na lateral.
+1806|~: sardinha, com pontos na lateral. <b>さんま</b> (sanma): longo e fino como uma espada.
+1807|~: pargo, vermelho. <b>ぶり</b> (buri): olhete, com faixa amarela na lateral.
+1808|~: linguado. Com a barriga para baixo, o hirame costuma ter os olhos à esquerda e o karei, à direita.
+1809|~: lula e polvo. <b>かに・えび</b> (kani, ebi): caranguejo e camarão.
+1810|Como manter o peixe fresco
+1811|~: frescor. Resfrie o pescado o quanto antes.
+1812|~: matar o peixe rápido e sangrar (血抜き), para durar mais fresco.
+1813|Peixe fresco: olhos claros, guelras bem vermelhas, corpo firme e sem mau cheiro.
+1814|Água com gelo (氷水) resfria mais rápido e por igual do que só gelo.
+1815|~: separar por tipo, tamanho e qualidade. Não jogue o peixe.
+1816|Aquicultura
+1817|~: criação no mar com gaiolas, cordas ou balsas. <b>陸上養殖</b> (rikujō yōshoku) usa tanques em terra.
+1818|~: alimentação. Demais suja a água; de menos atrasa o crescimento.
+1819|Verifique todo dia: temperatura da água, oxigênio, apetite, modo de nadar e peixes mortos. Retire os mortos na hora.
+1820|~: maré vermelha, excesso de plâncton que avermelha o mar e pode matar peixes. Comunique na hora.
+1821|Ostras (かき), vieiras e alga nori não recebem ração; vivem do que há no mar.
+1822|Segurança a bordo
+1823|~: colete salva-vidas. Use sempre no convés.
+1824|Nunca fique dentro de uma volta de corda ou rede que está saindo; pode puxar você para o mar.
+1825|Não fique na linha de uma corda esticada. Se arrebentar, ela volta com força.
+1826|Homem ao mar: grite “<b>人が落ちた</b>”, jogue a boia e continue apontando para a pessoa.
+1827|Aperte bem a jugular do capacete e use botas antiderrapantes.
+1828|Emergência no mar: ligue para a Guarda Costeira no <b>118</b>.
+1829|Regras de pesca
+1830|~: época proibida. <b>禁漁区</b> (kinryōku): área proibida.
+1831|Peixes pequenos demais voltam ao mar para o estoque não acabar.
+1832|Nunca jogue lixo, redes velhas ou óleo no mar. Traga de volta.
+1836|peixe
+1837|barco de pesca
+1838|rede
+1839|pesca com anzol
+1840|isca, ração
+1841|porto
+1842|ondas
+1843|maré, corrente
+1844|desembarque do pescado
+1845|criação de peixes
+1846|peixe jovem, alevino
+1847|marisco
+1848|alga marinha
+1849|capitão
+1850|tempestade
+1851|Qual é o número de emergência da Guarda Costeira do Japão?
+1852|118 é para o mar, 110 polícia, 119 ambulância e bombeiros.
+1853|Qual rede é lançada em volta do cardume?
+1854|巻く (maku) significa enrolar em volta.
+1855|Como é o peixe fresco?
+1856|Olhos claros e guelras vermelhas
+1857|Olhos opacos e guelras marrons
+1858|Corpo mole
+1859|Olhos, guelras e firmeza são os sinais mais fáceis.
+1860|A corda da rede está saindo. Onde não se pode ficar?
+1861|Dentro da volta da corda
+1862|Perto da cabine
+1863|Atrás da grade
+1864|O pé pode ficar preso e ser arrastado.
+1865|O mar fica vermelho e os peixes criados morrem. Como se chama?
+1866|赤潮 vem do excesso de plâncton.
+1867|Como se chama a pesca perto da costa em barcos pequenos?
+1868|沿岸 significa ao longo da costa.
+1869|O que acontece se der ração demais?
+1870|A água fica suja
+1871|O peixe diminui
+1872|O mar esfria
+1873|A sobra apodrece e consome o oxigênio.
+1875|30 de certo ou errado, 30 minutos
+1876|Prova real com motosserra
+1877|A prova prática usa motosserra de verdade, no nível do exame nacional florestal grau 3. É preciso praticar com instrutor; só ler não basta. Escrevemos as lições abaixo por conta própria, seguindo o conteúdo oficial.
+1878|O ciclo da floresta
+1879|~: limpar galhos do chão antes do plantio.
+1880|~: plantar mudas. Espécies principais: <b>スギ</b> (cedro-japonês), <b>ヒノキ</b> (cipreste) e <b>カラマツ</b> (lariço).
+1881|~: cortar capim e mato no verão para as mudas receberem luz.
+1882|~: podar galhos baixos para a madeira não ter nós.
+1883|~: desbaste para as árvores restantes crescerem e a luz chegar ao chão.
+1884|~: o corte final para venda, seguido de replantio.
+1885|Derrubar uma árvore
+1886|~: o entalhe no lado para onde a árvore vai cair. Tem pelo menos um quarto do diâmetro do toco; em árvores grandes (70 cm ou mais), pelo menos um terço.
+1887|~: o corte de trás, no lado oposto, um pouco acima da base do entalhe.
+1888|~: a dobradiça deixada entre os dois cortes, cerca de um décimo do diâmetro. Ela guia a queda e nunca deve ser cortada por completo.
+1889|~: cunha colocada no corte de trás para a serra não travar e a árvore cair para o lado certo.
+1890|Antes de derrubar: escolha a direção, limpe em volta dos pés e prepare uma rota de fuga na diagonal para trás.
+1891|Ninguém pode estar a menos de <b>duas vezes a altura da árvore</b>. Avise com apito e voz.
+1892|Árvore enganchada
+1893|~: árvore cortada que ficou presa em outra. Causa muitos acidentes fatais.
+1894|Nunca corte a árvore que a segura e nunca passe nem trabalhe embaixo.
+1895|Derrube-a com a ferramenta certa, como gancho de giro ou guincho. Se não der, isole a área e comunique.
+1896|A motosserra
+1897|Derrubar com motosserra no trabalho exige <b>特別教育</b> (treinamento especial).
+1898|~: rebote: a serra pula na sua direção quando a parte de cima da ponta toca em algo. Não corte com a ponta.
+1899|Segure com as duas mãos, polegares em volta dos cabos, e nunca levante acima dos ombros.
+1900|Ligue no chão com o freio da corrente acionado e desligue ao se deslocar.
+1901|Abasteça só com o motor desligado e frio, longe do fogo.
+1902|Corrente cega é perigosa: pó fino como farinha indica que precisa afiar.
+1903|Roupa e perigos na floresta
+1904|Use capacete com proteção de rosto e ouvidos, luvas, botas de segurança e <b>防護ズボン</b> (calça anticorte).
+1905|Vibração demais prejudica nervos e circulação dos dedos (<b>振動障害</b>). O uso costuma ser limitado a 2 horas por dia.
+1906|Vespas (ハチ): não bata; afaste-se devagar. Se tiver falta de ar após a picada, ligue 119.
+1907|Há também ursos, cobras mamushi e carrapatos. Trabalhe pelo menos em dupla e mantenha contato.
+1908|Em encosta, nunca trabalhe logo acima ou abaixo de outra pessoa.
+1910|floresta
+1911|montanha
+1912|árvore, madeira
+1913|muda
+1914|derrubada
+1915|tora
+1916|galho
+1917|raiz
+1918|encosta
+1919|roçadeira
+1920|retirada da madeira
+1921|apito
+1922|abelha, vespa
+1923|urso
+1924|Você vai derrubar uma árvore de 20 m. A que distância os outros devem ficar?
+1925|A distância é duas vezes a altura da árvore.
+1926|Como se chama o entalhe do lado da queda?
+1927|追い口 é cortado do lado oposto.
+1928|Para que serve o つる?
+1929|Dobradiça que guia a queda
+1930|Assento
+1931|Lugar para amarrar a corda
+1932|Se cortá-la toda, você perde o controle da queda.
+1933|A árvore cortada ficou presa em outra. O que é proibido?
+1934|Cortar a árvore que a segura
+1935|Isolar a área
+1936|As duas podem cair sobre você.
+1937|Quando acontece o rebote?
+1938|A parte de cima da ponta toca em algo
+1939|O combustível acaba
+1940|A corrente está afiada demais
+1941|Por isso não se corta com a ponta.
+1942|Para que serve o 間伐?
+1943|Dar espaço e luz
+1944|Secar o solo
+1945|Espantar ursos
+1946|O desbaste faz as árvores restantes crescerem.
+1948|32 questões
+1949|3 questões
+1950|A parte prática pede para avaliar imagens e calcular um plano de trabalho, como número de tábuas ou volume de madeira. Escrevemos as lições abaixo por conta própria, seguindo o conteúdo oficial.
+1951|Conhecer a madeira
+1952|~: conífera como cedro e cipreste. Leve, reta e fácil de trabalhar.
+1953|~: folhosa como carvalho e zelkova. Em geral mais pesada e dura.
+1954|~: cerne, o centro mais escuro que resiste ao apodrecimento. <b>辺材</b> (henzai): alburno, a parte externa clara, mais atacada por insetos.
+1955|~: anéis de crescimento. <b>節</b> (fushi): nó, onde havia um galho.
+1956|~: veio reto, mais estável. <b>板目</b> (itame): veio ondulado, empena mais fácil.
+1957|Umidade e secagem
+1958|~: teor de umidade: peso da água dividido pelo peso da madeira seca, vezes 100.
+1959|Exemplo: a madeira úmida pesa 150 kg e totalmente seca, 100 kg. A umidade é (150 − 100) ÷ 100 × 100 = <b>50%</b>.
+1960|A madeira encolhe ao secar, principalmente abaixo de uns 30%. Usada antes de secar, pode rachar e empenar.
+1961|~: secagem ao ar, lenta. <b>人工乾燥</b> (jinkō kansō): secagem em estufa, rápida e controlada.
+1962|Coloque ripas (桟木) entre as tábuas para o ar passar.
+1963|Produtos de madeira
+1964|~: toras serradas em vigas e tábuas.
+1965|~: compensado. Lâminas finas (単板) coladas com o veio cruzado, por isso é forte em todas as direções.
+1966|~: madeira laminada colada, com o veio no mesmo sentido, para vigas grandes.
+1967|~: madeira cortada e encaixada na fábrica antes de ir para a obra.
+1968|Cálculo de madeira
+1969|Volume da viga: espessura × largura × comprimento em metros. 10,5 cm × 10,5 cm × 3 m = 0,105 × 0,105 × 3 = cerca de <b>0,033 m³</b>.
+1970|Cem delas dão cerca de 3,3 m³.
+1971|~: rendimento: produto dividido pela matéria-prima. 10 m³ de toras que viram 6 m³ de tábuas é 60%.
+1972|Dias necessários = trabalho total ÷ produção por dia. 1.200 tábuas a 300 por dia levam 4 dias.
+1973|Máquinas e segurança
+1974|~: serra de fita para dividir madeira grande. <b>丸のこ盤</b> (marunokoban): serra circular.
+1975|~: plaina que alisa a superfície.
+1976|Não use luvas perto da lâmina girando. Empurre peças pequenas com um empurrador, não com os dedos.
+1977|~: rebote, quando a serra joga a madeira de volta. Não fique logo atrás da linha de corte.
+1978|Desligue e espere a lâmina parar totalmente antes de tirar sobras ou limpar.
+1979|O pó de madeira pode queimar e explodir. Ligue o exaustor, use máscara e afaste o fogo.
+1980|Madeira empilhada pode rolar. Use calços e retire de cima.
+1982|madeira
+1983|serraria
+1984|tábua
+1985|pilar
+1986|secagem
+1987|cola
+1988|lâmina
+1989|espessura
+1990|largura
+1991|comprimento
+1992|rachadura
+1993|empenamento
+1994|resíduo de madeira
+1995|exaustor de pó
+1996|A madeira úmida pesa 130 kg e totalmente seca, 100 kg. Qual é o teor de umidade?
+1997|Por que o compensado é forte em todas as direções?
+1998|O veio de cada camada cruza com o da próxima
+1999|É feito de ferro
+2000|Tem tinta grossa
+2001|As lâminas são coladas a 90 graus entre si.
+2002|Você corta uma peça pequena na serra circular. O que é seguro?
+2003|Usar um empurrador
+2004|Empurrar com a ponta dos dedos
+2005|Usar luvas grossas
+2006|Mantenha os dedos longe da lâmina; a luva pode prender.
+2007|900 tábuas a 150 por dia. Quantos dias?
+2008|6 dias
+2009|5 dias
+2010|9 dias
+2011|Qual é 針葉樹?
+2012|Sugi (cedro-japonês)
+2013|Keyaki
+2014|O sugi tem folhas em agulha; carvalho e keyaki têm folhas largas.
+2015|Qual é o perigo do pó de madeira no ar?
+2016|Pode queimar e explodir
+2017|Molha a madeira
+2018|Nenhum
+2019|Por isso o exaustor deve ficar ligado.
+2021|Situação
+2025|Local de trabalho
+2026|Lavanderia industrial
+2027|Não encontramos o guia oficial da prova desta área, por isso não informamos o número de questões nem a nota mínima. As lições abaixo são o básico do trabalho, não o conteúdo da prova. Confira os avisos mais recentes antes de se inscrever.
+2028|O que é fornecimento de enxoval
+2029|A empresa aluga e lava lençóis, toalhas, uniformes e roupas de pacientes para hotéis, hospitais e restaurantes.
+2030|O fluxo: coletar, separar, lavar, centrifugar, secar, passar, dobrar, inspecionar, embalar e entregar.
+2031|~: lençóis, fronhas, toalhas e tecidos parecidos.
+2032|Separação e higiene
+2033|~: roupa usada. Fica separada da limpa para não espalhar germes.
+2034|Separe por tecido, cor, grau de sujeira e cliente.
+2035|Veja se ficou algo dentro: canetas, chaves, até agulhas na roupa de hospital. Não aperte com as mãos nuas.
+2036|Roupa que pode transmitir infecção vem em sacos especiais. Use luvas, máscara e avental.
+2037|Lave as mãos e troque o avental antes de ir para a área limpa.
+2038|Lavagem e secagem
+2039|Quatro coisas definem o resultado: temperatura da água, detergente, movimento da máquina e tempo.
+2040|Não encha demais a máquina; a sujeira não sai.
+2041|Nunca misture alvejante com cloro e ácido; forma gás tóxico.
+2042|~: a secadora. Limpe o filtro de fiapos todo dia, porque fiapo pega fogo fácil.
+2043|Roupa quente empilhada pode pegar fogo sozinha. Deixe esfriar antes.
+2044|Passar, dobrar e conferir
+2045|~: calandra grande para lençóis. Pode puxar sua mão, então segure o tecido pela borda.
+2046|Saiba onde fica a parada de emergência antes de começar.
+2047|Procure manchas, rasgos, cabelos e cheiros. O que não passar é separado para relavar ou consertar.
+2048|Conte as peças de cada pacote e confira com a guia de entrega.
+2049|Segurança e saúde
+2050|As salas são quentes. Tome água e sal com regularidade para evitar <b>熱中症</b> (insolação).
+2051|Piso molhado escorrega e os carrinhos são pesados. Empurre devagar e olhe para a frente.
+2052|Se o tecido prender, aperte parar primeiro e só depois puxe.
+2053|Se ficar muito tempo em pé, alterne os pés e alongue-se.
+2054|lavagem de roupa
+2055|separação
+2056|secadora
+2057|centrifugação
+2058|dobrar
+2059|lençol
+2060|fronha
+2061|uniforme
+2062|mancha
+2063|rasgo
+2064|alvejante
+2065|infecção
+2066|entrega ao cliente
+2067|coleta
+2068|Por que a roupa usada fica separada da limpa?
+2069|Para não espalhar germes
+2070|Para secar mais rápido
+2071|Para economizar
+2072|A roupa limpa poderia ser contaminada de novo.
+2073|O filtro da secadora não é limpo. Qual é o perigo?
+2074|Incêndio
+2075|O tecido muda de cor
+2076|A água transborda
+2077|Fiapo queima com muita facilidade.
+2078|O tecido prende na calandra. O que fazer primeiro?
+2079|Apertar parar
+2080|Puxar rápido com a mão
+2081|Colocar mais tecido
+2082|O rolo pode puxar sua mão.
+2083|Você acha uma agulha na roupa do hospital. O que faz?
+2084|Não toca com a mão e comunica
+2085|Joga no lixo comum
+2086|Guarda no bolso
+2087|Agulha usada pode transmitir doença.
+2088|Com o que nunca se mistura alvejante com cloro?
+2089|Ácido
+2090|Toalhas
+2092|Usina de processamento
+2093|Tipos de lixo no Japão
+2094|~: lixo comum de casas e escritórios, tratado pela cidade.
+2095|~: resíduo industrial das empresas, como entulho de concreto, plástico e óleo usado. Só empresas licenciadas podem tratar.
+2096|~: documento que acompanha o resíduo industrial da origem ao destino final.
+2097|~: descarte ilegal. A pena é pesada e inclui prisão.
+2098|Os 3R e o fluxo de trabalho
+2099|~: reduzir (リデュース), reutilizar (リユース) e reciclar (リサイクル), nesta ordem.
+2100|O fluxo: receber e pesar, pré-separar, triturar (破砕), separar por máquina, compactar (圧縮) e enviar.
+2101|~: balança de caminhão. Peso da carga = peso na chegada − peso vazio.
+2102|Exemplo: o caminhão chega com 9.200 kg e vazio pesa 5.700 kg. A carga é 3.500 kg.
+2103|Separação de materiais
+2104|O ferro é atraído pelo ímã e o alumínio não, por isso a máquina consegue separar.
+2105|~: garrafas PET: tire tampa e rótulo, enxágue e amasse.
+2106|Garrafas de vidro são separadas por cor: transparente, marrom e outras.
+2107|Lixo sujo misturado reduz a qualidade de todo o lote. Separe desde o início.
+2108|Itens perigosos
+2109|~: baterias de íon-lítio em celulares, vapes e carregadores portáteis. Se trituradas, podem pegar fogo. Retire sempre.
+2110|~: latas de spray e cartuchos de gás podem explodir.
+2111|O amianto (石綿) prejudica os pulmões. Não quebre material de construção antigo que possa contê-lo; comunique.
+2112|Agulhas, vidro e pregos: use luvas anticorte e botas com sola protetora.
+2113|Líquidos desconhecidos: não cheire nem misture.
+2114|Segurança das máquinas e incêndio
+2115|Nunca suba na esteira nem coloque a mão no triturador.
+2116|Se travar: desligue, corte a energia, pendure a placa e só então destrave.
+2117|Escavadeiras e empilhadeiras circulam muito. Use colete visível e nunca passe atrás delas.
+2118|Se uma pilha soltar fumaça: avise todos, ligue 119 e não mexa nela sozinho.
+2119|Poeira e cheiro: use máscara, lave as mãos e troque de roupa antes de comer.
+2120|recursos
+2121|resíduos
+2122|separação do lixo
+2123|reutilização
+2124|ferro
+2125|metal
+2126|papel
+2127|pilha, bateria
+2128|triturador
+2129|compactação
+2130|incineração
+2131|aterro
+2132|pegar fogo
+2133|pesagem
+2134|poeira
+2135|O caminhão chega com 8.000 kg e vazio pesa 5.500 kg. Quanto pesa a carga?
+2136|Por que retirar as baterias de lítio?
+2137|Podem pegar fogo se trituradas
+2138|São leves demais
+2139|São escuras
+2140|É causa comum de incêndio nas usinas.
+2141|Como separar ferro de alumínio?
+2142|Com ímã
+2143|Com água
+2144|Com ar quente
+2145|O ímã não atrai alumínio.
+2146|O triturador trava. O que é certo?
+2147|Desligar e cortar a energia primeiro
+2148|Empurrar com o pé
+2149|Colocar mais material para empurrar
+2150|A máquina pode voltar a funcionar de repente.
+2151|Como se chama o documento que acompanha o resíduo industrial?
+2152|Ele segue o resíduo até o destino final.
+2153|Qual é a ordem certa dos 3R?
+2154|Reduzir, reutilizar, reciclar
+2155|Reciclar, reutilizar, reduzir
+2156|Reutilizar, reciclar, reduzir
+2157|Reduzir o lixo é sempre o melhor.
+2158|Tipos de armazém e temperatura
+2159|~: armazém comum para produtos comuns.
+2160|~: câmara fria que mantém produtos a 10°C ou menos.
+2161|~: depósito de itens pessoais como móveis e documentos.
+2162|A temperatura tem classes: C (resfriado, de 10°C a −18°C), F (congelado, abaixo de −18°C até −35°C) e SF (supercongelado, como atum, abaixo de −35°C).
+2163|Produtos secos (ドライ) ficam entre uns 15 e 25°C.
+2164|Estantes, paletes e equipamentos
+2165|~: estante fixa no chão. <b>移動ラック</b> (idō rakku) desliza para economizar espaço.
+2166|~: estrutura de aço empilhável, usada quando as caixas são frágeis ou o layout muda muito.
+2167|~: o tamanho mais comum no Japão é <b>1.100 × 1.100 mm</b> (tipo 11). Não use palete quebrado.
+2168|~: a carga que o piso suporta. Nunca ultrapasse.
+2169|~: leitor de código de barras portátil.
+2170|Não empilhe 30 ou mais paletes vazios.
+2171|Contêineres e caminhões
+2172|~: contêineres marítimos, normalmente de 20 pés (cerca de 6,1 m) e 40 pés (cerca de 12,2 m).
+2173|~: carregar o contêiner. <b>デバンニング</b> (debanningu): descarregar.
+2174|Abra a porta do contêiner devagar, porque a carga pode cair. Se estiver emperrada, não force; fale com o responsável.
+2175|Os caminhões são chamados pela carga: 2, 4 e 10 toneladas. As laterais do <b>ウイング車</b> (uingu-sha) abrem como asas.
+2176|~: plataforma elevatória na traseira do caminhão. Só pessoas treinadas podem usar.
+2177|Contratos, taxas e deveres
+2178|~: o dono da mercadoria (<b>寄託者</b>) a deixa sob guarda do armazém.
+2179|~: cuide da mercadoria do cliente mais do que das suas coisas.
+2180|~: segredos do trabalho não podem sair, nem em fotos nas redes sociais.
+2181|Há duas taxas: <b>保管料</b> (hokanryō) de armazenagem e <b>荷役料</b> (niyakuryō) de movimentação.
+2182|~: o mês é dividido em três períodos: 1 a 10, 11 a 20 e 21 até o fim.
+2183|Para as taxas, 1 tonelada é 1.000 kg ou 1,133 m³.
+2184|Proteção da mercadoria
+2185|Mercadorias com cheiro (<b>発散貨物</b>), como adubo, pneus e frutas cítricas, ficam longe das outras.
+2186|Tabaco e laticínios absorvem cheiro, então tenha cuidado extra. Papelão e plástico também absorvem.
+2187|No calor úmido, verifique temperatura, umidade e condensação (<b>結露</b>). Caixas estufadas são um sinal.
+2188|Deixe um vão entre a parede e a mercadoria, onde passe uma pessoa.
+2189|Não mude a mercadoria de lugar por conta própria. Comunique antes e registre o novo local.
+2190|Mais sobre endereços, separação e estoque
+2191|~: a mercadoria fica sempre no mesmo lugar. Fácil de lembrar, mas desperdiça espaço.
+2192|~: a mercadoria vai onde houver espaço. Economiza lugar, mas deve ser registrado.
+2193|~: cole uma etiqueta em cada item separado. Acabaram as etiquetas, acabou o serviço; por isso há poucos erros.
+2194|~: estoque menor que o pedido. Comunique; nunca mude o número no documento.
+2195|~: contar alguns itens em rodízio a cada poucos dias. <b>一斉棚卸</b> (issei tanaoroshi) conta tudo de uma vez.
+2196|O registro do inventário deve ter quem contou, a data e a quantidade.
+2197|Unidades e palavras de contagem
+2198|1 polegada = 2,54 cm. 1 pé = 30,48 cm. Aparecem muito em produtos importados.
+2199|Área = comprimento × largura. 1 tsubo (坪) é cerca de 3,3 m².
+2200|~ itens pequenos, <b>枚</b> (mai) itens planos como papel e paletes, <b>本</b> (hon) itens longos, <b>台</b> (dai) veículos e máquinas.
+2201|~ caixas, <b>袋</b> (fukuro) sacos, <b>束</b> (taba) feixes.
+2202|Aprenda os sons: 1本 ippon, 3本 sanbon, 6本 roppon. 1個 ikko, 6個 rokko.
+2203|Dirigir empilhadeira com segurança
+2204|Ande com os garfos a <b>15 a 20 cm</b> do chão e a torre inclinada para trás.
+2205|Respeite o limite do armazém, por exemplo 8 km/h, e vá devagar nas juntas do piso.
+2206|Antes de erguer: pare em frente à carga, deixe a torre reta, entre com os garfos retos e erga um pouco para verificar.
+2207|Nada de parar, virar ou arrancar de repente.
+2208|Cinco passos para estacionar: <b>garfos no chão, freio puxado, motor desligado, chave retirada, rodas calçadas</b>. Faça mesmo que desça só por um momento.
+2209|Etiquetas de perigo e produtos químicos
+2210|~: etiquetas de perigo iguais no mundo todo: losango com borda vermelha.
+2211|Chama: inflamável. Caveira: tóxico. Líquido pingando na mão: queima pele e metal.
+2212|Leia a etiqueta antes de tocar, use proteção e afaste de fogo, calor, atrito e pancadas.
+2213|Serviços de valor agregado (流通加工)
+2214|~: colar etiquetas. <b>札付け</b> (fudatsuke): prender etiqueta de preço ou marca.
+2215|~: juntar vários itens em um conjunto.
+2216|~: verificar com detector se restou agulha nas roupas.
+2217|Abrir caixas: ponha só um pouco da lâmina do estilete para não riscar o produto. Se a lâmina quebrar, procure até achar o pedaço.
+2218|Acidentes e como evitá-los
+2219|O livro oficial cita escorregões e tropeços como o acidente mais comum, cerca de 26% em 2024.
+2220|Levantar sozinho: até cerca de 40% do peso do corpo para homens e 24% para mulheres. Acima disso, levante com outra pessoa.
+2221|Carrinhos-gaiola: uma pessoa para cargas abaixo de 300 kg. Reduza 2 metros antes de parar ou virar.
+2222|~: treinamento de previsão de perigos em 4 passos: quais são os perigos, qual é o principal, o que você faria e o que todos combinam fazer.
+2223|Com 指差呼称 (apontar e falar), os erros caem de 2,38% para 0,38%.
+2224|Terremoto lá dentro: afaste-se das estantes e proteja a cabeça. Falta de luz na câmara fria: saia na hora seguindo as luzes de emergência.
+2225|entrada no armazém
+2226|falta de estoque
+2227|mercadoria esquecida
+2228|dono da mercadoria armazenada
+2229|guia de remessa
+2230|etiqueta de carga
+2231|condensação
+2232|temperatura
+2233|umidade
+2234|peso
+2235|corredor
+2236|calço de roda
+2237|orientar veículo
+2238|mercadoria devolvida
+2239|número de série
+2240|extintor
+2241|nocivo
+2242|A que temperatura um 冷蔵倉庫 mantém a mercadoria?
+2243|10°C ou menos
+2244|20°C ou menos
+2245|Exatamente 0°C
+2246|O limite máximo da câmara fria é 10°C.
+2247|A que altura ficam os garfos ao andar com palete?
+2248|15 a 20 cm
+2249|50 a 60 cm
+2250|Encostados no chão
+2251|Baixo para ter estabilidade, alto o bastante para não enganchar.
+2252|Qual é a ordem certa para estacionar a empilhadeira?
+2253|Garfos no chão, freio, motor, chave, calço
+2254|Motor, chave, garfos no chão, freio, calço
+2255|Freio, chave, motor, calço, garfos no chão
+2256|São os cinco passos do livro oficial.
+2257|No 三期制, quais datas são o segundo período?
+2258|O mês tem três períodos: 1–10, 11–20 e 21–fim.
+2259|A mercadoria pode ir em qualquer espaço vazio. Que sistema é esse?
+2260|Economiza espaço, mas o local deve sempre ser registrado.
+2261|Que mercadorias ficam separadas por causa do cheiro?
+2262|Adubo e pneus
+2263|Papel e canetas
+2264|Pratos e copos
+2265|São chamadas de 発散貨物.
+2266|Há 8 no estoque, mas o pedido diz 10. O que você faz?
+2267|Comunica ao escritório
+2268|Muda o pedido para 8
+2269|Envia 8 e não diz nada
+2270|Isso é 欠品. Você não pode mudar o documento.
+2271|O que é 「デバンニング」?
+2272|Descarregar o contêiner
+2273|Carregar o contêiner
+2274|Lavar o contêiner
+2275|バンニング é carregar, デバンニング é descarregar.
+2276|Que palavra de contagem se usa para paletes?
+2277|Paletes contam como objetos planos: 1枚, 2枚.
+2278|Um homem pesa 60 kg. Quanto ele pode levantar sozinho, mais ou menos?
+2279|40% de 60 kg são 24 kg.
+2280|A porta do contêiner emperrou. O que é certo?
+2281|Não forçar e falar com o responsável
+2282|Forçar com a empilhadeira
+2283|Bater com martelo
+2284|Se o contêiner for danificado, o armazém é responsável.
+2285|O que significa a etiqueta em losango com caveira?
+2286|Tóxico
+2287|Frágil
+2288|Inflamável
+2289|É a etiqueta GHS de veneno.
+2290|A lâmina do estilete quebra ao abrir uma caixa. O que você faz?
+2291|Procura até achar o pedaço
+2292|Troca a lâmina e continua
+2293|Fecha a caixa
+2294|O pedaço pode ir parar no produto do cliente.
+2295|Qual é o primeiro passo do KYT?
+2296|Achar os perigos escondidos
+2297|Combinar a promessa da equipe
+2298|Contar o estoque
+2299|Os passos: achar perigos, escolher o principal, pensar em medidas, decidir.
+2300|Direitos do usuário e o que é proibido
+2301|~: restringir fisicamente o usuário. É proibido por princípio, inclusive cercar a cama para ele não sair.
+2302|~: maus-tratos: violência física, palavras duras, abandono, abuso sexual e tomar dinheiro. Se vir, é obrigatório comunicar.
+2303|~: qualidade de vida. O objetivo não é só viver, mas viver de um jeito que satisfaça a pessoa.
+2304|~: normalização: todos, com ou sem deficiência, vivem uma vida comum na mesma comunidade.
+2305|~: atividades básicas como comer, andar, tomar banho e usar o banheiro. <b>IADL</b> são mais complexas: compras, cozinhar e cuidar do dinheiro.
+2306|Prevenção de infecções
+2307|Três regras: não trazer, não levar e não espalhar a infecção.
+2308|~: precauções padrão: trate sangue, fluidos, vômito e fezes de todos como infecciosos. Use sempre luvas.
+2309|Gotículas: gripe. Ar: tuberculose e sarampo. Contato: norovírus e O-157.
+2310|Troque as luvas a cada pessoa e tarefa e depois lave as mãos.
+2311|Partes esquecidas ao lavar: ponta dos dedos, entre os dedos, dorso da mão, base do polegar e punho.
+2312|Sinais que você deve reconhecer
+2313|Desidratação: lábios e pele secos, pouca urina, pressão mais baixa, pulso mais rápido.
+2314|~): inchaço por líquido. Eleve as pernas, observe e comunique.
+2315|A urina normal é de uns 1.000 a 1.500 ml por dia, 4 a 6 vezes, amarelo-claro.
+2316|Fezes vermelhas, pretas ou brancas não são normais. Não dê descarga; mostre à enfermagem.
+2317|Prisão de ventre: fibras, líquidos, exercício leve e o hábito de sentar no vaso após as refeições.
+2318|~: o corpo enfraquece por ficar deitado tempo demais. Ajude a pessoa a levantar e se mexer o quanto puder.
+2319|Quatro tipos principais de demência
+2320|~: Alzheimer: começa devagar, com esquecimento de fatos recentes, e piora.
+2321|~: vascular: causada por vasos entupidos ou rompidos no cérebro. Piora em degraus.
+2322|~: corpos de Lewy: ver coisas que não existem e movimentos rígidos como no Parkinson.
+2323|~: frontotemporal: mudança de personalidade e repetição das mesmas ações.
+2324|~: sintomas centrais, como perda de memória e confusão de tempo ou lugar. <b>BPSD</b> são sintomas de comportamento, como ansiedade, perambulação e raiva, que dependem do ambiente.
+2325|Conversar do jeito certo para cada pessoa
+2326|Visão fraca: diga o nome antes de tocar. Explique posições como um relógio, por exemplo sopa às 3 horas.
+2327|Audição fraca: fale de frente, devagar e claro, com os lábios visíveis. Não precisa gritar. Também pode escrever.
+2328|~: afasia, dificuldade de linguagem após lesão no cérebro. Use frases curtas, imagens e perguntas de sim ou não.
+2329|~: passar informações ao próximo turno. Separe fatos da sua opinião.
+2330|Registre na hora e com fatos: quando, quem, onde, o quê e quanto.
+2331|Ajuda para comer e higiene da boca
+2332|Sente-se ao lado, na altura dos olhos. Se ficar em pé, o queixo da pessoa sobe e ela engasga mais fácil.
+2333|Se um lado for paralisado, coloque a comida pelo lado saudável.
+2334|Retire a colher na horizontal e não converse enquanto a pessoa mastiga.
+2335|Depois de comer: veja se sobrou comida na boca, limpe a boca e mantenha a pessoa sentada por uns 30 minutos.
+2336|Tire primeiro a dentadura de baixo e coloque primeiro a de cima. Lave com água fria e guarde em água.
+2340|assistência
+2341|urina
+2342|fezes
+2343|prisão de ventre
+2344|diarreia
+2345|inchaço
+2346|febre
+2347|virar-se na cama
+2348|corrimão
+2349|fralda
+2350|dentadura
+2351|engolir
+2352|dor
+2353|registro
+2354|enfermeiro(a)
+2355|Cercar a cama para o usuário não sair é?
+2356|Restrição, proibida por princípio
+2357|Bom cuidado
+2358|Obrigatório à noite
+2359|Conta como 身体拘束.
+2360|Qual doença se transmite pelo ar?
+2361|Tuberculose
+2362|Norovírus
+2363|Diabetes
+2364|O norovírus passa por contato, e diabetes não é contagiosa.
+2365|Ver coisas que não existem e movimentos rígidos indicam qual demência?
+2366|Alucinações e sinais parecidos com Parkinson são típicos da demência de Lewy.
+2367|Por que sentar ao ajudar alguém a comer?
+2368|Para o queixo do usuário não subir
+2369|Para você não cansar
+2370|Para ser mais rápido
+2371|Com o queixo erguido, a comida entra na via respiratória.
+2372|O usuário ouve mal. Como você deve falar?
+2373|De frente, devagar e claro
+2374|Gritar por trás
+2375|Sussurrar no ouvido
+2376|O movimento dos lábios e a expressão ajudam a entender.
+2377|Fazer compras e cuidar do dinheiro são?
+2378|IADL
+2379|ADL
+2380|BPSD
+2381|ADL são atividades básicas como comer e tomar banho.
+2382|Depois da refeição, o usuário deve?
+2383|Ficar sentado uns 30 minutos
+2384|Deitar na hora
+2385|Tomar banho na hora
+2386|Evita que a comida volte e entre nos pulmões.
+2387|30 questões, 100 pontos
+2388|10 questões, 50 pontos
+2389|A teórica tem 25 questões de segurança alimentar de 3 pontos e 5 de segurança no trabalho de 5 pontos. As lições abaixo resumem o livro oficial da OTAFF, gratuito em vários idiomas.
+2390|Temperaturas para decorar
+2391|As bactérias crescem rápido entre 20 e 50°C, mais ainda entre 30 e 40°C. Abaixo de 10°C ficam lentas e abaixo de −15°C param.
+2392|Frutos do mar frescos: 5°C ou menos. Carne e leite: 10°C ou menos. Congelados: −18°C ou menos.
+2393|Depois de cozinhar, resfrie rápido: até 20°C em 30 minutos ou 10°C em 60 minutos.
+2394|~: esporos, forma de bactéria que sobrevive acima de 100°C. Para matar, 120°C por 4 minutos.
+2395|Por isso curry e ensopado não podem ficar em temperatura ambiente. A bactéria <b>ウエルシュ菌</b> (Clostridium perfringens) pode crescer de novo.
+2396|Não encha demais a geladeira, para o ar frio circular. O freezer funciona melhor com 80 a 90% cheio.
+2397|Alergênicos
+2398|Obrigatórios no rótulo (<b>特定原材料</b>): camarão, caranguejo, noz, trigo, trigo-sarraceno, ovo, leite, amendoim e, desde abril de 2026, castanha-de-caju.
+2399|Cozinhar não elimina o alergênico, e até um traço pode ser perigoso.
+2400|Depois de manusear um alergênico, lave máquinas e utensílios antes do próximo produto.
+2401|Faça primeiro os produtos sem alergênicos, depois os que contêm.
+2402|Lavagem das mãos e uniforme
+2403|Molhe, ensaboe por uns 30 segundos, enxágue por uns 20 segundos, seque com papel e passe álcool.
+2404|O álcool funciona mal em mãos molhadas, então seque antes.
+2405|Coloque todo o cabelo dentro da touca e cubra do nariz ao queixo com a máscara.
+2406|Não vá ao banheiro com o uniforme de trabalho.
+2407|Corpos estranhos e desinfecção
+2408|Evite corpos estranhos: nada de canetas soltas, grampos ou joias lá dentro, e conte as lâminas.
+2409|Solução de cloro: deixe 5 minutos a 200 ppm ou 10 minutos a 100 ppm.
+2410|Lave primeiro, depois desinfete. O cloro funciona mal em superfície suja.
+2411|~: verme em peixes como a cavala. Morre a 70°C ou congelado a −20°C por 24 horas.
+2412|Contas do plano de trabalho
+2413|As questões de planejamento costumam ser contas simples. Exemplo: 600 marmitas, 4 pessoas fazendo 50 por hora cada: 600 ÷ (4 × 50) = <b>3 horas</b>.
+2414|Ingredientes: 300 porções × 120 g = 36.000 g = <b>36 kg</b>.
+2415|Conte para trás a partir da hora da entrega para achar o início, incluindo a limpeza.
+2416|Acidentes em fábricas de alimentos
+2417|Mais comuns em 2022: escorregões e tropeços cerca de 31%, prender-se em máquinas cerca de 19% e cortes cerca de 11%.
+2418|Não corra e seque na hora água e óleo derramados.
+2419|Guarde as facas no lugar, não na pia nem debaixo de pano.
+2420|Queimadura: resfrie em água corrente e comunique mesmo se for pequena.
+2423|bactéria
+2424|controle de temperatura
+2425|resfriamento
+2426|lavagem
+2427|ovo
+2428|trigo
+2429|amendoim
+2430|cabelo
+2431|uniforme de trabalho
+2432|etapa do processo
+2433|apodrecer, estragar
+2434|A que temperatura as bactérias crescem mais rápido?
+2435|30 a 40°C
+2436|0 a 5°C
+2437|70 a 80°C
+2438|Perto da temperatura do corpo humano.
+2439|Qual alergênico é obrigatório no rótulo desde abril de 2026?
+2440|Castanha-de-caju
+2441|Arroz
+2442|Cenoura
+2443|カシューナッツ entrou na lista obrigatória em abril de 2026.
+2444|480 marmitas, 4 pessoas, 40 por hora cada. Quantas horas?
+2445|3 horas
+2446|4 horas
+2447|12 horas
+2448|O que fazer com o curry que sobrou?
+2449|Resfriar rápido e guardar na geladeira
+2450|Deixar na panela durante a noite
+2451|Tampar bem em temperatura ambiente
+2452|Esporos resistentes ao calor podem crescer de novo se esfriar devagar.
+2453|O utensílio ainda está sujo. O que é certo?
+2454|Lavar primeiro, depois desinfetar
+2455|Desinfetar direto
+2456|Só passar um pano
+2457|A sujeira impede o desinfetante de agir.
+2458|250 porções com 80 g de carne cada. Quanta carne no total?
+2459|Cerca de 70
+2461|Definido pelo organizador
+2462|Escolha um: cultivo em geral (耕種農業全般) ou pecuária em geral (畜産農業全般). A prova tem teoria, prática com desenhos ou fotos e compreensão oral de instruções de trabalho em japonês.
+2463|Observar a plantação
+2464|Folhas de baixo amarelando: muitas vezes falta de nitrogênio.
+2465|Podridão preta no fundo do tomate (<b>尻腐れ</b>): falta de cálcio, muitas vezes por solo seco demais.
+2466|Caule longo e fraco (<b>徒長</b>): pouca luz, ou água e calor demais.
+2467|Manchas brancas como farinha nas folhas: <b>うどんこ病</b> (oídio), doença de fungo.
+2468|Murcha de dia e fresca de manhã: verifique as raízes e doenças do solo.
+2469|Pragas, mato e prevenção
+2470|~: pulgões, que sugam a seiva e espalham vírus.
+2471|~: ácaros, sob as folhas em tempo quente e seco.
+2472|~: tela contra insetos, protege sem agrotóxico.
+2473|Não use sempre o mesmo agrotóxico, porque as pragas ficam resistentes.
+2474|Arranque plantas doentes e leve para fora do campo.
+2475|Arroz e estufas
+2476|Arroz: fazer mudas, preparar o campo alagado (<b>代かき</b>), transplantar (<b>田植え</b>), controlar a água, secar o campo por um tempo (<b>中干し</b>) e colher (<b>稲刈り</b>).
+2477|中干し fortalece as raízes e evita brotos demais.
+2478|Estufa: abra as janelas quando esquentar de dia e feche antes de uma noite fria.
+2479|Umidade alta causa doenças de fungo.
+2480|Colheita e envio
+2481|Colha verduras na manhã fresca e resfrie rápido (<b>予冷</b>).
+2482|Separe por tamanho (S, M, L) e qualidade e retire os danificados.
+2483|Trate as frutas com cuidado; batidinhas apodrecem rápido.
+2484|Escreva origem, tipo e peso na embalagem.
+2485|Cuidado dos animais
+2486|Verifique todo dia: apetite, fezes, andar, respiração e olhos. Comunique o animal que não comer.
+2487|~: colostro, o primeiro leite após o parto, que leva imunidade. Dê ao bezerro o quanto antes.
+2488|Ordenha: limpe as tetas, veja os primeiros jatos, coloque a máquina e mergulhe em desinfetante.
+2489|~: mastite, inflamação do úbere. Sinais: grumos no leite e úbere quente. O leite não pode ser enviado.
+2490|Doenças como gripe aviária e peste suína clássica devem ser comunicadas na hora. Não traga produtos de carne do exterior.
+2492|pé de arroz
+2493|verduras, legumes
+2494|fruta
+2495|folha
+2496|caule
+2497|flor
+2498|arar, lavrar
+2499|capina
+2500|envio
+2501|estábulo
+2502|bezerro
+2503|O fundo do tomate fica preto. Qual é a causa comum?
+2504|Falta de cálcio
+2505|Luz demais
+2506|Semente velha
+2507|Chama-se 尻腐れ e é comum em solo seco.
+2508|Por que se troca o tipo de agrotóxico?
+2509|Para as pragas não ficarem resistentes
+2510|Para cheirar melhor
+2511|Para as folhas crescerem mais
+2512|As que sobrevivem se reproduzem e ficam mais difíceis de matar.
+2513|Para que serve o 中干し no cultivo de arroz?
+2514|Fortalecer as raízes
+2515|Matar o arroz velho
+2516|Economizar adubo
+2517|O campo seca por um tempo para as raízes receberem ar.
+2518|Uma vaca não quer comer hoje de manhã. O que você faz?
+2519|Comunica ao chefe
+2520|Espera uma semana
+2521|Dá remédio por conta própria
+2522|Perder o apetite é o primeiro sinal de doença.
+2523|Como se chama o primeiro leite da vaca após o parto?
+2524|Ele leva imunidade ao bezerro.
+2525|Manchas brancas como farinha nas folhas são?
+2526|Doença de fungo
+2527|Resto de adubo
+2528|Sinal de que está pronto para colher
+2529|うどんこ病 é causado por fungo.
+2530|20 questões, 20 minutos
+2531|30 questões, 30 minutos
+2532|É preciso passar na teoria e na prática. O conteúdo oficial cobre preparação, ferramentas, materiais, máquinas, partes e locais a limpar, lixo e cuidado dos equipamentos.
+2533|Ferramentas citadas no conteúdo da prova
+2534|~: esfregões: seco, úmido e plano (フラット).
+2535|~: rodo para vidro. Há também para piso.
+2536|~: lavador de vidro, usado antes do rodo.
+2537|~: espátula para chiclete e adesivos.
+2538|~: pá de cabo longo que fecha.
+2539|~: desentupidor de vaso.
+2540|Máquinas de limpeza
+2541|~: enceradeira com escova giratória. Levante o cabo e ela vai para a direita; abaixe e vai para a esquerda.
+2542|~: esfrega e aspira a água suja ao mesmo tempo, para pisos grandes.
+2543|~: aspirador de água. Nunca use aspirador comum na água.
+2544|~: extratora de carpete, que borrifa e aspira de volta.
+2545|~: lavadora de alta pressão para áreas externas. Nunca aponte para pessoas.
+2546|Tipos de piso
+2547|~: pisos vinílicos como PVC. Recebem cera e não gostam de muita água.
+2548|~: pisos duros como mármore, granito e cerâmica. Ácido danifica o mármore.
+2549|~: carpete. Aspire todo dia e trate manchas rápido, pressionando sem esfregar.
+2550|~: pisos de madeira. Use pano bem torcido, porque a água danifica a madeira.
+2551|Limpeza diária e periódica
+2552|~: trabalho diário: varrer, passar pano, lixo e banheiros.
+2553|~: trabalho periódico, por exemplo mensal: lavar e encerar pisos.
+2554|Encerar: mova os móveis, varra, lave com máquina, aspire a água suja, enxágue, seque, passe uma camada fina de cera, seque e recoloque os móveis.
+2555|Fotografe ou anote onde estavam os móveis para recolocar igual.
+2556|Quartos de hotel e hospital
+2557|O conteúdo inclui arrumar camas e repor itens do hóspede (アメニティ).
+2558|O lençol fica esticado, sem dobras, com cantos bem feitos.
+2559|Hospital: vá da área limpa para a suja e troque o pano a cada quarto.
+2560|Passe desinfetante no que as pessoas mais tocam, como maçanetas e interruptores.
+2561|Diluição e cuidado dos equipamentos
+2562|Para 10 L diluídos 50 vezes: 10.000 ÷ 50 = <b>200 ml</b> de detergente, e o resto água.
+2563|Água primeiro, depois detergente, para evitar espuma e respingos.
+2564|Lave, torça e seque esfregões e panos após o uso, para não cheirar nem mofar.
+2565|Verifique cabos e plugues antes de usar. Em lugar molhado, use disjuntor diferencial (漏電遮断器).
+2567|vaso sanitário
+2568|pia
+2569|escada
+2570|teto
+2571|parede
+2572|exaustor
+2573|iluminação
+2574|diluição
+2575|reposição
+2576|passar pano, limpar
+2577|varrer
+2578|esfregar, polir
+2579|Você precisa de 5 L diluídos 100 vezes. Quanto detergente?
+2580|Derramou água no chão. Qual máquina é certa?
+2581|Aspirador comum
+2582|O aspirador comum pode dar curto se aspirar água.
+2583|Café derramado no carpete. O que é certo?
+2584|Pressionar com um pano
+2585|Esfregar com força
+2586|Jogar alvejante
+2587|Esfregar espalha a mancha e danifica as fibras.
+2588|Qual é o jeito certo de encerar?
+2589|Camada fina e secar antes da próxima
+2590|Uma camada grossa
+2591|Com o piso ainda molhado
+2592|Camada grossa seca desigual e descasca.
+2593|Há chiclete grudado no chão. Qual ferramenta?
+2594|Raspe com cuidado para não riscar o piso.
+2595|15 questões, 100 pontos
+2596|A teórica tem 10 questões de higiene de 4 pontos, 10 de cozinha de 3 pontos e 10 de atendimento de 3 pontos. Os livros oficiais estão no site da OTAFF.
+2597|Atendimento passo a passo
+2598|Cumprimente, pergunte quantas pessoas, acomode, traga água ou chá e o cardápio, anote e repita o pedido, sirva, retire e receba o pagamento.
+2599|Diga o prato ao servir: <b>お待たせしました。〜でございます</b>.
+2600|Prato quente: avise com <b>お熱いのでお気をつけください</b>.
+2601|Antes de retirar: <b>お下げしてもよろしいですか</b> (posso retirar?).
+2602|Dinheiro: diga o valor recebido e o troco, por exemplo “<b>一万円お預かりします</b>”.
+2603|Clientes que precisam de mais atenção
+2604|Cadeira de rodas: libere a passagem e tire uma cadeira. Pergunte antes de empurrar.
+2605|Crianças pequenas: ofereça cadeirinha e talher de plástico e afaste coisas quentes.
+2606|Clientes muçulmanos: além do porco, explique o álcool do mirin e do saquê culinário.
+2607|Não sirva álcool a menores de 20 anos nem a quem vai dirigir.
+2608|Preparo dos ingredientes
+2609|Lave verduras em água corrente. As comidas cruas também são desinfetadas conforme as regras da loja.
+2610|Não lave carne crua na pia, porque os respingos espalham bactérias.
+2611|Batata: corte brotos e partes verdes, que têm o veneno solanina.
+2612|Escreva a data de abertura e a validade nos potes.
+2613|Cozinhar e conservar com segurança
+2614|Carne moída, como hambúrguer, deve cozinhar por dentro: 75°C por 1 minuto.
+2615|Mantenha a comida quente acima de 65°C e a fria abaixo de 10°C.
+2616|Troque o óleo de fritura escuro, espumando ou soltando fumaça em temperatura baixa.
+2617|Seque ingredientes molhados antes de fritar para o óleo não espirrar.
+2618|Limpeza da loja
+2619|Tábuas e facas: lave com detergente, enxágue, desinfete e seque.
+2620|Separe panos de mesa e de cozinha.
+2621|Limpe a caixa de gordura (<b>グリストラップ</b>) com regularidade para o ralo não entupir nem cheirar.
+2622|Tire o lixo todo dia e mantenha tampado, para evitar ratos e baratas.
+2625|assento
+2626|água
+2627|prato
+2628|hashi
+2629|bebida
+2630|para viagem
+2631|recomendação
+2632|picante
+2633|geladeira
+2634|óleo
+2635|pré-preparo
+2636|montagem do prato
+2637|troco
+2638|A batata brotou. O que é certo?
+2639|Cortar os brotos e as partes verdes
+2640|Cozinhar com os brotos
+2641|Só lavar
+2642|Os brotos têm solanina, que é venenosa.
+2643|Por que não lavar carne crua na pia?
+2644|Os respingos espalham bactérias
+2645|A carne endurece
+2646|A água fica mais cara
+2647|O calor mata as bactérias; enxaguar não.
+2648|Um cliente que veio de carro pede cerveja. O que você faz?
+2649|Recusa com educação e oferece outra bebida
+2650|Serve só um copo
+2651|Serve se ele insistir
+2652|Servir álcool a quem dirige também é ilegal.
+2653|A que temperatura se mantém a comida quente?
+2654|Acima de 65°C
+2655|Cerca de 40°C
+2656|Temperatura ambiente
+2657|As bactérias preferem de 20 a 50°C.
+2658|Você quer retirar um prato. O que diz?
+2659|Pergunte antes, porque o cliente pode não ter terminado.
+2662|Livros da JAC e datas de prova (em vários idiomas)
+2663|Guia oficial da prova (PDF, japonês)
+2664|Lista de todas as provas SSW no site da Imigração (japonês)
+2665|Guia da prova de serviços de solo (PDF, japonês)
+2666|Guia da prova de manutenção de aeronaves (PDF, japonês)
+2667|Guia da prova de manutenção de via (PDF, japonês)
+2668|Guia da prova de manutenção elétrica (PDF, japonês)
+2669|Guia da prova de manutenção de trens (PDF, japonês)
+2670|Guia da prova de fabricação de trens (PDF, japonês)
+2671|Guia da prova de pessoal de operação (PDF, japonês)
+2672|Questões de exemplo e materiais oficiais (大日本水産会)
+2673|Guia da prova de pesca (PDF, japonês)
+2674|Guia da prova de aquicultura (PDF, japonês)
+2675|Livro oficial de cuidados (PDF, inglês)
+2676|Guia da prova de habilidades (PDF, japonês)
+2677|Guia da prova de japonês para cuidados (PDF, japonês)
+2678|Livros oficiais da OTAFF (em vários idiomas)
+2679|Livros oficiais da OTAFF (japonês e outros idiomas)
