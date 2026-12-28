@@ -18,7 +18,7 @@ Di GitHub: Settings > Pages > Deploy from a branch > `main` dan `/ (root)`.
 ## Berkas
 - `sumber/materi/*.txt` materi tambahan (Indonesia ¦ Inggris). Setelah diubah, jalankan `node sumber/bangun-materi.js` lalu `node sumber/bangun-bahasa.js`. `materi.js` dibuat otomatis.
 - `sumber/bank/<bidang>.txt` bank soal 4 pilihan, contoh kejadian, dan bab tambahan. Formatnya dijelaskan di awal `sumber/bangun-bank.js`. Setelah diubah, jalankan `node sumber/bangun-bank.js`; skrip ini juga memeriksa mutu soal. Jangan mengganti `id` soal yang sudah tayang, karena dipakai data "soal salah" pengguna.
-- `latihan.js` latihan, simulasi ujian, dan ulangan soal salah. `gambar-kaigo.js` gambarnya. Baru tampil dalam bahasa Indonesia.
+- `latihan.js` halaman kuis semua bidang: ujian lengkap, soal per kelompok (sekitar 5 soal, dibagi otomatis menurut urutan), dan ulangan soal salah. `gambar-kaigo.js` gambarnya. Bank soal kaigo baru tampil dalam bahasa Indonesia; bahasa lain memakai kuis dari `data.js` dan `materi.js` dengan bentuk yang sama.
 - `periksa.html` lembar periksa soal untuk lulusan SSW kaigo, tanpa login. Hasilnya disalin dan dikirim oleh pemeriksa.
 - `data.js` materi dasar, `saya.js` peta jalan dan penyimpanan, `index.html` tampilan, `gaya.css` gaya, `gambar.js` ilustrasi.
 - `firebase.js` dibangun dari `sumber/firebase.js`:

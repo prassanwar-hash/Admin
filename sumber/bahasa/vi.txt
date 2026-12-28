@@ -2572,3 +2572,47 @@
 2684|Đổi ngành
 2685|Câu hỏi 4 lựa chọn, tình huống ví dụ và thi thử của ngành này hiện chỉ có bằng tiếng Indonesia.
 2686|Mở bằng tiếng Indonesia
+2687|Luyện câu hỏi
+2688|Làm như bài thi có tính giờ, hoặc luyện tập với lời giải sau mỗi câu.
+2689|Nhóm
+2690|Cần ôn lại
+2691|Bài thi đầy đủ
+2692|Theo nhóm
+2693|Nhóm {0}
+2694|{0} câu, {1} phút
+2695|{0} câu
+2696|Bắt đầu thi
+2697|Luyện có hướng dẫn
+2698|Làm lại câu sai
+2699|Hôm nay có {0} câu cần làm lại.
+2700|Câu sai sẽ hiện lại ở đây vào hôm sau cho đến khi bạn trả lời đúng.
+2701|Làm lại ngay
+2702|Đang làm
+2703|Kết quả gần nhất
+2704|Xem kết quả
+2705|Tiếp tục
+2706|Quay lại
+2707|Thời gian còn lại
+2708|Cài đặt hiển thị
+2709|Cỡ chữ
+2710|Nhỏ
+2711|Vừa
+2712|Lớn
+2713|Phiếu trả lời
+2714|Câu {0}
+2715|Đã trả lời
+2716|Chưa trả lời
+2717|Chưa chắc
+2718|Đúng
+2719|Sai
+2720|Câu này sẽ hiện lại vào ngày mai.
+2721|Giải thích
+2722|Đã trả lời {0}/{1}
+2723|Còn {0} câu chưa trả lời. Nộp bài ngay?
+2724|Nộp bài ngay?
+2725|Vâng, nộp bài
+2726|Trả lời
+2727|Hết giờ nên bài đã được nộp tự động.
+2728|Làm lại
+2729|Về danh sách
+2730|Chạm vào câu hỏi để xem đáp án.

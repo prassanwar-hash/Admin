@@ -2573,3 +2573,47 @@
 2684|Changer de domaine
 2685|Les questions à 4 choix, les cas concrets et l’examen blanc de ce domaine ne sont disponibles qu’en indonésien pour le moment.
 2686|Ouvrir en indonésien
+2687|S’entraîner aux questions
+2688|Faites-le comme un examen chronométré, ou entraînez-vous avec une explication à chaque question.
+2689|Groupes
+2690|À revoir
+2691|Examen complet
+2692|Par groupe
+2693|Groupe {0}
+2694|{0} questions, {1} minutes
+2695|{0} questions
+2696|Commencer l’examen
+2697|Entraînement guidé
+2698|Refaire les erreurs
+2699|{0} questions vous attendent aujourd’hui.
+2700|Les questions ratées reviennent ici le lendemain jusqu’à ce que vous répondiez juste.
+2701|Refaire maintenant
+2702|En cours
+2703|Dernier résultat
+2704|Voir le résultat
+2705|Continuer
+2706|Retour
+2707|Temps restant
+2708|Réglages d’affichage
+2709|Taille du texte
+2710|Petit
+2711|Moyen
+2712|Grand
+2713|Feuille de réponses
+2714|Question {0}
+2715|Répondu
+2716|Sans réponse
+2717|Incertain
+2718|Juste
+2719|Faux
+2720|Cette question reviendra demain.
+2721|Explication
+2722|{0} sur {1} répondues
+2723|{0} questions sans réponse. Rendre maintenant ?
+2724|Rendre vos réponses maintenant ?
+2725|Oui, rendre
+2726|Répondre
+2727|Le temps est écoulé, vos réponses ont été rendues automatiquement.
+2728|Refaire
+2729|Retour à la liste
+2730|Touchez une question pour voir la réponse.

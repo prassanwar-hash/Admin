@@ -2576,3 +2576,47 @@
 2684|Palitan ang larangan
 2685|Sa Indonesian pa lang mayroon ang mga tanong na may 4 na pagpipilian, mga halimbawang pangyayari, at mock exam ng larangang ito.
 2686|Buksan sa Indonesian
+2687|Pagsasanay sa mga tanong
+2688|Gawin bilang exam na may oras, o magsanay nang may paliwanag sa bawat tanong.
+2689|Mga grupo
+2690|Uulitin
+2691|Buong exam
+2692|Ayon sa grupo
+2693|Grupo {0}
+2694|{0} tanong, {1} minuto
+2695|{0} tanong
+2696|Simulan ang exam
+2697|Gabay na pagsasanay
+2698|Ulitin ang mga maling sagot
+2699|{0} tanong ang naghihintay ngayon.
+2700|Babalik dito kinabukasan ang mga maling sagot hanggang masagot mo nang tama.
+2701|Ulitin ngayon
+2702|Ginagawa pa
+2703|Huling resulta
+2704|Tingnan ang resulta
+2705|Ituloy
+2706|Bumalik
+2707|Natitirang oras
+2708|Setting ng display
+2709|Laki ng letra
+2710|Maliit
+2711|Katamtaman
+2712|Malaki
+2713|Sagutang papel
+2714|Tanong {0}
+2715|Nasagutan na
+2716|Hindi pa nasagutan
+2717|Di-sigurado
+2718|Tama
+2719|Mali
+2720|Babalik bukas ang tanong na ito.
+2721|Paliwanag
+2722|{0} sa {1} ang nasagutan
+2723|{0} tanong ang hindi pa nasagutan. Ipasa na?
+2724|Ipasa na ang mga sagot?
+2725|Oo, ipasa
+2726|Sagutin
+2727|Naubos ang oras, kaya awtomatikong naipasa ang mga sagot.
+2728|Ulitin
+2729|Bumalik sa listahan
+2730|I-tap ang tanong para makita ang sagot.

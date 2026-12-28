@@ -2572,3 +2572,47 @@
 2684|Mudar de área
 2685|As questões de 4 opções, os casos de exemplo e o simulado desta área só estão disponíveis em indonésio por enquanto.
 2686|Abrir em indonésio
+2687|Praticar questões
+2688|Faça como prova com tempo ou pratique com explicação em cada questão.
+2689|Grupos
+2690|Para revisar
+2691|Prova completa
+2692|Por grupo
+2693|Grupo {0}
+2694|{0} questões, {1} minutos
+2695|{0} questões
+2696|Começar prova
+2697|Prática guiada
+2698|Refazer questões erradas
+2699|{0} questões esperam por você hoje.
+2700|As questões erradas voltam aqui no dia seguinte até você acertar.
+2701|Refazer agora
+2702|Em andamento
+2703|Último resultado
+2704|Ver resultado
+2705|Continuar
+2706|Voltar
+2707|Tempo restante
+2708|Configurar exibição
+2709|Tamanho da letra
+2710|Pequeno
+2711|Médio
+2712|Grande
+2713|Folha de respostas
+2714|Questão {0}
+2715|Respondida
+2716|Não respondida
+2717|Dúvida
+2718|Certo
+2719|Errado
+2720|Esta questão volta amanhã.
+2721|Explicação
+2722|{0} de {1} respondidas
+2723|{0} questões sem resposta. Entregar agora?
+2724|Entregar as respostas agora?
+2725|Sim, entregar
+2726|Responder
+2727|O tempo acabou, então as respostas foram entregues automaticamente.
+2728|Refazer
+2729|Voltar à lista
+2730|Toque na questão para ver a resposta.

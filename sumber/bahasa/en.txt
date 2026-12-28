@@ -1025,3 +1025,47 @@
 2684|Change field
 2685|The 4-choice questions, case stories, and mock exam for this field are only available in Indonesian for now.
 2686|Open in Indonesian
+2687|Practice questions
+2688|Take it as a timed exam, or practice with an explanation after every question.
+2689|Groups
+2690|To review
+2691|Full exam
+2692|By group
+2693|Group {0}
+2694|{0} questions, {1} minutes
+2695|{0} questions
+2696|Start exam
+2697|Guided practice
+2698|Redo wrong answers
+2699|{0} questions are waiting today.
+2700|Questions you got wrong come back here the next day until you answer them correctly.
+2701|Redo now
+2702|In progress
+2703|Latest result
+2704|See result
+2705|Continue
+2706|Back
+2707|Time left
+2708|Display settings
+2709|Text size
+2710|Small
+2711|Medium
+2712|Large
+2713|Answer sheet
+2714|Question {0}
+2715|Answered
+2716|Not answered
+2717|Unsure
+2718|Correct
+2719|Wrong
+2720|This question will come back tomorrow.
+2721|Explanation
+2722|{0} of {1} answered
+2723|{0} questions are unanswered. Submit now?
+2724|Submit your answers now?
+2725|Yes, submit
+2726|Answer
+2727|Time ran out, so your answers were submitted automatically.
+2728|Redo
+2729|Back to list
+2730|Tap a question to see the answer.
