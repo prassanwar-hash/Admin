@@ -2569,3 +2569,10 @@
 2677|Gabay sa pagsusulit sa Japanese para sa pag-aalaga (PDF, Japanese)
 2678|Opisyal na aklat ng OTAFF (sa ilang wika)
 2679|Opisyal na aklat ng OTAFF (Japanese at iba pang wika)
+2680|Piliin ang larangang target mo. Unang lalabas ang larangang iyon at ang Japanese.
+2681|Ibang larangan
+2682|Lahat ng larangan
+2683|Mag-aral para sa target mo
+2684|Palitan ang larangan
+2685|Sa Indonesian pa lang mayroon ang mga tanong na may 4 na pagpipilian, mga halimbawang pangyayari, at mock exam ng larangang ito.
+2686|Buksan sa Indonesian

@@ -2566,3 +2566,10 @@
 2677|Guide de l’examen de japonais pour les soins (PDF, japonais)
 2678|Manuels officiels de l’OTAFF (en plusieurs langues)
 2679|Manuels officiels de l’OTAFF (japonais et autres langues)
+2680|Choisissez le domaine que vous visez. Ce domaine et le japonais s’afficheront en premier.
+2681|Autres domaines
+2682|Tous les domaines
+2683|Étudiez pour votre objectif
+2684|Changer de domaine
+2685|Les questions à 4 choix, les cas concrets et l’examen blanc de ce domaine ne sont disponibles qu’en indonésien pour le moment.
+2686|Ouvrir en indonésien

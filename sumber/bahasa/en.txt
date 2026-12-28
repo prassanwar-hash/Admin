@@ -1018,3 +1018,10 @@
 1096|Your account has not been deleted.
 2660|On this page
 2661|Some of the new lessons on this page are still in English. Translations will follow.
+2680|Choose the field you are aiming for. That field and Japanese will be shown first.
+2681|Other fields
+2682|All fields
+2683|Study for your goal
+2684|Change field
+2685|The 4-choice questions, case stories, and mock exam for this field are only available in Indonesian for now.
+2686|Open in Indonesian

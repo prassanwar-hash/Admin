@@ -2565,3 +2565,10 @@
 2677|Hướng dẫn thi tiếng Nhật chăm sóc (PDF, tiếng Nhật)
 2678|Giáo trình chính thức của OTAFF (nhiều thứ tiếng)
 2679|Giáo trình chính thức của OTAFF (tiếng Nhật và ngôn ngữ khác)
+2680|Chọn ngành bạn hướng tới. Ngành đó và tiếng Nhật sẽ hiện lên trước.
+2681|Ngành khác
+2682|Tất cả các ngành
+2683|Học cho mục tiêu của bạn
+2684|Đổi ngành
+2685|Câu hỏi 4 lựa chọn, tình huống ví dụ và thi thử của ngành này hiện chỉ có bằng tiếng Indonesia.
+2686|Mở bằng tiếng Indonesia

@@ -2565,3 +2565,10 @@
 2677|Guia da prova de japonês para cuidados (PDF, japonês)
 2678|Livros oficiais da OTAFF (em vários idiomas)
 2679|Livros oficiais da OTAFF (japonês e outros idiomas)
+2680|Escolha a área que você quer. Essa área e o japonês aparecem primeiro.
+2681|Outras áreas
+2682|Todas as áreas
+2683|Estude para o seu objetivo
+2684|Mudar de área
+2685|As questões de 4 opções, os casos de exemplo e o simulado desta área só estão disponíveis em indonésio por enquanto.
+2686|Abrir em indonésio

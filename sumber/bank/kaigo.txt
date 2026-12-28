@@ -1,0 +1,623 @@
+@bagian d k 10 Dasar kaigo | 介護の基本
+@bagian t k 6 Tubuh dan pikiran | こころとからだのしくみ
+@bagian k k 4 Komunikasi | コミュニケーション技術
+@bagian b k 20 Bantuan sehari-hari | 生活支援技術
+@bagian p k 5 Praktik bergambar | 実技
+@bagian jk j 5 Kata kaigo | 介護のことば
+@bagian jp j 5 Percakapan dan ajakan | 介護の会話・声かけ
+@bagian jd j 5 Dokumen kaigo | 介護の文書
+
+@bab prinsip Prinsip dasar perawatan
+K Mori-san selalu memilih sendiri bajunya. Suatu pagi staf baru sudah menyiapkan baju supaya cepat, dan Mori-san jadi diam sepanjang hari.
+B Tunjukkan dua atau tiga baju, lalu tanya mana yang ia mau hari ini. Butuh satu menit, tapi ia tetap memegang kendali atas hidupnya.
+@bab hak Hak pengguna dan larangan
+K Yoshida-san sering berdiri tiba-tiba dari kursi roda. Untuk mencegahnya, seorang staf merapatkan kursi rodanya ke meja sampai ia tidak bisa bangun.
+B Itu juga pengekangan, walaupun tanpa tali. Cari tahu kenapa ia ingin berdiri, misalnya mau ke toilet atau pegal, lalu ubah caranya bersama tim.
+@bab tular Mencegah penularan
+K Seorang staf memakai satu pasang sarung tangan untuk membantu tiga orang berturut-turut. Dua hari kemudian ketiganya diare.
+B Satu orang, satu tindakan, satu pasang sarung tangan. Setelah dilepas, cuci tangan dengan sabun, karena sarung tangan bisa bocor.
+@bab vital Tubuh lansia dan tanda vital
+G tekan
+K Saat mengganti baju, kamu melihat tulang ekor Hirano-san merah. Ia bilang tidak sakit.
+B Jangan dipijat. Ubah posisinya supaya bagian itu tidak tertekan, lapor ke perawat, lalu catat letak, ukuran, dan jamnya.
+@bab gejala Gejala yang harus kamu kenali
+K Ishii-san biasanya cerewet, tapi pagi ini lebih banyak tidur dan tidak mau sarapan. Suhu tubuhnya 37,2°C.
+B “Berbeda dari biasanya” sudah cukup untuk dilaporkan. Pada lansia, penyakit berat bisa muncul tanpa demam tinggi.
+@bab demensia Demensia dan komunikasi
+K Nishida-san menuduh kamu mencuri dompetnya. Dompet itu sebenarnya ada di laci.
+B Jangan membela diri dulu. Katakan, “Dompetnya hilang, ya. Ayo kita cari bersama”, lalu arahkan supaya ia sendiri yang menemukannya.
+@bab jenis Empat jenis utama demensia
+G tangga
+K Ibu A pelan-pelan makin pelupa selama lima tahun. Bapak B baik-baik saja berbulan-bulan, lalu mendadak memburuk setelah stroke.
+B Ibu A cocok dengan pola アルツハイマー型, Bapak B dengan 血管性. Kenali polanya, tapi yang menentukan diagnosis tetap dokter.
+@bab bicara Bicara sesuai keadaan pengguna
+G jam
+K Kamu menyentuh bahu Ogawa-san, yang tidak bisa melihat, dari belakang. Ia kaget dan tehnya tumpah.
+B Panggil namanya dan sebutkan siapa kamu sebelum menyentuh. Jelaskan letak benda dengan arah jam, jangan “di sini” atau “di sana”.
+@bab pindah Berpindah dan berjalan pada kelumpuhan satu sisi
+G kursiroda
+K Seorang staf lupa mengunci rem. Saat Aoki-san mau duduk, kursi rodanya mundur dan ia hampir jatuh.
+B Sebelum memindahkan, sebut urutannya sambil menunjuk: rem terkunci, pijakan kaki terangkat, kedua kaki menapak.
+@bab harian Makan, berpakaian, mandi, dan toilet
+G baju
+K Lengan kiri Shibata-san lumpuh. Staf memasukkan lengan kanannya dulu ke baju, dan lengan kirinya jadi harus ditarik sampai ia kesakitan.
+B Pakai dari sisi lumpuh, lepas dari sisi sehat (脱健着患). Lengan yang lumpuh masuk dulu, selagi bajunya masih longgar.
+@bab mulut Bantuan makan dan mulut
+G makan
+K Staf menyuapi sambil berdiri. Setiap suapan, Kondo-san mendongak ke arah sendok dan sering tersedak.
+B Duduk supaya matamu sejajar dengan matanya. Sendok datang dari bawah, dagunya menunduk, dan jalan napasnya lebih aman.
+@bab darurat Keadaan darurat dan hampir celaka
+- <b>ヒヤリハット</b> (hiyari hatto): kejadian hampir celaka. Tetap dilaporkan walaupun tidak ada yang terluka, supaya tidak terulang.
+- Menemukan orang jatuh: jangan langsung diangkat. Tetap di dekatnya, panggil perawat, dan tanya bagian mana yang sakit.
+- Tersedak sampai tidak bisa bicara: panggil bantuan dan <b>119</b>, lalu pukul punggung di antara kedua tulang belikat dengan pangkal telapak tangan. Kalau ia pingsan, mulai pijat jantung.
+- Luka bakar ringan: dinginkan dengan air mengalir. Jangan dioles apa pun sebelum perawat melihat.
+- Setelah aman, catat faktanya: jam, tempat, apa yang kamu lihat, dan apa yang kamu lakukan.
+K Pukul 3 pagi kamu menemukan Ono-san duduk di lantai. Ia bilang, “Tidak apa-apa”, dan minta dibantu berdiri.
+B Jangan langsung dibantu berdiri. Lansia bisa patah tulang tanpa rasa sakit yang jelas. Panggil perawat, periksa bersama, lalu buat laporan.
+@bab jepang-kata Bahasa Jepang: kata kaigo
+- Soal ujian menanyakan arti kata di dalam kalimat. Hafalkan kata bersama kalimatnya, bukan sendirian.
+- <b>体位変換</b> (taii henkan): mengubah posisi tubuh. <b>体温</b> (taion): suhu tubuh. <b>体重</b> (taijū): berat badan. Huruf awalnya sama, artinya beda.
+- <b>誤嚥</b> (goen): masuk ke saluran napas. <b>誤薬</b> (goyaku): salah obat. Huruf 誤 berarti salah.
+- <b>便秘</b> (benpi): sembelit. <b>下痢</b> (geri): diare. <b>排便</b> (haiben): buang air besar.
+- <b>更衣</b> (kōi) sama dengan <b>着替え</b> (kigae). Di dokumen dipakai 更衣, saat bicara dipakai 着替え.
+K Seniormu berkata, 「タイコウをお願いします」. Kamu mengira itu nama orang.
+B 体交 (taikō) adalah singkatan 体位変換. Kalau tidak yakin, tanya, 「すみません、体交は何ですか」. Bertanya lebih aman daripada menebak.
+@bab jepang-percakapan Bahasa Jepang: percakapan dan ajakan
+- Sebelum membantu: <b>〜ましょう。よろしいですか。</b> (Ayo kita ... Boleh?)
+- Menawarkan bantuan: <b>お手伝いしましょうか。</b> (Mau saya bantu?)
+- Menanyakan keadaan: <b>痛みはありませんか。</b> (Tidak ada yang sakit?) <b>気分はいかがですか。</b> (Bagaimana rasanya?)
+- Hindari kalimat perintah seperti 「座って」「早く」「動かないで」. Terdengar kasar dan mengatur.
+- Soal percakapan sering menjebak lewat kata <b>自分で</b> (sendiri), <b>右・左</b>, dan urutan waktu.
+K Kamu berkata, 「ちょっと待って」, tiga kali kepada pengguna yang ingin ke toilet. Ia akhirnya mencoba berjalan sendiri.
+B Sebutkan alasannya dan berapa lama: 「今、お薬の準備をしています。3分で行きます」. Untuk ke toilet, minta rekan menggantikan.
+@bab jepang-dokumen Bahasa Jepang: membaca dokumen
+- Baca pertanyaannya dulu, lalu cari jam, angka, dan nama di dokumennya.
+- <b>主食</b> (shushoku): nasi atau roti. <b>副食</b> (fukushoku): lauk. <b>水分</b> (suibun): cairan yang diminum.
+- <b>10割</b> (jū wari) berarti habis semua, <b>5割</b> (go wari) berarti setengah.
+- <b>一部介助</b> (ichibu kaijo): dibantu sebagian. <b>全介助</b> (zen kaijo): dibantu sepenuhnya. <b>見守り</b> (mimamori): diawasi saja. <b>自立</b> (jiritsu): bisa sendiri.
+- <b>原因</b> (gen'in): penyebab. <b>対策</b> (taisaku): cara mencegah. Keduanya selalu ada di laporan kejadian.
+K Di catatan tertulis 「副食3割」, tapi kamu membacanya sebagai sisa 3 bagian.
+B 割 menunjukkan yang dimakan, bukan yang tersisa. 3割 berarti ia hanya makan sekitar sepertiga lauknya, jadi perlu dilaporkan.
+
+# d01 prinsip
+S Suzuki-san bisa mengancingkan bajunya sendiri, tapi butuh sekitar 10 menit. Sebentar lagi giliran mandinya.
+? Apa yang paling tepat?
++ Mulai lebih awal, bantu kancing yang sulit saja
+x Kancingkan semuanya supaya jadwal mandi tidak terlambat
+x Ganti dengan kaus supaya ia tidak perlu mengancingkan lagi
+x Tinggalkan sampai selesai supaya ia tidak merasa diawasi
+= Ini 自立支援 (jiritsu shien). Yang masih bisa dilakukan sendiri jangan diambil alih, tapi jangan juga ditinggal tanpa dilihat. Jadwal disesuaikan dengan orangnya, bukan sebaliknya.
+
+# d02 prinsip
+S Sato-san ingin memakai baju merah ke acara hari ini. Putrinya pernah berpesan supaya ibunya memakai warna gelap.
+? Apa yang paling tepat?
++ Membantunya memakai baju merah
+x Memakaikan warna gelap sesuai pesan putrinya
+x Menelepon putrinya dulu untuk meminta izin
+x Memilihkan warna lain sebagai jalan tengah
+= Ini 自己決定 (jiko kettei). Selama tidak berbahaya, keinginan orangnya sendiri didahulukan, bukan keinginan keluarga atau staf.
+
+# d03 tular
+S Pagi ini kamu demam 38,2°C dan batuk. Hari ini staf sedang sedikit.
+? Apa yang paling tepat?
++ Lapor ke atasan dan tidak masuk dulu
+x Minum obat penurun panas, lalu masuk seperti biasa
+x Masuk dengan dua masker dan jaga jarak
+x Masuk, tapi hanya mengerjakan cucian dan dapur
+= Prinsip pertama adalah tidak membawa kuman masuk. Lansia bisa sakit berat karena flu, dan masker atau pindah tugas tidak cukup melindungi mereka.
+
+# d04 prinsip
+S Saat pesta ulang tahun, seorang pengguna setuju difoto bersamamu. Rekanmu mengajak mengunggah fotonya ke Instagram.
+? Apa yang paling tepat?
++ Tidak mengunggah foto itu di mana pun
+x Mengunggahnya karena pengguna sudah setuju difoto
+x Mengunggahnya tanpa menulis nama pengguna
+x Mengirimnya ke grup teman saja, bukan ke akun umum
+= Setuju difoto tidak sama dengan setuju disebarkan. Wajah dan tempat tinggal pengguna adalah informasi pribadi, walaupun namanya tidak ditulis.
+
+# d05 hak
+S Dulu Yamada-san suka minum kopi di kafe dekat panti. Sejak memakai kursi roda, ia bilang, “Sekarang sudah tidak mungkin.”
+? Bantuan mana yang sesuai dengan ノーマライゼーション?
++ Merencanakan kunjungan ke kafe itu bersama staf
+x Membelikan kopi dari kafe itu untuk diminum di kamar
+x Mengenalkan hobi baru yang bisa dilakukan di dalam panti
+x Menunggu sampai ia bisa berjalan lagi, lalu pergi bersama
+= ノーマライゼーション berarti hidup biasa di masyarakat, dengan atau tanpa disabilitas. Yang diubah adalah dukungannya, bukan keinginannya.
+
+# d06 hak
+S Kato-san beberapa kali turun dari ranjang di malam hari dan hampir jatuh. Seorang rekan mengusulkan memasang pagar di semua sisi ranjang.
+? Apa yang paling tepat?
++ Cari tahu kenapa ia bangun, lalu bahas dengan tim
+x Pasang pagar di semua sisi karena tujuannya mencegah jatuh
+x Pasang pagar di semua sisi, tapi hanya pada malam hari
+x Pakaikan sabuk pinggang yang longgar supaya ia tidak sakit
+= Memagari semua sisi ranjang atau mengikat adalah 身体拘束 (pengekangan), yang pada dasarnya dilarang walaupun niatnya baik. Ia mungkin bangun karena ingin ke toilet, haus, atau sakit. Contoh cara lain: ranjang direndahkan dan ia diajak ke toilet sebelum tidur.
+
+# d07 hak
+S Kamu melihat rekanmu mencubit lengan seorang pengguna. Ia berkata, “Cuma sekali ini. Jangan bilang siapa-siapa, ya.”
+? Apa yang paling tepat?
++ Segera melapor ke atasan
+x Melihat dulu apakah kejadiannya terulang
+x Menegurnya baik-baik dan menyimpan rahasianya
+x Menanyakan ke pengguna apakah ia mau memaafkan
+= Ini 虐待 (kekerasan). Yang melihat wajib melapor, walaupun hanya sekali dan pelakunya teman. Menunggu berarti membiarkan korban dalam bahaya.
+
+# d08 tular
+S Setelah mengganti popok Ito-san, kamu akan mengganti popok Mori-san di kamar yang sama. Sarung tanganmu tidak terlihat kotor.
+? Apa yang dilakukan sebelum menyentuh Mori-san?
++ Lepas, cuci tangan, lalu pakai yang baru
+x Semprot sarung tangan itu dengan alkohol, lalu lanjutkan
+x Pakai sarung tangan baru di atas yang lama
+x Lanjutkan, karena sarung tangannya masih bersih
+= Kuman tidak terlihat. Satu orang, satu pasang. Tangan tetap dicuci karena sarung tangan bisa bocor dan tangan bisa kotor saat melepasnya.
+
+# d09 tular
+S Norovirus sedang menyebar di panti. Seorang pengguna muntah di lantai ruang makan.
+? Setelah memakai pelindung sekali pakai, bagaimana membersihkannya?
++ Angkat muntahan, lalu disinfeksi dengan klorin encer
+x Angkat muntahan, lalu semprot dengan alkohol untuk tangan
+x Tunggu sampai kering, lalu sedot dengan penyedot debu
+x Siram dengan banyak air, lalu dorong dengan alat pel
+= Alkohol kurang ampuh untuk norovirus, jadi dipakai klorin encer (次亜塩素酸ナトリウム). Muntahan kering beterbangan dan bisa terhirup, dan siraman air menyebarkannya.
+
+# d10 darurat
+S Saat Aoki-san akan duduk, kursi rodanya bergeser karena rem belum dikunci. Kamu sempat menahannya, dan ia tidak terluka.
+? Apa yang dilakukan setelah memastikan ia baik-baik saja?
++ Melaporkannya sebagai ヒヤリハット
+x Mencatatnya hanya kalau keluarganya bertanya
+x Cukup mengingatnya supaya kamu tidak mengulanginya
+x Tidak perlu apa-apa karena tidak ada yang terluka
+= Kejadian hampir celaka dilaporkan supaya seluruh tim bisa mencegahnya. Tujuannya bukan mencari siapa yang salah.
+
+# t01 vital,gejala
+S Hari ini panas. Kobayashi-san bilang tidak haus, tapi bibirnya kering dan air seninya sedikit dan pekat.
+? Mana perkiraan dan tindakan yang paling tepat?
++ Dehidrasi: tawarkan minum dan lapor ke perawat
+x Kelelahan: biarkan tidur dan lihat lagi besok pagi
+x Bengkak: kurangi minumnya dan angkat kedua kakinya
+x Masuk angin: tambah selimut dan hangatkan kamarnya
+= Lansia kurang merasa haus, jadi jangan hanya mengandalkan ucapannya. Bibir kering dan air seni yang sedikit dan pekat adalah tanda 脱水 (dehidrasi).
+
+# t02 vital
+S Kimura-san tidak bisa mengubah posisi sendiri. Sejak tadi ia berbaring miring ke kanan.
+? Bagian mana yang sekarang paling berisiko terkena luka tekan (褥瘡)?
++ Pinggul samping kanan
+x Tulang ekor
+x Kedua tulang belikat
+x Tumit bagian belakang
+= Risiko tertinggi ada di tulang menonjol yang sedang menahan berat badan. Saat miring ke kanan, itu pinggul samping kanan. Tulang ekor, belikat, dan tumit berisiko saat berbaring telentang.
+
+# t03 gejala
+S Kotoran Abe-san hari ini hitam seperti aspal. Ia bilang perutnya tidak sakit.
+? Apa yang paling tepat?
++ Jangan disiram dulu, panggil perawat
+x Siram, lalu laporkan saat pergantian shift
+x Siram, lalu tambah sayur saat makan siang
+x Siram, lalu tulis “buang air normal” di catatan
+= Kotoran hitam seperti aspal bisa berarti perdarahan di lambung atau usus. Perawat perlu melihatnya langsung, walaupun ia tidak merasa sakit.
+
+# t04 gejala
+S Karena flu, Hayashi-san berbaring selama tiga minggu. Flunya sudah sembuh dan dokter mengizinkannya bangun, tapi ia sulit berdiri dan tidak nafsu makan.
+? Apa penyebab yang paling mungkin?
++ Terlalu lama tidak bergerak
+x Kumannya masih tersisa di tubuh
+x Penuaan biasa yang tidak bisa dicegah
+x Gejala awal demensia yang baru muncul
+= Ini 廃用症候群 (haiyō shōkōgun): otot dan organ melemah karena lama tidak dipakai. Mulai dari duduk di tepi ranjang dan makan di meja, sesuai arahan perawat.
+
+# t05 jenis
+S Okada-san sering berkata ada anak kecil duduk di sudut kamar, padahal tidak ada siapa-siapa. Langkahnya kecil dan kaku, dan ia sering jatuh.
+? Jenis demensia mana yang paling cocok dengan tanda ini?
++ レビー小体型 (Lewy body)
+x アルツハイマー型 (Alzheimer)
+x 血管性 (pembuluh darah)
+x 前頭側頭型 (frontotemporal)
+= Melihat benda yang tidak ada ditambah gerak kaku seperti Parkinson adalah ciri khas レビー小体型. Karena mudah jatuh, lantai dan jalurnya perlu dijaga tetap aman.
+
+# t06 jenis
+? Demensia punya gejala inti (中核症状) dan gejala perilaku (BPSD). Mana yang termasuk gejala inti?
++ Lupa bahwa ia baru saja sarapan
+x Marah saat diajak mandi oleh staf baru
+x Berjalan bolak-balik di lorong pada malam hari
+x Cemas dan menangis kalau ditinggal sendirian
+= Gejala inti muncul langsung karena sel otak rusak, misalnya lupa. Marah, berkeliaran, dan cemas adalah BPSD, yang bisa berkurang kalau lingkungan dan cara kita berubah.
+
+# k01 demensia,jenis
+S Setiap sore Ueda-san yang mengalami demensia berkata, “Saya mau pulang. Anak saya menunggu.” Anaknya sudah berumur 50 tahun.
+? Jawaban mana yang paling tepat?
++ “Anda khawatir pada anak Anda, ya? Ceritakan tentang dia.”
+x “Anak Anda sudah 50 tahun. Sekarang ini rumah Anda.”
+x “Iya, nanti malam kita pulang naik mobil, ya.”
+x “Tunggu sebentar, ya. Saya sedang sibuk sekali sekarang.”
+= Terima perasaannya dulu tanpa membantah dan tanpa membuat janji palsu. Bercerita tentang anaknya sering membuatnya lebih tenang.
+
+# k02 bicara
+S Telinga kanan Nakamura-san hampir tidak mendengar. Telinga kirinya masih bisa mendengar suara biasa.
+? Bagaimana cara bicara yang paling tepat?
++ Dari depan agak ke kiri, pelan dan jelas
+x Dari dekat telinga kanan, dengan suara sangat keras
+x Dari belakang, supaya ia tidak perlu menoleh
+x Dari depan memakai masker, dengan kalimat panjang
+= Pakai telinga yang masih baik, dan biarkan ia melihat gerak bibirmu. Berteriak membuat suara pecah dan terdengar seperti marah.
+
+# k03 bicara
+S Setelah stroke, Endo-san mengerti ucapanmu, tapi sulit mengeluarkan kata (失語症). Kamu ingin tahu minuman yang ia mau.
+? Cara bertanya mana yang paling mudah ia jawab?
++ Tunjukkan gambar teh dan kopi, lalu tanya, “Mau teh?”
+x Tanya, “Hari ini Anda ingin minum apa?”, lalu tunggu
+x Minta ia menuliskan nama minuman yang ia mau
+x Pilihkan teh supaya ia tidak perlu bersusah payah menjawab
+= Pertanyaan yang cukup dijawab dengan mengangguk atau menunjuk paling mudah baginya. Pada 失語症, menulis sering ikut sulit. Memilihkan sendiri menghilangkan haknya untuk memilih.
+
+# k04 demensia
+S Suami Sakamoto-san baru meninggal. Ia bercerita sambil menangis.
+? Sikap mana yang menunjukkan 傾聴 (keichō)?
++ Duduk di sampingnya dan mendengarkan sampai selesai
+x Berkata, “Jangan menangis. Anda harus kuat.”
+x Mengganti topik ke acara televisi supaya ia lupa sedihnya
+x Bercerita tentang pengalamanmu kehilangan keluarga
+= 傾聴 berarti mendengarkan perasaannya tanpa memotong, menilai, atau buru-buru menghibur. Diam bersama juga termasuk mendengarkan.
+
+# b01 pindah
+S Sisi kanan tubuh Kudo-san lumpuh. Ia duduk di tepi ranjang dan akan pindah ke kursi roda.
+? Di mana kursi rodanya diletakkan?
++ Di sebelah kirinya, dekat ranjang
+x Di sebelah kanannya, dekat ranjang
+x Tepat di depannya, menghadap ke arahnya
+x Di sebelah kanannya, sekitar satu meter dari ranjang
+= Letakkan di sisi sehat (健側), jadi tangan dan kaki kirinya bisa menahan badan saat berputar.
+
+# b02 pindah
+S Kaki kiri Ota-san lumpuh. Ia memegang tongkat di tangan kanan dan akan <b>naik</b> tangga.
+? Bagaimana urutannya?
++ Tongkat, kaki kanan, kaki kiri
+x Tongkat, kaki kiri, kaki kanan
+x Kaki kiri, tongkat, kaki kanan
+x Kaki kanan, kaki kiri, tongkat
+= Naik: tongkat, kaki sehat, kaki lumpuh. Turun: tongkat, kaki lumpuh, kaki sehat. Kaki sehat yang kuat mengangkat badan ke atas. Pendamping berdiri satu anak tangga di bawahnya.
+
+# b03 pindah,prinsip
+S Sudah waktunya makan siang. Kamu datang untuk memindahkan Matsui-san yang sedang berbaring dengan mata terbuka.
+? Apa yang dilakukan paling dulu?
++ Sapa, jelaskan tujuanmu, dan minta persetujuannya
+x Pasang sepatunya supaya nanti lebih cepat
+x Naikkan sandaran ranjang sambil menyapanya
+x Selipkan tanganmu ke bawah bahunya pelan-pelan
+= Semua bantuan dimulai dengan memeriksa keadaan, menjelaskan, dan mendapat persetujuan. Digerakkan tiba-tiba membuatnya kaget dan merasa diperlakukan seperti barang.
+
+# b04 pindah
+S Kamu baru mendudukkan Matsui-san di tepi ranjang. Wajahnya pucat dan ia bilang pusing.
+? Apa yang dilakukan lebih dulu?
++ Baringkan lagi, lihat keadaannya, dan panggil perawat
+x Cepat pindahkan ke kursi roda supaya ia bisa bersandar
+x Bantu ia berdiri supaya darahnya mengalir ke kaki
+x Beri minum air dingin sambil ia tetap duduk
+= Tekanan darahnya mungkin turun karena bangun terlalu cepat (起立性低血圧). Berbaring membantu darah kembali ke otak. Memindahkannya saat pusing bisa membuatnya jatuh.
+
+# b05 pindah
+S Kamu mendorong pengguna dengan kursi roda dan harus menuruni jalan miring yang curam.
+? Cara mana yang paling aman?
++ Mundur pelan sambil melihat ke belakang
+x Maju pelan sambil menahan pegangan kuat-kuat
+x Maju dengan rem parkir ditarik setengah
+x Mundur sambil terus menatap wajah pengguna
+= Kalau maju, ia bisa merosot dan jatuh ke depan. Dengan mundur, badanmu menahan kursinya. Pastikan arah belakangmu aman.
+
+# b06 harian
+S Lengan kiri Shibata-san lumpuh. Ia akan mengganti kemeja berkancing depan.
+? Bagaimana urutannya?
++ Lepas dari kanan, pakai dari kiri
+x Lepas dari kiri, pakai dari kanan
+x Lepas dari kanan, pakai dari kanan
+x Lepas dari kiri, pakai dari kiri
+= 脱健着患 (dakken chakkan): lepas dari sisi sehat, pakai dari sisi lumpuh. Lengan yang lumpuh jadi tidak perlu ditarik atau ditekuk paksa.
+
+# b07 harian
+S Kamu akan membantu seorang pengguna mandi dengan pancuran.
+? Bagaimana cara memulainya?
++ Cek suhu dengan tanganmu, lalu siram dari ujung kaki
+x Cek suhu dengan tanganmu, lalu siram dari dada
+x Lihat angka di pengatur suhu, lalu siram dari kepala
+x Minta pengguna mengecek lebih dulu, lalu siram dari bahu
+= Kamu yang mengecek lebih dulu, baru pengguna. Mulai dari ujung kaki atau tangan menuju tengah badan supaya jantungnya tidak kaget. Kalau lumpuh satu sisi, mulai dari sisi yang sehat, karena sisi lumpuh sulit merasakan panas.
+
+# b08 harian,vital
+S Sebentar lagi giliran mandi Goto-san. Wajahnya merah, dan tekanan darahnya jauh lebih tinggi dari biasanya.
+? Apa yang paling tepat?
++ Tunda dulu dan laporkan ke perawat
+x Mandikan sebentar saja, sekitar lima menit
+x Mandikan dengan air yang lebih dingin
+x Ukur ulang setelah mandi supaya hasilnya lebih tenang
+= Mandi mengubah tekanan darah dan membebani jantung. Kalau tanda vitalnya berbeda dari biasa, mandi ditunda sampai perawat memutuskan. Badannya bisa diseka dulu.
+
+# b09 darurat
+S Kamu menemukan Maeda-san terbaring di lantai kamarnya. Ia sadar, tapi mengeluh pinggulnya sakit.
+? Apa yang dilakukan lebih dulu?
++ Jangan gerakkan, tetap di dekatnya, dan panggil perawat
+x Angkat ke ranjang bersama rekan supaya ia lebih nyaman
+x Bantu duduk pelan-pelan, lalu tanya kenapa ia jatuh
+x Tinggalkan sebentar untuk menulis laporan kejadian
+= Pinggulnya mungkin patah, dan menggerakkannya bisa memperparah. Laporan ditulis setelah ia ditangani.
+
+# b10 harian
+S Shimizu-san bisa duduk stabil di toilet. Ia berkata, “Tolong tinggalkan saya sendiri.”
+? Apa yang paling tepat?
++ Letakkan bel di dekatnya, lalu tunggu di luar pintu
+x Tetap berdiri di depannya supaya ia tidak jatuh
+x Tunggu di luar dengan pintu dibiarkan terbuka
+x Kembali ke ruang staf dan cek lagi 30 menit kemudian
+= Privasi dan keselamatan dijaga sekaligus: pintu tertutup, bel bisa ia jangkau, dan kamu cukup dekat untuk segera datang.
+
+# b11 harian
+S Minggu ini Takagi-san dua kali mengompol sebelum sampai di toilet. Ia terlihat malu.
+? Apa yang sebaiknya dicoba lebih dulu?
++ Catat jam buang airnya dan ajak ia sebelum waktunya
+x Pakaikan popok supaya ia tidak perlu malu lagi
+x Kurangi minumnya mulai siang hari
+x Ingatkan ia supaya lain kali lebih cepat bilang
+= Kenali dulu polanya. Memakaikan popok terlalu cepat mengurangi kemandirian, dan mengurangi minum bisa membuatnya dehidrasi.
+
+# b12 mulut
+S Hasegawa-san makan di kursi. Badannya melorot, dan kedua kakinya menggantung.
+? Apa yang diperbaiki sebelum mulai makan?
++ Dudukkan tegak sampai kedua kakinya menapak
+x Rebahkan sandarannya supaya ia tidak melorot lagi
+x Tinggikan mejanya supaya makanan dekat ke mulut
+x Biarkan, asalkan suapannya kecil dan pelan
+= Duduk dalam, telapak kaki menapak, badan sedikit condong ke depan, dan dagu ditarik. Posisi melorot membuat dagu terangkat dan makanan mudah masuk ke saluran napas.
+
+# b13 mulut,harian
+S Sisi kanan wajah dan tubuh Noguchi-san lumpuh. Kamu membantunya makan.
+? Ke mana sendoknya diarahkan?
++ Ke sisi kiri mulutnya
+x Ke sisi kanan mulutnya
+x Ke pangkal lidah, supaya mudah ditelan
+x Bergantian ke kiri dan kanan
+= Masukkan dari sisi sehat, karena ia bisa merasakan dan mengunyah di sana. Di sisi lumpuh, makanan mudah tertinggal. Setelah makan, periksa bagian dalam pipi kanannya.
+
+# b14 mulut
+S Di tengah makan, Hasegawa-san batuk-batuk. Setelah itu suaranya terdengar basah, seperti ada cairan di tenggorokan.
+? Apa yang paling tepat?
++ Hentikan makan, minta ia batuk lagi, dan panggil perawat
+x Beri air putih supaya sisa makanannya turun
+x Tepuk punggungnya, lalu lanjutkan dengan suapan kecil
+x Tunggu sampai tenang, lalu lanjutkan dengan makanan cair
+= Suara basah setelah makan adalah tanda makanan atau cairan mungkin masuk ke saluran napas (誤嚥). Air putih justru paling mudah masuk ke sana. Batuk membantu mengeluarkannya.
+
+# b15 mulut
+S Kondo-san selesai makan siang dan ingin langsung berbaring.
+? Apa yang paling tepat?
++ Bersihkan mulutnya dan ajak duduk sekitar 30 menit
+x Baringkan telentang tanpa bantal supaya perutnya lega
+x Baringkan miring ke kanan, lalu bersihkan mulutnya
+x Ajak ia langsung berjalan cepat supaya makanannya turun
+= Kalau langsung berbaring, makanan bisa naik lagi dan masuk ke paru-paru. Mulut yang bersih mengurangi kuman penyebab radang paru.
+
+# b16 mulut
+S Sebelum tidur, kamu membantu Uchida-san melepas gigi palsu penuh, atas dan bawah.
+? Cara mana yang benar?
++ Lepas dari bawah, sikat, simpan di dalam air
+x Lepas dari atas, sikat, simpan di dalam air
+x Lepas dari bawah, sikat, simpan dalam keadaan kering
+x Lepas dari atas, rendam di air panas, lalu keringkan
+= Dilepas dari bawah, dipasang dari atas. Gigi palsu bisa retak kalau kering dan berubah bentuk kena air panas.
+
+# b17 demensia
+S Fukuda-san yang mengalami demensia sudah empat hari tidak mandi. Saat diajak, ia berkata, “Tadi pagi saya sudah mandi.”
+? Apa yang paling tepat?
++ Terima dulu, lalu ajak lagi nanti dengan cara lain
+x Tunjukkan catatan bahwa ia belum mandi empat hari
+x Ajak dua staf untuk menuntunnya ke kamar mandi
+x Hapus jadwal mandinya sampai ia meminta sendiri
+= Membuktikan ia salah atau memaksanya membuat ia makin menolak. Coba waktu lain, orang lain, atau ajakan lain, misalnya merendam kaki.
+
+# b18 demensia
+S Dua puluh menit setelah makan siang, Harada-san yang mengalami demensia berkata, “Saya belum diberi makan.”
+? Jawaban mana yang paling tepat?
++ “Anda lapar, ya? Mau minum teh dulu bersama saya?”
+x “Anda baru makan 20 menit yang lalu, bukan?”
+x “Baik, ini satu porsi makan siang lagi.”
+x “Coba tanya teman semeja Anda tadi.”
+= Baginya, belum makan adalah kenyataan. Terima rasa laparnya, lalu alihkan dengan minuman. Memberi satu porsi lagi bisa mengganggu kesehatannya.
+
+# b19 vital
+S Saat membantu mandi, kamu melihat tulang ekor Fujita-san merah. Merahnya tidak hilang setelah ditekan jari.
+? Apa yang paling tepat?
++ Hindari tekanan di bagian itu dan lapor ke perawat
+x Pijat pelan bagian itu supaya darahnya lancar
+x Oleskan salep yang ada di laci kamarnya
+x Tunggu sampai besok, lalu lihat apakah merahnya hilang
+= Merah yang tidak hilang saat ditekan adalah tahap awal 褥瘡. Pijatan merusak jaringan di bawahnya, dan memilih obat bukan wewenang staf kaigo.
+
+# b20 darurat
+S Saat makan mochi, seorang pengguna tiba-tiba memegang lehernya. Ia sadar, tapi tidak bisa bicara atau batuk.
+? Apa yang dilakukan?
++ Panggil bantuan dan pukul punggung di antara belikatnya
+x Beri air sedikit demi sedikit supaya mochinya turun
+x Baringkan telentang dan tunggu perawat datang
+x Masukkan jari ke tenggorokannya untuk mengambil mochi
+= Tidak bisa bicara atau batuk berarti jalan napasnya tertutup, dan setiap detik berharga. Minta orang lain menelepon 119. Air dan jari bisa mendorong mochi makin dalam.
+
+# p01 pindah
+G jalan
+S Gambar dilihat dari atas, dan pengguna berjalan ke arah panah. Sisi yang diarsir lumpuh.
+? Di mana pendamping berdiri?
++ C
+x A
+x B
+x D
+= C, di sisi lumpuh dan sedikit di belakang. Orang paling mudah jatuh ke sisi yang lemah, dan dari situ kamu bisa menopangnya tanpa menghalangi langkah dan tongkatnya.
+
+# p02 pindah
+G berdiri
+S Pengguna di gambar akan berdiri dari kursi roda.
+? Apa yang harus dibereskan dulu?
++ Angkat pijakan kaki dan tapakkan kakinya di lantai
+x Buka rem supaya kursinya bisa mundur sendiri
+x Dorong punggungnya rapat ke sandaran
+x Tinggikan pijakan supaya lututnya lebih tertekuk
+= Remnya sudah terkunci, tapi kakinya masih di atas pijakan. Kalau ia berdiri di situ, kursi rodanya terjungkal ke depan.
+
+# p03 mulut
+G posisi
+? Mana posisi makan yang paling aman?
++ B
+x A
+x C
+x D
+= B: duduk dalam, telapak kaki menapak, dan dagu sedikit menunduk. Di A dagunya terangkat, di C badannya rebah, dan di D kakinya menggantung.
+
+# p04 vital
+G telentang
+S Pengguna ini tidak bisa mengubah posisinya sendiri dan sudah lama berbaring telentang.
+? Titik mana yang paling perlu kamu periksa?
++ C
+x A
+x B
+x D
+= C, tulang ekor. Di sana berat badan paling banyak menekan saat telentang, jadi paling sering terkena 褥瘡. Dada, perut, dan lutut depan tidak menahan berat badan.
+
+# p05 bicara
+G nampan
+S Ogawa-san tidak bisa melihat. Kamu menjelaskan letak makanan di nampannya.
+? Kalimat mana yang sesuai dengan gambar?
++ “Sup ada di arah jam 5.”
+x “Nasi ada di arah jam 5.”
+x “Ikan ada di arah jam 6.”
+x “Teh ada di arah jam 9.”
+= Bayangkan nampan sebagai jam yang dilihat pengguna, dengan jam 6 paling dekat ke badannya. Nasi di jam 7, sup di jam 5, ikan di jam 12, dan teh di jam 3.
+
+# jk01 jepang-kata
+S {田中|たなか}さんは、おとといから{便秘|べんぴ}です。
+? 「{便秘|べんぴ}」と{同|おな}じ{意味|いみ}を{選|えら}んでください。
++ {便|べん}が{出|で}ないこと
+x {熱|ねつ}が{高|たか}いこと
+x {食欲|しょくよく}がないこと
+x {夜|よる}、{眠|ねむ}れないこと
+= 便秘 (benpi) berarti sembelit. Kebalikannya 下痢 (geri), diare.
+
+# jk02 jepang-kata
+S {木村|きむら}さんの{体位変換|たいいへんかん}をお{願|ねが}いします。
+? 「{体位変換|たいいへんかん}」と{同|おな}じ{意味|いみ}を{選|えら}んでください。
++ {体|からだ}の{向|む}きを{変|か}えること
+x {体|からだ}をタオルでふくこと
+x {体|からだ}の{熱|ねつ}を{測|はか}ること
+x {体|からだ}の{重|おも}さを{測|はか}ること
+= 体位変換 (taii henkan) adalah mengubah posisi tubuh untuk mencegah luka tekan. Suhu tubuh 体温, berat badan 体重, menyeka badan 清拭.
+
+# jk03 jepang-kata
+S {佐藤|さとう}さんは、お{茶|ちゃ}を{飲|の}むとき、{誤嚥|ごえん}に{注意|ちゅうい}してください。
+? 「{誤嚥|ごえん}」と{同|おな}じ{意味|いみ}を{選|えら}んでください。
++ {飲|の}み{物|もの}が{気管|きかん}に{入|はい}ること
+x {飲|の}み{物|もの}をこぼすこと
+x {飲|の}み{物|もの}で{口|くち}をやけどすること
+x {飲|の}み{物|もの}をたくさん{残|のこ}すこと
+= 誤嚥 (goen): makanan atau minuman masuk ke 気管 (saluran napas), bukan ke 食道 (kerongkongan).
+
+# jk04 jepang-kata
+S タインさん、{申|もう}し{送|おく}りをお{願|ねが}いします。
+? 「{申|もう}し{送|おく}り」と{同|おな}じ{意味|いみ}を{選|えら}んでください。
++ {次|つぎ}の{人|ひと}に{仕事|しごと}の{情報|じょうほう}を{伝|つた}えること
+x {次|つぎ}の{部屋|へや}に{荷物|にもつ}を{運|はこ}ぶこと
+x {利用者|りようしゃ}を{家|いえ}まで{送|おく}ること
+x {家族|かぞく}に{手紙|てがみ}を{送|おく}ること
+= 申し送り (mōshiokuri) adalah serah terima informasi ke shift berikutnya. Huruf 送 memang berarti mengirim, tapi di sini yang disampaikan adalah informasi.
+
+# jk05 jepang-kata
+S {鈴木|すずき}さんの{足|あし}に、むくみがあります。
+? 「むくみ」と{同|おな}じ{意味|いみ}を{選|えら}んでください。
++ {水分|すいぶん}がたまって、ふくらむこと
+x {皮膚|ひふ}が{赤|あか}くなって、かゆいこと
+x {力|ちから}が{入|はい}らなくて、{動|うご}かないこと
+x {切|き}って、{血|ち}が{出|で}ること
+= むくみ (mukumi) atau 浮腫 (fushu) adalah bengkak karena cairan. Sering muncul di kaki.
+
+# jp01 jepang-percakapan
+S {介護職|かいごしょく}：{山本|やまもと}さん、お{茶|ちゃ}とコーヒー、どちらがいいですか。<br>{山本|やまもと}さん：コーヒーがいいけど、{夜|よる}、{眠|ねむ}れなくなるから、お{茶|ちゃ}にします。<br>{介護職|かいごしょく}：{温|あたた}かいお{茶|ちゃ}と{冷|つめ}たいお{茶|ちゃ}がありますよ。<br>{山本|やまもと}さん：{冷|つめ}たいのをお{願|ねが}いします。
+? {会話|かいわ}の{内容|ないよう}が{正|ただ}しいものを{選|えら}んでください。
++ {山本|やまもと}さんは、{冷|つめ}たいお{茶|ちゃ}を{飲|の}みます。
+x {山本|やまもと}さんは、{温|あたた}かいお{茶|ちゃ}を{飲|の}みます。
+x {山本|やまもと}さんは、{冷|つめ}たいコーヒーを{飲|の}みます。
+x {山本|やまもと}さんは、{温|あたた}かいコーヒーを{飲|の}みます。
+= Ia menyebut kopi dulu, tapi akhirnya memilih teh (お茶にします), lalu yang dingin (冷たいの).
+
+# jp02 jepang-percakapan
+S {利用者|りようしゃ}さんを、ベッドから{車|くるま}いすに{移|うつ}します。
+? はじめに{何|なん}と{言|い}いますか。
++ {車|くるま}いすに{移|うつ}りましょう。よろしいですか。
+x {車|くるま}いすに{乗|の}せますから、{動|うご}かないでください。
+x {時間|じかん}がないので、{早|はや}く{車|くるま}いすに{乗|の}ってください。
+x {車|くるま}いすに{乗|の}りましたか。よかったですね。
+= Jelaskan yang akan dilakukan dan minta persetujuan: よろしいですか. Pilihan kedua dan ketiga adalah perintah, dan pilihan terakhir diucapkan setelah selesai.
+
+# jp03 jepang-percakapan
+S {介護職|かいごしょく}：{着替|きが}えをしましょう。{痛|いた}いところはありませんか。<br>{林|はやし}さん：{左|ひだり}の{肩|かた}が{少|すこ}し{痛|いた}いです。<br>{介護職|かいごしょく}：では、{右|みぎ}のそでから{脱|ぬ}ぎましょう。{左|ひだり}はゆっくりお{手伝|てつだ}いします。<br>{林|はやし}さん：はい、お{願|ねが}いします。
+? {会話|かいわ}の{内容|ないよう}が{正|ただ}しいものを{選|えら}んでください。
++ {林|はやし}さんは、{右|みぎ}のそでから{服|ふく}を{脱|ぬ}ぎます。
+x {林|はやし}さんは、{左|ひだり}のそでから{服|ふく}を{脱|ぬ}ぎます。
+x {林|はやし}さんは、{右|みぎ}の{肩|かた}が{痛|いた}いです。
+x {林|はやし}さんは、{今日|きょう}は{着替|きが}えをしません。
+= Yang sakit bahu kiri, jadi mulai melepas dari lengan kanan yang sehat. Sama dengan prinsip 脱健着患.
+
+# jp04 jepang-percakapan
+S {利用者|りようしゃ}さん：すみません、{朝|あさ}からおなかが{痛|いた}いんです。
+? {何|なん}と{答|こた}えますか。
++ どのあたりが{痛|いた}いですか。{看護師|かんごし}さんも{呼|よ}びますね。
+x {大丈夫|だいじょうぶ}です。すぐに{治|なお}りますから、{寝|ね}ていてください。
+x {昨日|きのう}、たくさん{食|た}べたからですよ。{気|き}をつけてください。
+x {私|わたし}の{薬|くすり}をあげますから、{水|みず}と{一緒|いっしょ}に{飲|の}んでください。
+= Tanyakan letak sakitnya dan panggil perawat. Jangan bilang pasti sembuh, jangan menyalahkan, dan jangan memberi obat sendiri.
+
+# jp05 jepang-percakapan
+S リーダー：リンさん、{木村|きむら}さんのお{風呂|ふろ}は{終|お}わりましたか。<br>リン：いいえ。{今朝|けさ}、{熱|ねつ}が37.8{度|ど}あったので、{看護師|かんごし}さんに{相談|そうだん}して、{今日|きょう}はやめました。<br>リーダー：そうですか。じゃあ、{体|からだ}をふいてあげてください。<br>リン：はい。{昼|ひる}ご{飯|はん}の{後|あと}でします。
+? リンさんは、これから{何|なに}をしますか。
++ {昼|ひる}ご{飯|はん}の{後|あと}で、{木村|きむら}さんの{体|からだ}をふきます。
+x {昼|ひる}ご{飯|はん}の{後|あと}で、{木村|きむら}さんをお{風呂|ふろ}に{入|い}れます。
+x {昼|ひる}ご{飯|はん}の{前|まえ}に、{看護師|かんごし}さんに{相談|そうだん}します。
+x {昼|ひる}ご{飯|はん}の{前|まえ}に、{木村|きむら}さんの{体|からだ}をふきます。
+= Mandi dibatalkan karena demam. Menghubungi perawat sudah dilakukan (相談して). Yang belum adalah menyeka badan, setelah makan siang (昼ご飯の後で).
+
+# jd01 jepang-dokumen
+S {名前|なまえ}：{中村|なかむら}さん<br>22:00　{眠|ねむ}っている。<br>1:30　トイレに{行|い}くために{起|お}きる。{歩行器|ほこうき}で{歩|ある}く。{少|すこ}しふらついたので、{職員|しょくいん}がいっしょに{行|い}く。<br>1:45　ベッドに{戻|もど}る。<br>5:50　{起|お}きる。
+? {夜|よる}の{記録|きろく}です。{内容|ないよう}が{正|ただ}しいものを{選|えら}んでください。
++ {中村|なかむら}さんは、{夜|よる}、トイレに1{回|かい}{行|い}きました。
+x {中村|なかむら}さんは、{朝|あさ}まで{一度|いちど}も{起|お}きませんでした。
+x {中村|なかむら}さんは、{車|くるま}いすでトイレに{行|い}きました。
+x {中村|なかむら}さんは、6{時|じ}すぎに{起|お}きました。
+= Catatan menulis ia bangun pukul 1:30 untuk ke toilet memakai 歩行器 (alat bantu jalan), ditemani staf, lalu bangun pukul 5:50.
+
+# jd02 jepang-dokumen
+S <table><tr><th></th><th>{主食|しゅしょく}</th><th>{副食|ふくしょく}</th><th>{水分|すいぶん}</th></tr><tr><th>{朝|あさ}</th><td>10{割|わり}</td><td>5{割|わり}</td><td>200mL</td></tr><tr><th>{昼|ひる}</th><td>5{割|わり}</td><td>10{割|わり}</td><td>150mL</td></tr><tr><th>{夕|ゆう}</th><td>3{割|わり}</td><td>3{割|わり}</td><td>180mL</td></tr></table>
+? {食事|しょくじ}の{記録|きろく}です。{内容|ないよう}が{正|ただ}しいものを{選|えら}んでください。
++ {昼|ひる}は、おかずを{全部|ぜんぶ}{食|た}べました。
+x {朝|あさ}は、ご{飯|はん}を{半分|はんぶん}{残|のこ}しました。
+x {夕|ゆう}は、おかずを{全部|ぜんぶ}{残|のこ}しました。
+x {水分|すいぶん}は、{昼|ひる}がいちばん{多|おお}いです。
+= 主食 adalah nasi atau roti, 副食 adalah lauk (おかず). Siang 副食 10割, jadi lauknya habis. Pagi yang tersisa setengah adalah lauk, bukan nasi.
+
+# jd03 jepang-dokumen
+S <b>お{知|し}らせ</b><br>12{月|がつ}10{日|か}のお{風呂|ふろ}は、{午前|ごぜん}10{時|じ}からです。いつもは{午後|ごご}2{時|じ}からです。<br>12{月|がつ}17{日|にち}からは、いつもの{時間|じかん}に{戻|もど}ります。
+? {内容|ないよう}が{正|ただ}しいものを{選|えら}んでください。
++ 12{月|がつ}10{日|か}は、{午前|ごぜん}にお{風呂|ふろ}に{入|はい}ります。
+x 12{月|がつ}17{日|にち}は、{午前|ごぜん}にお{風呂|ふろ}に{入|はい}ります。
+x 12{月|がつ}10{日|か}は、お{風呂|ふろ}に{入|はい}ることができません。
+x お{風呂|ふろ}の{時間|じかん}は、これからずっと{午前|ごぜん}です。
+= Hanya tanggal 10 yang pindah ke pagi. Mulai tanggal 17 kembali ke jam biasa (いつもの時間), yaitu 午後2時.
+
+# jd04 jepang-dokumen
+S {名前|なまえ}：{石田|いしだ}さん（{右片麻痺|みぎかたまひ}）<br>{歩行|ほこう}：つえを{使|つか}う。{階段|かいだん}は{職員|しょくいん}がいっしょに{行|い}く。<br>{着替|きが}え：{自分|じぶん}でできる。ボタンだけ{手伝|てつだ}う。<br>{食事|しょくじ}：{左手|ひだりて}でスプーンを{使|つか}う。
+? {内容|ないよう}が{正|ただ}しいものを{選|えら}んでください。
++ {石田|いしだ}さんは、ボタンをとめるとき、{手伝|てつだ}いが{必要|ひつよう}です。
+x {石田|いしだ}さんは、{着替|きが}えるとき、{全部|ぜんぶ}{手伝|てつだ}いが{必要|ひつよう}です。
+x {石田|いしだ}さんは、{階段|かいだん}を{一人|ひとり}で{上|あ}がることができます。
+x {石田|いしだ}さんは、{食事|しょくじ}のとき、{右手|みぎて}を{使|つか}います。
+= ボタンだけ手伝う berarti hanya kancingnya yang dibantu. Kata だけ (hanya) sering jadi kunci jawaban.
+
+# jd05 jepang-dokumen
+S <b>ヒヤリハット{報告書|ほうこくしょ}</b><br>{時間|じかん}：15:20　{場所|ばしょ}：{食堂|しょくどう}<br>{内容|ないよう}：{小林|こばやし}さんがいすから{立|た}つとき、{前|まえ}に{倒|たお}れそうになった。{職員|しょくいん}が{支|ささ}えたので、けがはなかった。<br>{原因|げんいん}：{床|ゆか}がお{茶|ちゃ}でぬれていた。<br>{対策|たいさく}：{床|ゆか}がぬれたら、すぐにふく。
+? {内容|ないよう}が{正|ただ}しいものを{選|えら}んでください。
++ {床|ゆか}がぬれていたので、{危|あぶ}なかったです。
+x {小林|こばやし}さんは{倒|たお}れて、けがをしました。
+x {職員|しょくいん}は、{小林|こばやし}さんのそばにいませんでした。
+x {小林|こばやし}さんは、いすに{座|すわ}るとき、{倒|たお}れそうになりました。
+= 倒れそうになった berarti hampir jatuh, bukan jatuh. Penyebabnya (原因) lantai basah karena teh.
