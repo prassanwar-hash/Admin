@@ -11,6 +11,8 @@ if(v[0]==='~'){const m=s.match(/^<b>[^<]*<\/b>( \([^)]*\))?/);if(!m){lapor(n,'~ 
 const a=s.match(/<a [^>]*>/g)||[];let i=0;v=v.replace(/<a>/g,()=>a[i++]||'<RUSAK>');
 const jp=s.match(/^<b lang="ja">.*?<\/b><br>/);if(jp)v=jp[0].replace('インドネシア語',JP[k])+v;
 if(k!=='id')v=v.replace('jft-basic/id/about/','jft-basic/');
+// Angka Myanmar disamakan ke 0-9, sama seperti di soal dan dokumen Jepang
+if(k==='my')v=v.replace(/[၀-၉]/g,c=>c.charCodeAt(0)-0x1040);
 for(const r of [/<a /g,/<b[ >]/g,/<\/b>/g,/<\/a>/g,/\{0\}/g,/\{1\}/g,/\{2\}/g])if(hitung(s,r)!==hitung(v,r))lapor(n,'beda '+r);
 o[s]=v;ada.add(n)}
 let inggris=0;K.forEach((s,n)=>{if(k!=='en'&&BARU.has(n)&&!ada.has(n)){inggris++;return}if(s&&!ada.has(n)&&/[a-z]{3,}/i.test(s.replace(/<[^>]+>/g,''))&&!SAMA.test(s))lapor(n,'belum ada: '+s.slice(0,70))});
