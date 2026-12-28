@@ -1032,3 +1032,1536 @@
 2022|Ngành mới, tháng 1 năm 2026
 2660|Nội dung trang này
 2661|Một số bài mới trên trang này vẫn bằng tiếng Anh. Bản dịch sẽ được bổ sung sau.
+1098|30 câu, 60 phút
+1099|65% mỗi phần
+1100|Xây dựng dân dụng, nhà cửa, hạ tầng
+1101|Chọn một trong ba nhóm: công trình dân dụng (土木), nhà cửa (建築), hoặc hạ tầng và thiết bị (ライフライン・設備). Các bài dưới đây tóm tắt giáo trình chính thức của JAC, có thể tải miễn phí bằng nhiều thứ tiếng.
+1102|Ba nhóm công việc
+1103|~: đường, cầu, hầm, đập và sông.
+1104|~: nhà ở và tòa nhà, từ khung đến công việc hoàn thiện.
+1105|~: điện, nước, gas, viễn thông và điều hòa.
+1106|~: nhà thầu chính. <b>下請</b> (shitauke) là nhà thầu phụ làm việc dưới nhà thầu chính.
+1107|~: tổ trưởng của bạn. Mọi vấn đề đều báo cho người này trước.
+1108|Các bộ phận công trình và trình tự thi công
+1109|~: móng, truyền tải trọng của công trình xuống đất.
+1110|~: cột đứng. <b>梁</b> (hari) là dầm ngang nối các cột.
+1111|~: bê tông cốt thép (RC). Bê tông chịu nén tốt, thép chịu kéo tốt, nên bù cho nhau.
+1112|Trình tự đổ bê tông thường gặp: đặt cốt thép (鉄筋), lắp ván khuôn (型枠), đổ bê tông (打設), bảo dưỡng (養生), rồi tháo ván khuôn.
+1113|~: giữ bê tông ẩm và ở nhiệt độ thích hợp cho đến khi đủ cứng. Từ này cũng có nghĩa là che phủ đồ vật để khỏi hỏng hoặc bẩn.
+1114|Đổ lớp tiếp theo: trong vòng 150 phút nếu nhiệt độ ngoài trời dưới 25°C, và trong vòng 120 phút nếu từ 25°C trở lên.
+1115|Dụng cụ đo và dụng cụ cầm tay
+1116|~: thước thủy, dùng để kiểm tra độ ngang hoặc thẳng đứng.
+1117|~: quả dọi, dùng để kiểm tra đường thẳng đứng.
+1118|~: vạch đường và kích thước tại công trường trước khi bắt đầu làm.
+1119|~: thước cuộn. <b>スパナ</b> (supana) là cờ lê dùng cho đai ốc và bu lông.
+1120|~: máy mài. Đeo kính bảo hộ và không bao giờ tháo nắp che đá mài.
+1121|Làm việc trên cao
+1122|Rơi từ trên cao là nguyên nhân tử vong lớn nhất trong ngành xây dựng Nhật Bản: 110 trong 288 ca năm 2021.
+1123|Làm việc ở độ cao từ 2 mét trở lên phải có biện pháp chống rơi như sàn thao tác và lan can. Sàn giàn giáo phải rộng ít nhất 40 cm.
+1124|~: thiết bị chống rơi. Loại full harness bắt buộc khi cao hơn 6,75 mét, và trong xây dựng nên dùng khi cao hơn 5 mét.
+1125|Móc vào chỗ chắc chắn và càng cao càng tốt. Đeo dây mà không móc thì cũng như không đeo.
+1126|Dựng thang nghiêng khoảng 75 độ. Quá dốc có thể ngã ngửa, quá thoải có thể bị trượt.
+1127|Máy hạng nặng và chứng chỉ
+1128|~: buộc hàng vào móc cẩu. Cẩu có tải trọng từ 1 tấn trở lên cần khóa <b>技能講習</b>; dưới 1 tấn cần đào tạo đặc biệt <b>特別教育</b>.
+1129|Vận hành máy đào hoặc máy san từ 3 tấn trở lên cần 技能講習. Dưới 3 tấn thì 特別教育 là đủ.
+1130|Lắp hoặc tháo giàn giáo cần 特別教育.
+1131|Không bao giờ đứng dưới hàng đang treo hoặc trong vùng quay của máy đào.
+1132|Hoạt động an toàn hằng ngày
+1133|~: buổi họp sáng: kế hoạch trong ngày, các mối nguy và tình trạng sức khỏe của mọi người.
+1134|~: trao đổi về các mối nguy có thể xảy ra trong ngày và cách phòng tránh, trước khi bắt đầu làm.
+1135|~: đào tạo an toàn cho người mới vào công trường. Gần một nửa số ca tử vong xảy ra trong tuần đầu tiên.
+1136|~: sàng lọc, sắp xếp, sạch sẽ, săn sóc và sẵn sàng (kỷ luật). Công trường gọn gàng thì ít bị vấp ngã.
+1137|Mùa hè, hãy nghỉ trong bóng râm, uống nước và bổ sung muối, và báo ngay nếu chóng mặt, để tránh <b>熱中症</b> (say nắng).
+1141|giàn giáo
+1142|ván khuôn
+1143|cốt thép
+1144|đào đất
+1145|hàn
+1146|sơn
+1147|chống thấm
+1148|lắp đường ống
+1149|bản vẽ
+1150|công trường
+1151|rơi từ trên cao
+1152|điện giật
+1153|máy hạng nặng
+1154|tổ trưởng
+1155|Nguyên nhân gây tử vong nhiều nhất trong xây dựng là gì?
+1156|Rơi từ trên cao
+1157|Say nắng
+1158|Điện giật
+1159|Năm 2021, 110 trong 288 ca tử vong là do rơi.
+1160|Từ độ cao nào thì bắt buộc phải chống rơi?
+1161|2 mét
+1162|5 mét
+1163|10 mét
+1164|Từ 2 mét phải có sàn thao tác, lan can hoặc thiết bị chống rơi.
+1165|Tại sao phải đặt cốt thép trong bê tông?
+1166|Bê tông chịu kéo kém
+1167|Để bê tông nhẹ hơn
+1168|Để bê tông khô nhanh hơn
+1169|Bê tông chịu nén tốt nhưng chịu kéo kém; thép bù cho điểm yếu đó.
+1170|Dụng cụ nào kiểm tra bề mặt có bằng phẳng không?
+1171|水平器 là thước thủy.
+1172|Cần gì để buộc hàng cho cẩu 2,9 tấn?
+1173|Không cần gì
+1174|Với cẩu từ 1 tấn trở lên, buộc móc cẩu cần 技能講習.
+1175|Góc an toàn của thang dựa là bao nhiêu?
+1176|Khoảng 75 độ
+1177|Khoảng 45 độ
+1178|Khoảng 90 độ
+1179|Khoảng 75 độ: không quá dốc, không quá thoải.
+1180|Hoạt động trao đổi về mối nguy trước khi làm việc gọi là gì?
+1181|KY là viết tắt của 危険予知, dự đoán nguy hiểm.
+1182|Trình tự nào đúng?
+1183|Ván khuôn, đổ bê tông, bảo dưỡng
+1184|Đổ bê tông, ván khuôn, bảo dưỡng
+1185|Bảo dưỡng, ván khuôn, đổ bê tông
+1186|Khuôn phải sẵn sàng trước, và bê tông được bảo dưỡng sau khi đổ.
+1188|30 câu đúng/sai, 40 phút
+1189|65 trên 100
+1190|10 câu, 40 phút
+1191|60 trên 100
+1192|Kỳ thi chia theo loại công việc, như gia công kim loại, lắp ráp điện tử, xử lý bề mặt kim loại, bìa các tông, bê tông, in ấn, dệt và may. Các bài này gồm kiến thức cơ bản chung cho nhiều loại. Chúng tôi tự biên soạn theo phạm vi chính thức.
+1193|Gia công kim loại
+1194|~: đổ kim loại nóng chảy vào khuôn. <b>ダイカスト</b> (đúc áp lực) ép kim loại vào khuôn kim loại dưới áp suất.
+1195|~: tạo hình kim loại bằng cách đập hoặc ép.
+1196|~: máy tiện. Phôi quay.
+1197|~: máy phay. Dao quay.
+1198|~: nối kim loại bằng cách làm nóng chảy. Đeo mặt nạ hàn vì ánh sáng làm hại mắt.
+1199|~: nung nóng và làm nguội kim loại để thay đổi độ cứng. 焼入れ (tôi) làm thép cứng hơn.
+1200|Đo và kiểm tra
+1201|~: thước cặp, đo kích thước ngoài, trong và độ sâu. Thường đọc được đến 0,05 mm.
+1202|~: panme, chính xác hơn. Thường đọc được đến 0,01 mm.
+1203|~: dung sai, mức chênh lệch còn chấp nhận được. Với 20 ± 0,1 mm, sản phẩm từ 19,9 đến 20,1 mm là đạt.
+1204|Kiểm tra điểm 0 trước khi đo, và lau sạch phoi và dầu trên chi tiết.
+1205|~: chỉ kiểm tra mẫu. <b>全数検査</b> (zensū kensa) kiểm tra toàn bộ.
+1206|Kiểm soát chất lượng
+1207|~: bảy công cụ QC, như biểu đồ Pareto, biểu đồ nhân quả, biểu đồ tần suất và biểu đồ kiểm soát.
+1208|~: lập kế hoạch, thực hiện, kiểm tra, cải tiến, rồi lặp lại.
+1209|~: con người, máy móc, vật liệu và phương pháp. Khi chất lượng thay đổi, hãy tìm thay đổi ở bốn yếu tố này.
+1210|~: sản phẩm lỗi. Để riêng, đánh dấu và báo cáo. Không bao giờ để lẫn với hàng tốt.
+1211|~: cách làm tiêu chuẩn. Không tự ý đổi thứ tự; hãy đề xuất trước.
+1212|Đọc bản vẽ kỹ thuật
+1213|Bản vẽ Nhật dùng phép chiếu góc thứ ba (<b>第三角法</b>): hình chiếu bằng vẽ phía trên hình chiếu đứng.
+1214|Nét liền đậm: cạnh nhìn thấy. Nét đứt: cạnh khuất. Nét chấm gạch mảnh: đường tâm.
+1215|φ là đường kính, R là bán kính, C là vát góc 45 độ.
+1216|Khi không ghi đơn vị, kích thước tính bằng milimét.
+1217|Điện và lắp ráp
+1218|Định luật Ohm: điện áp = dòng điện × điện trở. 100 V qua 50 Ω cho 2 A.
+1219|Công suất = điện áp × dòng điện. 100 V × 2 A = 200 W.
+1220|~: hàn thiếc. Làm nóng chân linh kiện và bản mạch trước, rồi mới cho thiếc.
+1221|~: tĩnh điện có thể làm hỏng linh kiện. Đeo vòng tay chống tĩnh điện.
+1222|An toàn trong nhà máy
+1223|Không đeo găng tay vải khi dùng máy khoan hoặc máy quay; găng có thể cuốn tay vào.
+1224|Trước khi vệ sinh hoặc sửa chữa: dừng máy, ngắt điện và treo biển <b>点検中</b> (đang kiểm tra).
+1225|Không bao giờ tháo hoặc vô hiệu hóa tấm chắn máy và cảm biến an toàn.
+1226|Khi có gì bất thường: <b>止める・呼ぶ・待つ</b> (tomeru, yobu, matsu), dừng, gọi, chờ.
+1229|máy móc
+1230|linh kiện, chi tiết
+1231|lắp ráp
+1232|kiểm tra
+1233|đo lường
+1234|sản phẩm lỗi
+1235|chất lượng
+1236|kích thước
+1237|khuôn kim loại
+1238|cắt gọt
+1239|mài, đánh bóng
+1240|mạ
+1241|dừng khẩn cấp
+1242|kiểm tra, bảo trì
+1243|hạn giao hàng
+1244|Kích thước là 20 ± 0,1 mm. Chi tiết nào bị loại?
+1245|Được chấp nhận từ 19,9 đến 20,1 mm.
+1246|Nét đứt trên bản vẽ có nghĩa là gì?
+1247|Cạnh khuất
+1248|Cạnh nhìn thấy
+1249|Đường tâm
+1250|Cạnh không nhìn thấy được vẽ bằng nét đứt.
+1251|Trên máy tiện (旋盤), cái gì quay?
+1252|Phôi
+1253|Dao cắt
+1254|Bàn máy
+1255|Ở máy tiện thì phôi quay; ở máy phay thì dao quay.
+1256|Điện áp 100 V, điện trở 50 Ω. Dòng điện là bao nhiêu?
+1257|Dòng điện = điện áp ÷ điện trở = 100 ÷ 50.
+1258|Bạn phát hiện sản phẩm lỗi. Bạn làm gì?
+1259|Để riêng, đánh dấu và báo cáo
+1260|Tự sửa mà không nói với ai
+1261|Để lẫn với hàng tốt
+1262|Hàng lỗi phải để riêng để không bị giao đi.
+1263|Găng tay vải khi dùng máy khoan?
+1264|Không đeo
+1265|Bắt buộc đeo
+1266|Đeo hai lớp
+1267|Vải có thể bị cuốn và kéo tay bạn vào.
+1268|4M trong kiểm soát chất lượng là gì?
+1269|Con người, máy móc, vật liệu, phương pháp
+1270|Tiền, máy móc, thị trường, phương pháp
+1271|Sáng, trưa, chiều, tối
+1272|Kiểm tra bốn yếu tố này khi chất lượng thay đổi.
+1274|30 câu đúng/sai, 60 phút
+1275|Thực hành trực tiếp
+1276|6 loại công việc
+1277|Chọn một: hàn (溶接), sơn (塗装), gia công thép (鉄工), hoàn thiện (仕上げ), gia công cơ khí (機械加工), hoặc lắp ráp điện (電気機器組立て). Phần thực hành làm trên phôi thật. Các bài dưới đây do chúng tôi tự biên soạn theo phạm vi chính thức.
+1278|Các bộ phận của tàu và cách đóng tàu
+1279|~: mũi tàu, phía trước. <b>船尾</b> (senbi) là đuôi tàu, phía sau.
+1280|~: mạn phải. <b>左舷</b> (sagen) là mạn trái, khi nhìn về phía trước.
+1281|~: đóng tàu theo khối: làm từng khối lớn rồi ghép lại trong ụ tàu.
+1282|Trình tự thường gặp: cắt tấm thép, uốn, lắp khối, đặt vào ụ, hàn nối, sơn, hạ thủy (進水), rồi chạy thử trên biển.
+1283|Hàn
+1284|~: hàn hồ quang tay với que hàn có thuốc bọc.
+1285|~: hàn bán tự động: dây hàn tự ra và khí như CO₂ bảo vệ mối hàn.
+1286|~: hàn TIG với điện cực vonfram và khí argon. Mối hàn đẹp, hợp với inox và nhôm.
+1287|Lỗi thường gặp: <b>ブローホール</b> (rỗ khí), <b>アンダーカット</b> (cháy cạnh), <b>溶込み不良</b> (không ngấu) và <b>割れ</b> (nứt).
+1288|Làm sạch gỉ, dầu và nước trước khi hàn vì chúng gây rỗ khí. Gió mạnh cũng làm xáo trộn khí bảo vệ.
+1289|Hàn hồ quang cần <b>特別教育</b> (đào tạo đặc biệt).
+1290|Sơn
+1291|~: làm sạch gỉ và dầu trước khi sơn. Đây là điều quyết định nhất đến độ bền của sơn.
+1292|Các lớp: sơn lót (下塗り), lớp giữa (中塗り) và lớp phủ (上塗り). Để khô rồi mới sơn lớp tiếp theo.
+1293|Đáy tàu được sơn chống hà để hà và tảo không bám.
+1294|Dung môi sơn dễ cháy và có hại khi hít phải. Hãy thông gió, đeo mặt nạ lọc hơi hữu cơ và tránh xa lửa.
+1295|Không gian kín và trên cao
+1296|~: thiếu oxy. Không khí bình thường có khoảng 21% oxy; dưới 18% là nguy hiểm.
+1297|Trước khi vào bồn: đo oxy và khí độc, bật thông gió, và bảo đảm có người trông bên ngoài.
+1298|Nếu đồng nghiệp ngất trong bồn, đừng lao vào khi không có thiết bị thở. Hãy gọi người giúp.
+1299|Trên giàn giáo, đeo dây an toàn và móc vào. Không để dụng cụ gần mép vì có thể rơi trúng người bên dưới.
+1300|Phòng cháy và điện giật
+1301|Tia lửa hàn có thể bay xa vài mét. Dọn vật dễ cháy và để sẵn bình chữa cháy.
+1302|Không hàn gần nơi đang sơn.
+1303|Người đầy mồ hôi dễ bị điện giật. Dùng găng tay da khô và kiểm tra dây điện hỏng.
+1304|Khóa van bình khí sau khi dùng, để bình đứng và buộc chặt.
+1306|tàu, thuyền
+1307|xưởng đóng tàu
+1308|tấm thép
+1309|boong tàu
+1310|thân tàu
+1311|gỉ sét
+1312|tia lửa
+1313|thiếu oxy
+1314|mặt nạ hàn
+1315|cắt
+1316|hàng đang treo
+1317|dây cứu sinh
+1318|Nồng độ oxy dưới mức nào thì nguy hiểm?
+1319|Dưới 18%
+1320|Dưới 21%
+1321|Chỉ dưới 10%
+1322|Không khí bình thường khoảng 21%. Dưới 18% là thiếu oxy.
+1323|Đồng nghiệp ngất trong bồn. Bạn làm gì trước tiên?
+1324|Gọi người giúp và không vào khi không có thiết bị thở
+1325|Vào ngay để kéo ra
+1326|Chờ đến khi họ tỉnh
+1327|Nhiều người cứu bị chết vì vào ngay.
+1328|右舷 là bên nào?
+1329|Bên phải
+1330|Bên trái
+1331|Phía sau
+1332|右 nghĩa là phải, khi nhìn về phía mũi tàu.
+1333|Lỗ khí trong mối hàn gọi là gì?
+1334|Thường do gỉ, dầu, nước hoặc khí bảo vệ bị xáo trộn.
+1335|Điều gì quyết định nhất độ bền của sơn?
+1336|Chuẩn bị bề mặt
+1337|Màu sơn
+1338|Kích cỡ thùng sơn
+1339|Sơn không bám trên gỉ và dầu.
+1340|Kiểu hàn nào dùng điện cực vonfram và argon?
+1341|TIG dùng điện cực vonfram không bị nóng chảy.
+1342|Tại sao không được hàn gần nơi sơn?
+1343|Hơi dung môi có thể bắt lửa
+1344|Sơn bị phai màu
+1345|Hàn chậm đi
+1346|Hơi dung môi rất dễ cháy khi gặp tia lửa.
+1348|3 bài, 20 phút
+1349|Trình độ tương đương kỳ thi thợ máy cấp 3 của Nhật (自動車整備士3級). Nội dung gồm khung gầm và động cơ: cấu tạo, kiểm tra, sửa chữa, dụng cụ đo, dầu và vật liệu. Các bài dưới đây do chúng tôi tự biên soạn theo phạm vi chính thức.
+1350|Ba loại kiểm tra
+1351|~: kiểm tra hằng ngày: lốp, đèn, phanh, dầu và nước làm mát.
+1352|~: kiểm tra định kỳ. Xe cá nhân thường là mỗi 12 tháng và 24 tháng.
+1353|~: công việc tháo các bộ phận quan trọng như động cơ, phanh và hệ thống lái. Xưởng phải được chứng nhận.
+1354|~: đăng kiểm chính thức. Xe cá nhân mới: sau 3 năm, rồi cứ 2 năm một lần.
+1355|Động cơ hoạt động thế nào
+1356|Bốn kỳ của động cơ xăng: <b>吸入</b> (nạp), <b>圧縮</b> (nén), <b>燃焼</b> (nổ), <b>排気</b> (xả).
+1357|Trong một chu trình bốn kỳ, trục khuỷu quay 2 vòng và trục cam quay 1 vòng.
+1358|Động cơ xăng đánh lửa bằng bugi. Động cơ diesel tự cháy vì không khí bị nén rất nóng.
+1359|Dầu động cơ bôi trơn, làm mát, làm sạch, làm kín và chống gỉ.
+1360|Không mở nắp két nước khi động cơ còn nóng; nước nóng có thể phun ra.
+1361|Phanh và lốp
+1362|~: má phanh kẹp đĩa. Ở <b>ドラムブレーキ</b> (phanh tang trống), guốc phanh ép vào mặt trong của trống.
+1363|Có khí trong đường dầu phanh làm bàn đạp bị mềm. Loại bỏ bằng cách <b>エア抜き</b> (xả gió).
+1364|Dầu phanh làm hỏng sơn xe. Nếu đổ ra, rửa nước ngay.
+1365|Giới hạn gai lốp xe con là 1,6 mm. Khi thấy vạch <b>スリップサイン</b> (vạch mòn), hãy thay lốp.
+1366|Áp suất lốp quá thấp làm mòn hai mép; quá cao làm mòn ở giữa.
+1367|Hệ thống điện
+1368|Khi tháo ắc quy, tháo dây <b>âm (−)</b> trước. Khi lắp, nối dây <b>dương (+)</b> trước. Cách này tránh chập điện.
+1369|Sạc ắc quy sinh ra khí hydro. Tránh lửa và thông gió.
+1370|~: máy phát điện khi động cơ chạy. <b>スターター</b> (sutātā) quay động cơ để khởi động.
+1371|Nếu cầu chì đứt, tìm nguyên nhân trước rồi thay loại cùng ampe. Không bao giờ lắp loại lớn hơn.
+1372|Xe hybrid và xe điện dùng điện cao áp với dây màu cam. Không chạm vào nếu chưa được đào tạo riêng.
+1373|Dụng cụ và đo lường
+1374|~: cờ lê lực, để siết đúng giá trị quy định. Không dùng để nới bu lông.
+1375|Siết đai ốc bánh xe từng bước theo hình chéo, không siết lần lượt vòng tròn.
+1376|~: thước lá, lá mỏng để đo khe hở hẹp.
+1377|~: đồng hồ vạn năng, đo điện áp, dòng điện và điện trở.
+1378|An toàn trong xưởng
+1379|Sau khi kích xe, đặt <b>リジッドラック</b> (chân đỡ) trước khi chui xuống gầm. Chỉ có kích là không đủ.
+1380|Dùng vật chèn bánh (輪止め) và kéo phanh tay.
+1381|Nổ máy trong phòng kín rất nguy hiểm vì khí CO không có mùi.
+1382|Giẻ dính dầu có thể tự cháy. Để trong thùng kim loại có nắp.
+1384|bảo dưỡng
+1385|thay thế
+1386|tháo rời
+1387|điều chỉnh
+1388|siết chặt
+1389|nới lỏng
+1390|hao mòn
+1391|rò rỉ
+1392|nước làm mát
+1393|bôi trơn
+1394|khí thải
+1395|đèn xe
+1396|tiếng lạ
+1397|Thứ tự bốn kỳ là gì?
+1398|Nạp, nén, nổ, xả
+1399|Nén, nạp, xả, nổ
+1400|Nạp, nổ, nén, xả
+1401|Tháo dây nào của ắc quy trước?
+1402|Âm (−)
+1403|Dương (+)
+1404|Dây nào cũng được
+1405|Nếu tháo dây dương trước, cờ lê chạm thân xe có thể gây chập điện.
+1406|Bàn đạp phanh bị mềm. Nguyên nhân có thể là gì?
+1407|Có khí trong đường dầu phanh
+1408|Lốp quá mới
+1409|Ắc quy đầy
+1410|Khí bị nén lại nên áp lực không tới phanh.
+1411|Giới hạn gai lốp xe con là bao nhiêu?
+1412|Không được dùng lốp dưới 1,6 mm.
+1413|Giữa lốp mòn nhanh hơn. Áp suất thế nào?
+1414|Quá cao
+1415|Quá thấp
+1416|Vừa đúng
+1417|Lốp quá căng chỉ tiếp xúc đường ở giữa.
+1418|Trước khi chui xuống gầm xe đã kích?
+1419|Đặt chân đỡ
+1420|Nổ máy
+1421|Nhả phanh tay
+1422|Kích có thể tụt đột ngột.
+1423|Siết đai ốc bánh xe thế nào?
+1424|Theo hình chéo, từng bước
+1425|Theo vòng tròn một lần
+1426|Chỉ siết chặt một đai ốc
+1427|Để bánh xe áp đều.
+1428|Cầu chì 15 A bị đứt. Thay bằng gì?
+1429|Một đoạn dây điện
+1430|Cầu chì lớn hơn có thể làm cháy dây điện.
+1432|Lý thuyết (mặt đất)
+1433|30 câu, 45 phút
+1434|Thực hành (mặt đất)
+1435|Mặt đất hoặc bảo dưỡng
+1436|Có hai kỳ thi: phục vụ mặt đất (空港グランドハンドリング) và bảo dưỡng máy bay (航空機整備). Các con số ở trên là của phục vụ mặt đất. Kỳ thi bảo dưỡng có khoảng 30 câu lý thuyết, cùng phần thực hành siết bu lông và đo điện. Các bài dưới đây do chúng tôi tự biên soạn theo phạm vi chính thức.
+1437|Công việc mặt đất
+1438|~: dẫn máy bay vào (マーシャリング) và đẩy máy bay ra (プッシュバック).
+1439|~: nhận, phân loại, chất và dỡ hành lý, hàng hóa.
+1440|~: dọn khoang trong thời gian ngắn, đồng thời tìm đồ bỏ quên và vật khả nghi.
+1441|Còn có phục vụ hành khách, vận chuyển suất ăn và tiếp nhiên liệu.
+1442|Vùng nguy hiểm quanh máy bay
+1443|~: luôn ưu tiên máy bay. Xe phải dừng và nhường đường.
+1444|Phía trước động cơ phản lực, người và vật có thể bị hút vào. Phía sau, luồng khí có thể hất văng người và xe.
+1445|Đèn đỏ nhấp nháy trên máy bay (<b>衝突防止灯</b>, đèn chống va chạm) nghĩa là động cơ đang chạy hoặc sắp chạy. Tránh xa.
+1446|~: vật lạ như bu lông, nhựa hoặc đá. Luôn nhặt lên vì có thể phá hỏng động cơ.
+1447|Trọng lượng, cân bằng và hàng nguy hiểm
+1448|~: tổng trọng lượng và trọng tâm phải nằm trong giới hạn. Chất hàng theo kế hoạch, không tự ý di chuyển.
+1449|~: như chất dễ cháy, pin lithium và khí nén. Có nhãn và quy định riêng.
+1450|Khóa thùng hàng (ULD) và lưới đúng cách để hàng không xê dịch khi bay.
+1451|Nếu kiện hàng nguy hiểm bị rò rỉ, hãy tránh xa và báo cáo. Không chạm vào.
+1452|An ninh sân bay
+1453|~: ngăn không tặc và phá hoại. Luôn đeo thẻ ra vào ở chỗ dễ thấy.
+1454|Không cho mượn thẻ và không để người khác theo sau bạn qua cửa.
+1455|Vật khả nghi: không chạm, không di chuyển, báo ngay.
+1456|Xe cộ, thời tiết và trang phục
+1457|Tuân thủ giới hạn tốc độ ở sân đỗ, và có người hướng dẫn khi đưa xe đến gần máy bay.
+1458|Vừa dừng là kéo phanh tay và chèn bánh.
+1459|Có sét: công việc ngoài trời dừng theo quy định sân bay. Gió mạnh: buộc chặt thiết bị và thùng rỗng.
+1460|Mặc áo phản quang, giày bảo hộ và đồ bảo vệ tai.
+1461|Phòng tránh sai sót
+1462|~: chỉ tay và nói to để xác nhận.
+1463|~: tình huống suýt xảy ra tai nạn. Hãy báo cáo để không lặp lại với người khác.
+1464|Không bỏ bước dù chuyến bay trễ. An toàn quan trọng hơn đúng giờ.
+1465|Dù chỉ va nhẹ vào máy bay cũng phải báo cáo. Vết xước nhỏ có thể nguy hiểm khi bay.
+1466|Kiến thức cơ bản về bảo dưỡng máy bay
+1467|~: siết bu lông, vít và đai ốc bằng đúng dụng cụ và đúng lực quy định.
+1468|~: khóa để đai ốc không bị lỏng, như dây an toàn (セーフティワイヤ) hoặc chốt chẻ.
+1469|~: quản lý dụng cụ: đếm trước và sau khi làm. Nếu thiếu một cái, máy bay không được bay cho đến khi tìm thấy.
+1470|Làm theo sổ tay, rồi ghi chép và ký tên. Không dựa vào trí nhớ.
+1473|máy bay
+1474|sân bay
+1475|đường băng
+1476|sân đỗ máy bay
+1477|hành lý
+1478|hàng hóa
+1479|chất hàng lên máy bay
+1480|dỡ hàng
+1481|xe kéo
+1482|tiếp nhiên liệu
+1483|vùng nguy hiểm
+1484|kiểm tra an ninh
+1485|khởi hành
+1486|đến nơi
+1487|chậm trễ
+1488|Đèn đỏ trên máy bay nhấp nháy. Nghĩa là gì?
+1489|Động cơ đang chạy hoặc sắp chạy
+1490|Máy bay đang được dọn dẹp
+1491|Có thể chất hành lý
+1492|Tránh xa máy bay khi đèn nhấp nháy.
+1493|Bạn thấy một bu lông trên sân đỗ. Bạn làm gì?
+1494|Nhặt lên và báo cáo
+1495|Để nguyên đó
+1496|Đá sang một bên
+1497|Đó là FOD, có thể bị hút vào động cơ.
+1498|Xe hành lý của bạn gặp máy bay. Ai được ưu tiên?
+1499|Máy bay
+1500|Xe hành lý
+1501|Bên nào nhanh hơn
+1502|航空機優先: luôn ưu tiên máy bay.
+1503|Xe đẩy của bạn va vào máy bay nhưng không thấy hư hỏng. Bạn làm gì?
+1504|Vẫn báo cáo
+1505|Im lặng
+1506|Để mai báo
+1507|Hư hỏng nhỏ có thể không nhìn thấy nhưng nguy hiểm.
+1508|Có túi không người trông ở hành lang. Làm gì là đúng?
+1509|Không chạm vào, báo ngay
+1510|Mở ra tìm tên
+1511|Chuyển sang một bên
+1512|Không được di chuyển vật khả nghi.
+1513|Tại sao không được tự ý chuyển hàng?
+1514|Làm thay đổi cân bằng máy bay
+1515|Làm khoang lạnh
+1516|Làm bẩn hành lý
+1517|Trọng tâm phải đúng với kế hoạch chất hàng.
+1518|Thiếu một dụng cụ sau khi bảo dưỡng. Phải làm gì?
+1519|Giữ máy bay lại cho đến khi tìm thấy
+1520|Chỉ cần mua cái mới
+1521|Tháng sau ghi lại
+1522|Dụng cụ bỏ quên có thể làm kẹt bộ điều khiển hoặc hỏng động cơ.
+1524|Khoảng 30 câu trắc nghiệm
+1525|Lễ tân, khách, nhà hàng
+1526|Kỳ thi gồm bốn công việc: lễ tân, quảng bá, phục vụ khách và phục vụ nhà hàng, cùng tác phong và an toàn. Các bài dưới đây do chúng tôi tự biên soạn theo phạm vi chính thức.
+1527|Tác phong và ngoại hình
+1528|~: tóc gọn, móng tay ngắn, đồng phục sạch, đeo bảng tên và không dùng nước hoa nồng.
+1529|Ba kiểu cúi chào: <b>会釈</b> (eshaku) khoảng 15 độ, <b>敬礼</b> (keirei) khoảng 30 độ và <b>最敬礼</b> (saikeirei) khoảng 45 độ.
+1530|Khi khách đi qua, hãy dừng lại, tránh sang bên và chào. Không đi xen giữa các khách.
+1531|Chỉ đường bằng bàn tay mở, không dùng một ngón tay.
+1532|Không bao giờ cho người khác biết thông tin khách, kể cả số phòng.
+1533|Tiếng lịch sự với khách
+1534|~: xin chào quý khách.
+1535|~: vâng, tôi đã hiểu. Dùng khi nhận yêu cầu, không dùng わかった.
+1536|~: xin vui lòng chờ một chút.
+1537|~: chúng tôi thành thật xin lỗi.
+1538|~: xin lỗi đã làm phiền… Dùng trước khi nhờ việc gì.
+1539|~: xin mời quý khách thong thả.
+1540|Quầy lễ tân
+1541|Nhận phòng: chào, xác nhận đặt phòng, mời điền sổ khách (<b>宿泊者名簿</b>), giải thích tiện nghi và bữa sáng, rồi đưa chìa khóa.
+1542|Khách nước ngoài không sống ở Nhật phải xuất trình hộ chiếu, và khách sạn giữ bản sao.
+1543|Trả phòng: nhận chìa khóa, kiểm tra phí phát sinh, thu tiền và cảm ơn.
+1544|Nói số phòng thật nhỏ hoặc chỉ trên giấy để người khác không nghe thấy.
+1545|Điện thoại: nhấc máy trước hồi chuông thứ ba, nói tên khách sạn và nhắc lại lời nhắn.
+1546|Phòng khách
+1547|Gõ cửa và xưng tên trước khi vào, dù phòng có vẻ trống.
+1548|Trình tự thường gặp: mở cửa sổ, dọn rác và đồ vải đã dùng, lau phòng tắm, dọn giường, lau bụi, hút bụi, rồi kiểm tra đồ dùng.
+1549|Không di chuyển đồ của khách. Đồ bỏ quên thì ghi nơi, giờ và số phòng.
+1550|Biển <b>起こさないでください</b> nghĩa là không làm phiền, vì vậy không vào.
+1551|Lữ quán và nhà tắm Nhật
+1552|~: nhà trọ kiểu Nhật với chiếu tatami, nệm futon và thường có bữa tối.
+1553|Cởi giày và dép trước khi bước lên tatami.
+1554|~: suối nước nóng. Hãy nói với khách: tắm rửa trước, không để khăn vào nước và không mặc đồ bơi.
+1555|~: mặc vạt trái đè lên vạt phải. Ngược lại là dành cho người chết.
+1556|Phục vụ nhà hàng
+1557|Đưa khách đến bàn, kéo ghế và đưa thực đơn. Hỏi về dị ứng và món không ăn được.
+1558|Không chạm vào miệng ly hoặc phần thìa đưa vào miệng.
+1559|Khách Hồi giáo hoặc ăn chay: không đoán. Hãy hỏi bếp, kể cả về nước dùng và mirin.
+1560|Cách bày món Nhật: cơm phía trước bên trái, súp phía trước bên phải.
+1561|Quảng bá, khiếu nại và khẩn cấp
+1562|~: lập gói lưu trú và quảng bá qua trang web, mạng xã hội và công ty du lịch.
+1563|Khiếu nại: xin lỗi, nghe hết, ghi chép, báo cấp trên và cho khách biết sẽ xử lý thế nào. Không cãi lại.
+1564|Cháy: hô to, gọi 119 và dẫn khách xuống cầu thang thoát hiểm. Không dùng thang máy.
+1565|Khách đột ngột bị bệnh: không để một mình, gọi cấp trên, và gọi 119 nếu nặng.
+1567|lưu trú
+1568|phòng khách
+1569|hết phòng
+1570|phòng trống
+1571|chìa khóa
+1572|có bữa sáng
+1573|chỉ phòng, không ăn
+1574|nệm futon
+1575|hướng dẫn
+1576|biên lai
+1577|gửi hành lý
+1578|khiếu nại
+1579|Có người gọi hỏi số phòng của một khách. Bạn làm gì?
+1580|Không cho biết
+1581|Cho biết
+1582|Cho biết nếu họ nói lịch sự
+1583|Phải bảo vệ thông tin khách.
+1584|Khách xin thêm khăn. Trả lời lịch sự thế nào?
+1585|かしこまりました là cách lịch sự để nhận yêu cầu.
+1586|Khách sạn bị cháy. Dẫn khách đi lối nào?
+1587|Cầu thang thoát hiểm
+1588|Thang máy
+1589|Chờ trong phòng
+1590|Thang máy có thể dừng hoặc đầy khói.
+1591|Mặc yukata thế nào là đúng?
+1592|Vạt trái ở trên
+1593|Vạt phải ở trên
+1594|Thế nào cũng được
+1595|Vạt phải ở trên là dành cho người chết.
+1596|Kiểu cúi sâu nhất, dùng để xin lỗi, gọi là gì?
+1597|最敬礼 khoảng 45 độ.
+1598|「素泊まり」 nghĩa là gì?
+1599|Chỉ phòng, không có bữa ăn
+1600|Phòng kèm bữa sáng
+1601|Hết phòng
+1602|素泊まり là chỉ có phòng, không gồm bữa ăn.
+1603|Phòng có vẻ trống và bạn muốn dọn. Làm gì trước?
+1604|Gõ cửa và xưng tên
+1605|Đi thẳng vào
+1606|Gọi cảnh sát
+1607|Khách có thể vẫn ở trong.
+1608|Cơm và súp đặt ở đâu theo kiểu Nhật?
+1609|Cơm trái, súp phải
+1610|Cơm phải, súp trái
+1611|Cả hai ở giữa
+1612|Nhìn từ phía khách.
+1614|30 câu đúng/sai
+1615|20 câu trắc nghiệm
+1617|60% mỗi phần
+1618|Chọn xe tải, taxi hoặc xe buýt. Bạn cũng cần bằng lái Nhật phù hợp: loại 1 cho xe tải, loại 2 (第二種免許) cho taxi và xe buýt. Taxi và xe buýt yêu cầu tiếng Nhật cao hơn xe tải; hãy kiểm tra quy định mới nhất. Các bài dưới đây do chúng tôi tự biên soạn theo phạm vi chính thức.
+1619|Trước và sau khi lái
+1620|~: điểm danh trước và sau ca: sức khỏe, nồng độ cồn, xe và tuyến đường.
+1621|Bắt buộc đo nồng độ cồn bằng máy. Chỉ cần có một chút cồn là không được lái.
+1622|~: kiểm tra lốp, đai ốc bánh, phanh, đèn, dầu và gương trước khi đi.
+1623|~: nhật ký lái xe: giờ, quãng đường, điểm nghỉ và các sự việc.
+1624|Nếu ngủ ít hoặc thấy mệt, hãy nói khi 点呼. Đừng cố gắng quá sức.
+1625|Luật giao thông Nhật
+1626|Xe chạy bên <b>trái</b>.
+1627|~: biển tam giác ngược màu đỏ ghi 止まれ. Dừng hẳn ở vạch, không chỉ đi chậm.
+1628|Giới hạn chung trên đường thường không có biển là 60 km/h. Từ tháng 9 năm 2026, đường hẹp không có vạch giữa giới hạn 30 km/h.
+1629|Luôn ưu tiên người đi bộ ở vạch sang đường. Nếu có người sắp qua, hãy dừng.
+1630|Cấm cầm điện thoại khi lái xe và bị phạt nặng.
+1631|Khi rẽ trái: chú ý xe đạp và xe máy trong điểm mù (<b>巻き込み</b>).
+1632|Quãng đường dừng và giờ làm việc
+1633|Quãng đường dừng = quãng đường phản ứng (空走距離) + quãng đường phanh (制動距離).
+1634|Tốc độ tăng gấp đôi thì quãng đường phanh dài khoảng gấp bốn.
+1635|Đường ướt, hàng nặng và lốp mòn đều làm quãng đường dừng dài hơn.
+1636|Tài xế xe tải: sau 4 giờ lái phải nghỉ ít nhất 30 phút.
+1637|Xuống dốc dài: dùng phanh động cơ. Đạp phanh chân liên tục có thể làm phanh quá nóng và mất tác dụng.
+1638|Xe tải: xếp dỡ
+1639|~: tải trọng tối đa ghi trên xe. Vượt quá là <b>過積載</b> (quá tải) và vi phạm pháp luật.
+1640|Xếp hàng đều quanh trọng tâm, hàng nặng ở dưới, rồi buộc chặt. Hàng lệch làm xe dễ lật.
+1641|Kiểm tra lại dây buộc sau khi chạy một lúc và ở mỗi điểm nghỉ.
+1642|Đội mũ bảo hộ khi lên thùng xe và không nhảy xuống.
+1643|Kéo phanh tay và chèn bánh trước khi xếp dỡ.
+1644|Taxi và xe buýt: phục vụ hành khách
+1645|Taxi: nhắc lại điểm đến và xác nhận tuyến đường, “<b>〜までですね</b>”. Tài xế mở và đóng cửa sau bên trái.
+1646|Nhắc hành khách thắt dây an toàn: <b>シートベルトをお締めください</b>.
+1647|Xe buýt: không chạy khi khách chưa ngồi hoặc bám chắc. Thông báo “<b>発車します</b>” (xe chạy).
+1648|Xe lăn: hạ dốc, khóa phanh xe lăn, buộc chặt và báo trước khi chạy.
+1649|Trước khi kết thúc, kiểm tra ghế xem có đồ bỏ quên hoặc người ngủ quên.
+1650|Nếu xảy ra tai nạn
+1651|Trình tự: dừng xe, giúp người bị thương, gọi <b>119</b>, ngăn tai nạn tiếp theo, báo cảnh sát <b>110</b>, rồi liên hệ công ty.
+1652|Rời khỏi hiện trường là gây tai nạn rồi bỏ chạy (<b>ひき逃げ</b>), một tội nặng.
+1653|Hỏng xe trên cao tốc: bật đèn cảnh báo, đặt tam giác phản quang và chờ sau lan can, không ở trong xe.
+1654|Tai nạn nhỏ cũng phải báo cảnh sát.
+1656|tài xế
+1657|giấy phép, bằng lái
+1658|hành khách
+1659|thùng xe tải
+1660|quá tải
+1661|giao lộ
+1662|đèn giao thông
+1663|kẹt xe
+1664|đường cao tốc
+1665|đi chậm
+1666|vượt xe
+1667|khoảng cách giữa các xe
+1668|giao hàng
+1669|cước phí
+1670|Bạn thấy biển 止まれ. Bạn làm gì?
+1671|Dừng hẳn
+1672|Chỉ đi chậm lại
+1673|Bấm còi rồi đi tiếp
+1674|Bánh xe phải dừng hẳn ở vạch.
+1675|Tốc độ tăng từ 30 lên 60 km/h. Quãng đường phanh thành?
+1676|Dài khoảng gấp 4
+1677|Dài khoảng gấp đôi
+1678|Như cũ
+1679|Quãng đường phanh tỷ lệ với bình phương tốc độ.
+1680|Khi 点呼 phát hiện một chút cồn. Sẽ thế nào?
+1681|Không được lái xe
+1682|Được lái chậm
+1683|Được lái sau khi uống cà phê
+1684|Cà phê không làm hết cồn.
+1685|Xe tải giới hạn 4.000 kg chở 80 thùng, mỗi thùng 55 kg. Kết quả?
+1686|Quá tải
+1687|Trong giới hạn
+1688|Vừa đúng giới hạn
+1689|80 × 55 = 4.400 kg, vượt 400 kg.
+1690|Sau khi lái xe tải 4 giờ, phải nghỉ ít nhất?
+1691|30 phút
+1692|5 phút
+1693|Không cần nghỉ
+1694|Quy định cho tài xế xe tải: 30 phút sau 4 giờ lái.
+1695|Bạn đâm phải người đi xe đạp. Làm gì trước tiên?
+1696|Dừng lại và giúp người bị thương
+1697|Gọi cho sếp rồi chạy tiếp
+1698|Chụp ảnh xe của mình
+1699|Giúp người bị thương là nghĩa vụ đầu tiên.
+1700|Xe hỏng trên cao tốc. Chờ ở đâu an toàn?
+1701|Sau lan can
+1702|Trong xe
+1703|Phía sau xe
+1704|Xe đang dừng thường bị đâm từ phía sau.
+1705|Taxi và xe buýt cần bằng lái gì?
+1706|Chỉ cần bằng quốc tế
+1707|Chở khách có thu tiền cần bằng loại 2.
+1709|30 câu
+1710|20 câu
+1711|Chọn một trong năm: bảo trì đường ray (軌道整備), bảo trì điện (電気設備整備), bảo trì toa tàu (車両整備), chế tạo toa tàu (車両製造), hoặc nhân viên vận hành (運輸係員). Nhân viên vận hành cần tiếng Nhật cao hơn; hãy kiểm tra quy định mới nhất. Các bài dưới đây do chúng tôi tự biên soạn theo từng loại công việc.
+1712|Ray và đường ray
+1713|~: ray. <b>まくらぎ</b> (makuragi) là tà vẹt bên dưới, và <b>バラスト</b> (barasuto) là đá dăm đỡ chúng.
+1714|~: khổ đường, khoảng cách giữa hai ray. Nhiều tuyến thường dùng 1.067 mm; Shinkansen dùng 1.435 mm.
+1715|~: bộ ghi, chuyển tàu sang đường khác. Không bao giờ giẫm lên vì có thể chuyển động bất ngờ.
+1716|Ray nở ra khi nóng và có thể cong vênh, nên phải kiểm tra khe nối (遊間).
+1717|Đầm đá dăm để đường ray trở lại bằng phẳng (つき固め).
+1718|Làm việc gần đường ray
+1719|~: người canh tàu, chỉ quan sát tàu đến và báo hiệu. Họ không làm việc khác.
+1720|Khi có cảnh báo: dừng việc, mang hết dụng cụ và đến nơi an toàn (<b>待避</b>, taihi).
+1721|Không vào đường ray khi chưa được phép, dù không thấy tàu.
+1722|Trước khi băng qua đường ray: dừng lại, chỉ phải và trái, rồi nói “<b>右よし、左よし</b>”.
+1723|Làm xong, đếm dụng cụ. Một cờ lê bỏ quên trên ray có thể làm tàu trật bánh.
+1724|Điện đường sắt
+1725|~: dây điện trên cao. Điện áp có thể là 1.500 V DC hoặc 20.000 V AC; Shinkansen là 25.000 V AC.
+1726|Điện cao áp có thể giật dù không chạm, chỉ cần đến gần. Vật dài như thang rất nguy hiểm.
+1727|Trình tự an toàn: ngắt điện, đo xác nhận hết điện (検電), nối đất (接地), rồi mới làm.
+1728|~: tín hiệu. Đỏ là dừng, vàng là chú ý, xanh là đi. Nếu tín hiệu hỏng, coi như phải dừng.
+1729|Toa tàu và việc kiểm tra
+1730|~: trong đường sắt là giá chuyển hướng, khung có bánh và trục. Trong kho, từ này nghĩa là xe đẩy.
+1731|~: thiết bị trên nóc lấy điện từ dây trên cao.
+1732|~: guốc hãm ép vào bánh xe. Phải kiểm tra độ dày.
+1733|Kiểm tra bánh xe xem có mòn, nứt và chỗ bẹt (フラット) do bánh bị khóa.
+1734|Bu lông có vạch dấu (<b>合いマーク</b>). Nếu vạch lệch thì bu lông đã lỏng.
+1735|Nhân viên ga và trên tàu
+1736|Thông báo tàu đến: <b>電車がまいります。黄色い線の内側へお下がりください</b> (tàu sắp đến, xin đứng sau vạch vàng).
+1737|Có người rơi xuống đường ray: bấm <b>非常停止ボタン</b> (nút dừng khẩn cấp) trước. Không nhảy xuống theo.
+1738|Đồ rơi xuống đường ray: nhân viên gắp lên bằng kẹp khi đã an toàn.
+1739|Khách đi xe lăn: mang tấm dốc và báo cho ga đến.
+1740|Khi tàu trễ: giải thích lý do, thời gian dự kiến và tuyến thay thế.
+1746|đường ray
+1747|nhà ga
+1748|tàu điện
+1749|chỗ giao với đường sắt
+1750|toa tàu
+1751|bánh xe
+1752|dây điện trên cao
+1753|mất điện
+1754|tránh vào nơi an toàn
+1755|chuyến tàu cuối
+1756|đổi tàu
+1757|ngừng chạy
+1758|trật bánh
+1759|trưởng tàu
+1760|Có người rơi xuống đường ray. Nhân viên làm gì trước?
+1761|Bấm nút dừng khẩn cấp
+1762|Trèo xuống giúp
+1763|Thông báo tàu trễ
+1764|Phải dừng tàu trước khi có ai xuống.
+1765|列車見張員 làm gì?
+1766|Chỉ canh tàu đến
+1767|Vừa canh vừa làm việc
+1768|Bán vé
+1769|Làm việc khác sẽ bị phân tâm.
+1770|Sau khi ngắt điện, bước tiếp theo là gì?
+1771|Đo xác nhận hết điện
+1772|Chạm vào dây
+1773|Gọi tàu
+1774|Trình tự: ngắt, đo (検電), nối đất (接地), rồi làm.
+1775|Vạch dấu trên bu lông bị lệch. Nghĩa là gì?
+1776|Bu lông bị lỏng
+1777|Bu lông quá chặt
+1778|Bu lông mới
+1779|合いマーク cho biết khi bu lông bị xoay.
+1780|Khổ đường của Shinkansen là bao nhiêu?
+1781|Nhiều tuyến thường dùng 1.067 mm.
+1782|Tại sao không được giẫm lên bộ ghi?
+1783|Có thể chuyển động và kẹp chân
+1784|Có thể bị bẩn
+1785|Phát ra tiếng to
+1786|Bộ ghi được điều khiển từ xa, không báo trước.
+1788|Đúng hoặc sai
+1789|Trắc nghiệm có hình
+1790|Đỗ ngành đánh bắt
+1791|65% tổng hai phần
+1792|Đỗ ngành nuôi trồng
+1793|74% tổng hai phần
+1794|Chọn đánh bắt (漁業) hoặc nuôi trồng (養殖業). Câu hỏi mẫu chính thức viết bằng hiragana, và phần thực hành yêu cầu nhận biết cá qua ảnh, nên hãy học tên cá cùng với hình. Các bài dưới đây do chúng tôi tự biên soạn theo phạm vi chính thức.
+1795|Các kiểu đánh bắt
+1796|~: đánh bắt ven bờ bằng thuyền nhỏ, thường về trong ngày.
+1797|~: đánh bắt xa bờ, đi vài ngày. <b>遠洋漁業</b> (en'yō gyogyō) là đánh bắt viễn dương, có thể kéo dài nhiều tháng.
+1798|~: lưới kéo đáy, kéo trên đáy biển.
+1799|~: lưới vây, thả vòng quanh đàn cá.
+1800|~: câu dây dài có nhiều lưỡi câu, ví dụ để câu cá ngừ.
+1801|~: lưới đặt cố định một chỗ, chờ cá bơi vào.
+1802|~: lưới rê; cá mắc vào mắt lưới.
+1803|Các loại cá cần nhận biết
+1804|~: cá ngừ đại dương. <b>かつお</b> (katsuo): cá ngừ vằn, có sọc ở bụng.
+1805|~: cá thu saba, có vân lượn sóng trên lưng. <b>あじ</b> (aji): cá nục, có vảy cứng dọc thân.
+1806|~: cá mòi, có chấm bên thân. <b>さんま</b> (sanma): cá thu đao, dài và mảnh như thanh kiếm.
+1807|~: cá tráp, màu đỏ. <b>ぶり</b> (buri): cá cam Nhật, có sọc vàng bên thân.
+1808|~: cá bơn. Khi bụng quay xuống dưới, hirame thường có mắt bên trái, karei bên phải.
+1809|~: mực và bạch tuộc. <b>かに・えび</b> (kani, ebi): cua và tôm.
+1810|Giữ cá tươi
+1811|~: độ tươi. Làm lạnh cá càng sớm càng tốt.
+1812|~: giết cá nhanh và xả máu (血抜き) để cá tươi lâu hơn.
+1813|Cá tươi: mắt trong, mang đỏ tươi, thân chắc và không có mùi hôi.
+1814|Nước đá (氷水) làm lạnh nhanh và đều hơn chỉ dùng đá.
+1815|~: phân loại theo loài, kích cỡ và chất lượng. Không ném cá.
+1816|Nuôi trồng thủy sản
+1817|~: nuôi trên biển bằng lồng, dây hoặc bè. <b>陸上養殖</b> (rikujō yōshoku) dùng bể nhân tạo trên đất liền.
+1818|~: cho ăn. Quá nhiều làm bẩn nước, quá ít làm cá chậm lớn.
+1819|Kiểm tra hằng ngày: nhiệt độ nước, oxy, sức ăn, cách cá bơi và cá chết. Vớt cá chết ngay.
+1820|~: thủy triều đỏ, sinh vật phù du nở rộ làm biển đỏ và có thể làm cá chết. Báo cáo ngay.
+1821|Hàu (かき), sò điệp và rong nori không cần cho ăn; chúng sống nhờ những gì có trong biển.
+1822|An toàn trên tàu
+1823|~: áo phao. Luôn mặc khi ở trên boong.
+1824|Không bao giờ đứng trong vòng dây hoặc lưới đang thả ra; có thể bị kéo xuống biển.
+1825|Không đứng thẳng hàng với dây đang căng. Nếu đứt, dây bật lại rất mạnh.
+1826|Có người rơi xuống biển: hô “<b>人が落ちた</b>”, ném phao và luôn chỉ tay về phía người đó.
+1827|Cài chặt quai mũ bảo hộ và đi ủng chống trượt.
+1828|Khẩn cấp trên biển: gọi Lực lượng Bảo vệ bờ biển theo số <b>118</b>.
+1829|Quy định đánh bắt
+1830|~: mùa cấm đánh bắt. <b>禁漁区</b> (kinryōku): khu vực cấm.
+1831|Cá quá nhỏ phải thả lại biển để nguồn cá không cạn kiệt.
+1832|Không vứt rác, lưới cũ hoặc dầu xuống biển. Hãy mang về.
+1836|cá
+1837|tàu đánh cá
+1838|lưới
+1839|câu cá
+1840|mồi, thức ăn cho cá
+1841|cảng
+1842|sóng
+1843|thủy triều, dòng chảy
+1844|bốc cá lên bờ
+1845|nuôi trồng
+1846|cá giống
+1847|sò, ốc
+1848|rong biển
+1849|thuyền trưởng
+1850|bão
+1851|Số khẩn cấp của Lực lượng Bảo vệ bờ biển Nhật Bản là gì?
+1852|118 cho biển, 110 cảnh sát, 119 cấp cứu và cứu hỏa.
+1853|Lưới nào thả vòng quanh đàn cá?
+1854|巻く (maku) nghĩa là quấn quanh.
+1855|Cá tươi trông thế nào?
+1856|Mắt trong và mang đỏ
+1857|Mắt đục và mang nâu
+1858|Thân mềm
+1859|Mắt, mang và độ chắc là dấu hiệu dễ thấy nhất.
+1860|Dây lưới đang chạy ra. Không được đứng ở đâu?
+1861|Trong vòng dây
+1862|Gần buồng lái
+1863|Sau lan can
+1864|Chân có thể bị mắc và bị kéo đi.
+1865|Biển chuyển đỏ và cá nuôi bị chết. Hiện tượng này gọi là gì?
+1866|赤潮 là do quá nhiều sinh vật phù du.
+1867|Đánh bắt gần bờ bằng thuyền nhỏ gọi là gì?
+1868|沿岸 nghĩa là ven bờ.
+1869|Cho ăn quá nhiều thì sao?
+1870|Nước bị bẩn
+1871|Cá nhỏ đi
+1872|Biển lạnh hơn
+1873|Thức ăn thừa bị thối và làm hao oxy.
+1875|30 câu đúng/sai, 30 phút
+1876|Thi thực hành cưa xích
+1877|Phần thực hành dùng cưa xích thật, ở trình độ kỳ thi kỹ năng lâm nghiệp cấp 3 quốc gia. Bạn cần luyện tập thực tế với người hướng dẫn; chỉ đọc là không đủ. Các bài dưới đây do chúng tôi tự biên soạn theo phạm vi chính thức.
+1878|Chu kỳ của rừng
+1879|~: dọn cành trên mặt đất trước khi trồng.
+1880|~: trồng cây con. Loài chính: <b>スギ</b> (tuyết tùng), <b>ヒノキ</b> (bách) và <b>カラマツ</b> (thông rụng lá).
+1881|~: cắt cỏ và bụi rậm vào mùa hè để cây con có ánh sáng.
+1882|~: tỉa cành thấp để gỗ không có mắt.
+1883|~: tỉa thưa để cây còn lại lớn to và ánh sáng xuống đến mặt đất.
+1884|~: khai thác cuối cùng để bán, sau đó trồng lại.
+1885|Chặt hạ cây
+1886|~: miệng mở ở phía cây sẽ đổ. Sâu ít nhất một phần tư đường kính gốc; với cây lớn (từ 70 cm), ít nhất một phần ba.
+1887|~: đường cắt sau ở phía đối diện, cao hơn đáy miệng mở một chút.
+1888|~: phần bản lề chừa lại giữa hai đường cắt, khoảng một phần mười đường kính. Nó dẫn hướng đổ và không bao giờ được cắt đứt.
+1889|~: nêm đóng vào đường cắt sau để cưa không bị kẹt và cây đổ đúng hướng.
+1890|Trước khi hạ cây: chọn hướng, dọn quanh chân và chuẩn bị lối thoát chéo về phía sau.
+1891|Không ai khác được ở trong phạm vi <b>hai lần chiều cao cây</b>. Ra hiệu bằng còi và giọng nói.
+1892|Cây bị mắc
+1893|~: cây đã chặt bị mắc vào cây khác. Đây là nguyên nhân của nhiều tai nạn chết người.
+1894|Không bao giờ chặt cây đang đỡ nó, và không đi hoặc làm việc bên dưới.
+1895|Hạ xuống bằng dụng cụ phù hợp như móc xoay hoặc tời. Nếu không được, khoanh vùng lại và báo cáo.
+1896|Cưa xích
+1897|Dùng cưa xích hạ cây khi làm việc cần <b>特別教育</b> (đào tạo đặc biệt).
+1898|~: giật ngược: cưa bật về phía bạn khi phần trên của mũi lam chạm vào vật gì đó. Không cắt bằng mũi lam.
+1899|Cầm bằng hai tay, ngón cái ôm quanh tay cầm, và không nâng cao quá vai.
+1900|Khởi động dưới đất với phanh xích đã gài, và tắt máy khi di chuyển.
+1901|Chỉ đổ nhiên liệu khi máy đã tắt và nguội, tránh xa lửa.
+1902|Xích cùn rất nguy hiểm: mùn cưa mịn như bột nghĩa là phải mài.
+1903|Trang phục và nguy hiểm trong rừng
+1904|Mặc mũ bảo hộ có che mặt và tai, găng tay, giày bảo hộ và <b>防護ズボン</b> (quần chống cưa xích).
+1905|Rung quá nhiều làm hại thần kinh và mạch máu ở ngón tay (<b>振動障害</b>). Thường giới hạn 2 giờ mỗi ngày.
+1906|Ong bắp cày (ハチ): không đập, từ từ tránh ra. Nếu khó thở sau khi bị đốt, gọi 119.
+1907|Còn có gấu, rắn mamushi và ve. Làm việc ít nhất hai người và giữ liên lạc.
+1908|Trên dốc, không bao giờ làm việc ngay trên hoặc dưới người khác.
+1910|rừng
+1911|núi
+1912|cây, gỗ
+1913|cây con
+1914|chặt hạ
+1915|gỗ tròn
+1916|cành
+1917|rễ
+1918|sườn dốc
+1919|máy cắt cỏ
+1920|vận chuyển gỗ ra
+1921|còi
+1922|ong
+1923|gấu
+1924|Bạn đang hạ cây cao 20 m. Người khác phải cách bao xa?
+1925|Khoảng cách là hai lần chiều cao cây.
+1926|Miệng mở ở phía cây đổ gọi là gì?
+1927|追い口 được cắt từ phía đối diện.
+1928|つる dùng để làm gì?
+1929|Bản lề dẫn hướng đổ
+1930|Chỗ ngồi
+1931|Chỗ buộc dây
+1932|Nếu cắt đứt, bạn mất kiểm soát hướng đổ.
+1933|Cây đã chặt bị mắc vào cây khác. Điều gì bị cấm?
+1934|Chặt cây đang đỡ nó
+1935|Khoanh vùng lại
+1936|Cả hai cây có thể đổ vào bạn.
+1937|Khi nào cưa giật ngược?
+1938|Phần trên mũi lam chạm vào vật gì đó
+1939|Hết nhiên liệu
+1940|Xích quá sắc
+1941|Vì vậy không cắt bằng mũi lam.
+1942|間伐 để làm gì?
+1943|Để có không gian và ánh sáng
+1944|Để làm khô đất
+1945|Để đuổi gấu
+1946|Tỉa thưa giúp cây còn lại lớn to.
+1948|32 câu
+1949|3 câu
+1950|Phần thực hành yêu cầu đánh giá hình ảnh và tính kế hoạch công việc, như số tấm ván hoặc thể tích gỗ. Các bài dưới đây do chúng tôi tự biên soạn theo phạm vi chính thức.
+1951|Hiểu về gỗ
+1952|~: gỗ lá kim như tuyết tùng và bách. Nhẹ, thẳng và dễ gia công.
+1953|~: gỗ lá rộng như sồi và zelkova. Thường nặng và cứng hơn.
+1954|~: lõi gỗ, phần giữa sẫm màu, khó mục. <b>辺材</b> (henzai): giác gỗ, phần ngoài nhạt màu, dễ bị côn trùng ăn.
+1955|~: vòng năm. <b>節</b> (fushi): mắt gỗ, chỗ từng có cành.
+1956|~: vân thẳng, ổn định hơn. <b>板目</b> (itame): vân lượn sóng, dễ cong hơn.
+1957|Độ ẩm và sấy khô
+1958|~: độ ẩm: khối lượng nước chia cho khối lượng gỗ khô, nhân 100.
+1959|Ví dụ: gỗ ướt nặng 150 kg, khô hoàn toàn 100 kg. Độ ẩm là (150 − 100) ÷ 100 × 100 = <b>50%</b>.
+1960|Gỗ co lại khi khô, chủ yếu khi dưới khoảng 30%. Nếu dùng khi chưa khô, gỗ có thể nứt và cong.
+1961|~: phơi tự nhiên, chậm. <b>人工乾燥</b> (jinkō kansō): sấy lò, nhanh và kiểm soát được.
+1962|Đặt thanh nhỏ (桟木) giữa các tấm ván để không khí đi qua.
+1963|Sản phẩm gỗ
+1964|~: gỗ tròn xẻ thành xà và ván.
+1965|~: ván ép. Các lớp mỏng (単板) dán vân vuông góc nhau nên chắc theo mọi hướng.
+1966|~: gỗ ghép thanh, vân cùng một hướng, dùng cho xà lớn.
+1967|~: gỗ được cắt và làm mộng tại nhà máy trước khi đưa đến công trường.
+1968|Tính toán gỗ
+1969|Thể tích một thanh xà: dày × rộng × dài tính bằng mét. 10,5 cm × 10,5 cm × 3 m = 0,105 × 0,105 × 3 = khoảng <b>0,033 m³</b>.
+1970|Một trăm thanh là khoảng 3,3 m³.
+1971|~: tỷ lệ thành phẩm: sản phẩm chia cho nguyên liệu. 10 m³ gỗ tròn ra 6 m³ ván là 60%.
+1972|Số ngày cần = tổng công việc ÷ sản lượng mỗi ngày. 1.200 tấm, mỗi ngày 300 tấm thì mất 4 ngày.
+1973|Máy móc và an toàn
+1974|~: cưa vòng để xẻ gỗ lớn. <b>丸のこ盤</b> (marunokoban): cưa đĩa.
+1975|~: máy bào làm nhẵn bề mặt.
+1976|Không đeo găng tay gần lưỡi đang quay. Đẩy miếng nhỏ bằng que đẩy, không dùng ngón tay.
+1977|~: giật ngược, khi gỗ bị cưa hất trở lại. Không đứng ngay phía sau đường cắt.
+1978|Tắt máy và chờ lưỡi dừng hẳn rồi mới lấy mẩu gỗ hoặc vệ sinh.
+1979|Bụi gỗ có thể cháy và nổ. Bật máy hút bụi, đeo khẩu trang và tránh lửa.
+1980|Gỗ xếp chồng có thể lăn. Dùng vật chèn và lấy từ trên xuống.
+1982|gỗ
+1983|xưởng xẻ gỗ
+1984|tấm ván
+1985|cột
+1986|sấy khô
+1987|keo dán
+1988|lưỡi cắt
+1989|độ dày
+1990|chiều rộng
+1991|chiều dài
+1992|vết nứt
+1993|cong vênh
+1994|gỗ vụn
+1995|máy hút bụi
+1996|Gỗ ướt nặng 130 kg, khô hoàn toàn 100 kg. Độ ẩm là bao nhiêu?
+1997|Tại sao ván ép chắc theo mọi hướng?
+1998|Vân của các lớp vuông góc nhau
+1999|Vì làm bằng sắt
+2000|Vì sơn dày
+2001|Các lớp được dán vuông góc 90 độ với nhau.
+2002|Bạn đang cắt miếng nhỏ bằng cưa đĩa. Làm thế nào là an toàn?
+2003|Dùng que đẩy
+2004|Đẩy bằng đầu ngón tay
+2005|Đeo găng tay dày
+2006|Giữ ngón tay xa lưỡi cưa; găng tay có thể bị cuốn.
+2007|900 tấm, mỗi ngày 150 tấm. Mất bao nhiêu ngày?
+2008|6 ngày
+2009|5 ngày
+2010|9 ngày
+2011|Loại nào là 針葉樹?
+2012|Sugi (tuyết tùng)
+2013|Keyaki
+2014|Sugi có lá kim; sồi và keyaki có lá rộng.
+2015|Bụi gỗ trong không khí nguy hiểm thế nào?
+2016|Có thể cháy và nổ
+2017|Làm gỗ bị ướt
+2018|Không nguy hiểm
+2019|Vì vậy phải bật máy hút bụi.
+2021|Trạng thái
+2025|Nơi làm việc
+2026|Xưởng giặt công nghiệp
+2027|Chúng tôi chưa tìm thấy hướng dẫn thi chính thức của ngành này nên không ghi số câu hỏi hay điểm đỗ. Các bài dưới đây là kiến thức cơ bản của công việc, không phải phạm vi thi. Hãy xem thông báo mới nhất trước khi đăng ký.
+2028|Cung ứng đồ vải là gì
+2029|Công ty cho thuê và giặt ga giường, khăn, đồng phục và quần áo bệnh nhân cho khách sạn, bệnh viện và nhà hàng.
+2030|Quy trình: thu gom, phân loại, giặt, vắt, sấy, ủi, gấp, kiểm tra, đóng gói, rồi giao hàng.
+2031|~: ga giường, vỏ gối, khăn và các đồ vải tương tự.
+2032|Phân loại và vệ sinh
+2033|~: đồ vải đã dùng. Để riêng với đồ sạch để vi khuẩn không lây lan.
+2034|Phân loại theo loại vải, màu, độ bẩn và khách hàng.
+2035|Kiểm tra đồ bị bỏ quên bên trong: bút, chìa khóa, cả kim tiêm trong đồ bệnh viện. Không bóp bằng tay không.
+2036|Đồ có thể mang mầm bệnh được đựng trong túi riêng. Đeo găng tay, khẩu trang và tạp dề.
+2037|Rửa tay và thay tạp dề trước khi sang khu vực sạch.
+2038|Giặt và sấy
+2039|Bốn yếu tố quyết định kết quả: nhiệt độ nước, bột giặt, chuyển động của máy và thời gian.
+2040|Không cho quá đầy máy; vết bẩn sẽ không ra.
+2041|Không bao giờ trộn thuốc tẩy clo với axit; sẽ sinh khí độc.
+2042|~: máy sấy. Làm sạch lưới lọc xơ vải mỗi ngày vì xơ rất dễ cháy.
+2043|Đồ vải nóng chất đống có thể tự cháy. Để nguội trước.
+2044|Ủi, gấp và kiểm tra
+2045|~: máy ủi trục lớn dùng cho ga giường. Có thể kéo tay vào, nên hãy cầm mép vải khi đưa vào.
+2046|Biết nút dừng khẩn cấp ở đâu trước khi bắt đầu.
+2047|Kiểm tra vết bẩn, rách, tóc và mùi. Đồ không đạt để riêng để giặt lại hoặc sửa.
+2048|Đếm số cái trong mỗi bó và đối chiếu với phiếu giao hàng.
+2049|An toàn và sức khỏe
+2050|Phòng làm việc rất nóng. Thường xuyên uống nước và bổ sung muối để tránh <b>熱中症</b> (say nắng).
+2051|Sàn ướt trơn và xe chở đồ vải nặng. Đẩy chậm và nhìn phía trước.
+2052|Nếu vải bị kẹt, bấm dừng trước rồi mới kéo ra.
+2053|Khi đứng lâu, hãy đổi chân và giãn cơ.
+2054|giặt
+2055|phân loại
+2056|máy sấy
+2057|vắt nước
+2058|gấp
+2059|ga giường
+2060|vỏ gối
+2061|đồng phục
+2062|vết bẩn
+2063|vết rách
+2064|thuốc tẩy
+2065|lây nhiễm
+2066|giao hàng
+2067|thu gom
+2068|Tại sao để riêng đồ đã dùng và đồ sạch?
+2069|Để vi khuẩn không lây lan
+2070|Để khô nhanh hơn
+2071|Để tiết kiệm tiền
+2072|Đồ sạch có thể bị nhiễm bẩn lại.
+2073|Không làm sạch lưới lọc của máy sấy. Nguy hiểm gì?
+2074|Cháy
+2075|Vải đổi màu
+2076|Nước tràn
+2077|Xơ vải rất dễ cháy.
+2078|Vải bị kẹt trong máy ủi trục. Làm gì trước?
+2079|Bấm dừng
+2080|Kéo nhanh ra bằng tay
+2081|Cho thêm vải
+2082|Trục có thể kéo tay bạn vào.
+2083|Bạn thấy kim tiêm trong đồ vải bệnh viện. Làm gì?
+2084|Không chạm bằng tay và báo cáo
+2085|Vứt vào thùng rác thường
+2086|Bỏ vào túi áo
+2087|Kim đã dùng có thể truyền bệnh.
+2088|Không bao giờ được trộn thuốc tẩy clo với gì?
+2089|Axit
+2090|Khăn
+2092|Nhà máy xử lý
+2093|Các loại rác ở Nhật
+2094|~: rác thông thường từ nhà và văn phòng, do thành phố xử lý.
+2095|~: chất thải công nghiệp từ hoạt động kinh doanh, như bê tông vụn, nhựa và dầu thải. Chỉ công ty có giấy phép mới được xử lý.
+2096|~: giấy theo dõi chất thải công nghiệp từ nguồn đến nơi xử lý cuối cùng.
+2097|~: đổ rác trái phép. Bị phạt nặng, có thể đi tù.
+2098|3R và quy trình
+2099|~: giảm thiểu (リデュース), tái sử dụng (リユース) và tái chế (リサイクル), theo thứ tự này.
+2100|Quy trình: nhận và cân, phân loại sơ bộ, nghiền (破砕), phân loại bằng máy, nén (圧縮), rồi xuất đi.
+2101|~: cân xe tải. Khối lượng hàng = khối lượng khi đến − khối lượng xe không.
+2102|Ví dụ: xe đến nặng 9.200 kg, xe không nặng 5.700 kg. Hàng nặng 3.500 kg.
+2103|Phân loại vật liệu
+2104|Sắt bị nam châm hút còn nhôm thì không, nên máy có thể tách chúng.
+2105|~: chai nhựa: tháo nắp và nhãn, tráng sạch và làm bẹp.
+2106|Chai thủy tinh phân loại theo màu: trong suốt, nâu và màu khác.
+2107|Rác bẩn lẫn vào làm giảm chất lượng của cả lô. Tách ra ngay từ đầu.
+2108|Vật nguy hiểm
+2109|~: pin lithium-ion trong điện thoại, thuốc lá điện tử và sạc dự phòng. Nếu bị nghiền trong máy có thể cháy. Luôn lấy ra.
+2110|~: bình xịt và bình gas mini có thể nổ.
+2111|Amiăng (石綿) hại phổi. Không đập vỡ vật liệu xây dựng cũ có thể chứa amiăng; hãy báo cáo.
+2112|Kim, thủy tinh và đinh: đeo găng chống cắt và ủng có đế chống đâm.
+2113|Chất lỏng không rõ: không ngửi, không trộn.
+2114|An toàn máy và cháy
+2115|Không bao giờ trèo lên băng tải hoặc cho tay vào máy nghiền.
+2116|Nếu bị kẹt: tắt máy, ngắt điện, treo biển, rồi mới gỡ.
+2117|Có nhiều máy đào và xe nâng di chuyển. Mặc áo phản quang và không đi phía sau xe.
+2118|Nếu đống rác bốc khói: báo mọi người, gọi 119, và không tự mình bới ra.
+2119|Bụi và mùi: đeo khẩu trang, rửa tay và thay đồ trước khi ăn.
+2120|tài nguyên
+2121|chất thải
+2122|phân loại rác
+2123|tái sử dụng
+2124|sắt
+2125|kim loại
+2126|giấy
+2127|pin
+2128|máy nghiền
+2129|nén ép
+2130|đốt rác
+2131|chôn lấp
+2132|bốc cháy
+2133|cân
+2134|bụi
+2135|Xe đến nặng 8.000 kg, xe không nặng 5.500 kg. Hàng nặng bao nhiêu?
+2136|Tại sao phải lấy pin lithium ra?
+2137|Có thể cháy khi bị nghiền
+2138|Quá nhẹ
+2139|Màu tối
+2140|Đây là nguyên nhân cháy thường gặp ở nhà máy.
+2141|Tách sắt và nhôm bằng cách nào?
+2142|Bằng nam châm
+2143|Bằng nước
+2144|Bằng khí nóng
+2145|Nam châm không hút nhôm.
+2146|Máy nghiền bị kẹt. Làm gì là đúng?
+2147|Tắt máy và ngắt điện trước
+2148|Dùng chân đẩy
+2149|Cho thêm vật liệu để đẩy qua
+2150|Máy có thể chạy lại bất ngờ.
+2151|Giấy theo dõi chất thải công nghiệp gọi là gì?
+2152|Giấy này theo chất thải đến nơi xử lý cuối cùng.
+2153|Thứ tự đúng của 3R là gì?
+2154|Giảm thiểu, tái sử dụng, tái chế
+2155|Tái chế, tái sử dụng, giảm thiểu
+2156|Tái sử dụng, tái chế, giảm thiểu
+2157|Giảm rác luôn là tốt nhất.
+2158|Các loại kho và nhiệt độ
+2159|~: kho thường cho hàng hóa thông thường.
+2160|~: kho lạnh giữ hàng ở 10°C trở xuống.
+2161|~: kho gửi đồ cá nhân như đồ nội thất và giấy tờ.
+2162|Nhiệt độ chia theo cấp: C (mát, từ 10°C đến −18°C), F (đông lạnh, dưới −18°C đến −35°C) và SF (siêu lạnh, cho hàng như cá ngừ, dưới −35°C).
+2163|Hàng khô (ドライ) giữ ở khoảng 15 đến 25°C.
+2164|Kệ, pallet và thiết bị
+2165|~: kệ cố định vào sàn. <b>移動ラック</b> (idō rakku) có thể trượt để tiết kiệm chỗ.
+2166|~: khung thép xếp chồng được, dùng khi thùng yếu hoặc hay thay đổi bố trí.
+2167|~: kích thước phổ biến nhất ở Nhật là <b>1.100 × 1.100 mm</b> (loại 11). Không dùng pallet hỏng.
+2168|~: tải trọng sàn chịu được. Không bao giờ vượt quá.
+2169|~: máy quét mã vạch cầm tay.
+2170|Không xếp chồng pallet rỗng cao từ 30 cái trở lên.
+2171|Container và xe tải
+2172|~: container đường biển, thường là 20 ft (khoảng 6,1 m) và 40 ft (khoảng 12,2 m).
+2173|~: xếp hàng vào container. <b>デバンニング</b> (debanningu): dỡ hàng ra.
+2174|Mở cửa container từ từ vì hàng có thể đổ ra. Nếu cửa bị kẹt, không cố mở; liên hệ người phụ trách.
+2175|Xe tải gọi theo tải trọng: 2, 4 và 10 tấn. Thành xe <b>ウイング車</b> (uingu-sha) mở lên như cánh.
+2176|~: bàn nâng ở đuôi xe tải. Chỉ người đã được đào tạo mới được dùng.
+2177|Hợp đồng, phí và nghĩa vụ
+2178|~: chủ hàng (<b>寄託者</b>) giao hàng cho kho trông giữ.
+2179|~: phải giữ hàng của khách cẩn thận hơn đồ của mình.
+2180|~: bí mật công việc không được mang ra ngoài, kể cả đăng ảnh lên mạng xã hội.
+2181|Có hai loại phí: <b>保管料</b> (hokanryō) là phí lưu kho và <b>荷役料</b> (niyakuryō) là phí xếp dỡ.
+2182|~: một tháng chia ba kỳ: ngày 1–10, 11–20 và 21 đến cuối tháng.
+2183|Khi tính phí, 1 tấn là 1.000 kg hoặc 1,133 m³.
+2184|Bảo vệ hàng hóa
+2185|Hàng có mùi (<b>発散貨物</b>), như phân bón, lốp xe và cam quýt, để xa hàng khác.
+2186|Thuốc lá và sản phẩm sữa hút mùi, nên phải đặc biệt cẩn thận. Bìa các tông và nhựa cũng hút mùi.
+2187|Khi trời nóng ẩm, kiểm tra nhiệt độ, độ ẩm và đọng nước (<b>結露</b>). Thùng phồng lên là dấu hiệu.
+2188|Chừa khoảng trống giữa tường và hàng, đủ cho một người đi.
+2189|Không tự ý chuyển hàng sang chỗ khác. Báo trước, rồi ghi vị trí mới.
+2190|Thêm về vị trí, lấy hàng và tồn kho
+2191|~: hàng luôn ở một chỗ cố định. Dễ nhớ nhưng lãng phí chỗ trống.
+2192|~: để hàng vào chỗ nào còn trống. Tiết kiệm chỗ nhưng phải ghi lại.
+2193|~: dán nhãn lên từng món đã lấy. Hết nhãn là xong, nên ít sai sót.
+2194|~: tồn kho ít hơn số đặt. Hãy báo cáo; không bao giờ sửa số trên chứng từ.
+2195|~: đếm lần lượt một số mặt hàng cứ vài ngày một lần. <b>一斉棚卸</b> (issei tanaoroshi) đếm tất cả cùng lúc.
+2196|Phiếu kiểm kê phải ghi người đếm, ngày và số lượng.
+2197|Đơn vị và từ đếm
+2198|1 inch = 2,54 cm. 1 foot = 30,48 cm. Thường gặp trên hàng nhập khẩu.
+2199|Diện tích = dài × rộng. 1 tsubo (坪) khoảng 3,3 m².
+2200|~ đồ nhỏ, <b>枚</b> (mai) đồ phẳng như giấy và pallet, <b>本</b> (hon) đồ dài, <b>台</b> (dai) xe và máy.
+2201|~ thùng, <b>袋</b> (fukuro) bao, <b>束</b> (taba) bó.
+2202|Học cách đọc: 1本 ippon, 3本 sanbon, 6本 roppon. 1個 ikko, 6個 rokko.
+2203|Lái xe nâng an toàn
+2204|Chạy với càng cách sàn <b>15 đến 20 cm</b> và cột nâng ngả về sau.
+2205|Tuân thủ tốc độ trong kho, ví dụ 8 km/h, và đi chậm qua khe nối sàn.
+2206|Trước khi nâng: dừng trước hàng, dựng cột thẳng, đưa càng vào thẳng, rồi nâng nhẹ để kiểm tra.
+2207|Không dừng gấp, quay gấp hoặc khởi hành gấp.
+2208|Năm bước đỗ xe: <b>hạ càng, kéo phanh tay, tắt máy, rút chìa khóa, chèn bánh</b>. Làm đủ dù chỉ xuống xe một lát.
+2209|Nhãn nguy hiểm và hóa chất
+2210|~: nhãn nguy hiểm giống nhau trên toàn thế giới: hình thoi viền đỏ.
+2211|Ngọn lửa là dễ cháy. Đầu lâu là độc. Chất lỏng nhỏ lên tay là ăn mòn da và kim loại.
+2212|Xem nhãn trước khi chạm, mặc đồ bảo hộ, và tránh lửa, nhiệt, ma sát và va đập.
+2213|Gia công lưu thông (流通加工)
+2214|~: dán nhãn. <b>札付け</b> (fudatsuke): gắn thẻ giá hoặc thẻ nhãn hiệu.
+2215|~: ghép nhiều món thành một bộ.
+2216|~: dùng máy dò kiểm tra kim sót lại trong quần áo.
+2217|Mở thùng: chỉ đẩy lưỡi dao ra một chút để không làm xước hàng. Nếu lưỡi gãy, tìm cho đến khi thấy mảnh gãy.
+2218|Tai nạn và cách phòng tránh
+2219|Giáo trình chính thức ghi trượt và vấp ngã là tai nạn nhiều nhất, khoảng 26% năm 2024.
+2220|Nâng một mình: nam tối đa khoảng 40% trọng lượng cơ thể, nữ 24%. Nặng hơn thì nâng cùng người khác.
+2221|Xe lồng: một người đẩy khi dưới 300 kg. Giảm tốc trước khi dừng hoặc rẽ 2 mét.
+2222|~: huấn luyện dự đoán nguy hiểm gồm 4 bước: có nguy hiểm gì, cái nào quan trọng nhất, bạn sẽ làm gì, và cả nhóm thống nhất làm gì.
+2223|Nhờ 指差呼称 (chỉ tay và đọc to), sai sót giảm từ 2,38% xuống 0,38%.
+2224|Động đất khi ở trong kho: tránh xa kệ và che đầu. Mất điện trong kho lạnh: ra ngay theo đèn khẩn cấp.
+2225|nhập kho
+2226|hết hàng, thiếu hàng
+2227|hàng bị bỏ sót
+2228|chủ hàng gửi kho
+2229|phiếu gửi hàng
+2230|thẻ hàng
+2231|đọng nước
+2232|nhiệt độ
+2233|độ ẩm
+2234|trọng lượng
+2235|lối đi
+2236|vật chèn bánh
+2237|hướng dẫn xe
+2238|hàng trả lại
+2239|số sê-ri
+2240|bình chữa cháy
+2241|độc hại
+2242|冷蔵倉庫 giữ hàng ở nhiệt độ nào?
+2243|10°C trở xuống
+2244|20°C trở xuống
+2245|Đúng 0°C
+2246|Giới hạn trên của kho lạnh là 10°C.
+2247|Khi chạy với pallet, càng cao bao nhiêu?
+2248|15 đến 20 cm
+2249|50 đến 60 cm
+2250|Chạm sàn
+2251|Đủ thấp để ổn định, đủ cao để không vướng.
+2252|Thứ tự đỗ xe nâng đúng là gì?
+2253|Hạ càng, phanh, tắt máy, chìa khóa, chèn bánh
+2254|Tắt máy, chìa khóa, hạ càng, phanh, chèn bánh
+2255|Phanh, chìa khóa, tắt máy, chèn bánh, hạ càng
+2256|Đây là năm bước đỗ xe trong giáo trình chính thức.
+2257|Trong 三期制, kỳ thứ hai là những ngày nào?
+2258|Một tháng có ba kỳ: 1–10, 11–20 và 21–cuối tháng.
+2259|Hàng để vào bất kỳ chỗ trống nào. Đó là hệ thống gì?
+2260|Tiết kiệm chỗ nhưng luôn phải ghi vị trí.
+2261|Hàng nào phải để riêng vì có mùi?
+2262|Phân bón và lốp xe
+2263|Giấy và bút
+2264|Đĩa và ly
+2265|Đó gọi là 発散貨物.
+2266|Tồn kho có 8 nhưng phiếu đặt ghi 10. Bạn làm gì?
+2267|Báo cho văn phòng
+2268|Sửa phiếu thành 8
+2269|Gửi 8 và im lặng
+2270|Đó là 欠品. Không được tự sửa chứng từ.
+2271|「デバンニング」 là gì?
+2272|Dỡ hàng khỏi container
+2273|Xếp hàng vào container
+2274|Rửa container
+2275|バンニング là xếp vào, デバンニング là dỡ ra.
+2276|Từ đếm nào dùng cho pallet?
+2277|Pallet đếm như đồ phẳng: 1枚, 2枚.
+2278|Một nam giới nặng 60 kg. Một mình nâng được khoảng bao nhiêu?
+2279|40% của 60 kg là 24 kg.
+2280|Cửa container bị kẹt. Làm gì là đúng?
+2281|Không cố mở, liên hệ người phụ trách
+2282|Dùng xe nâng mở ra
+2283|Đập bằng búa
+2284|Nếu container hỏng, kho phải chịu trách nhiệm.
+2285|Nhãn hình thoi có đầu lâu nghĩa là gì?
+2286|Độc
+2287|Dễ vỡ
+2288|Dễ cháy
+2289|Đó là nhãn GHS cho chất độc.
+2290|Lưỡi dao gãy khi mở thùng. Bạn làm gì?
+2291|Tìm cho đến khi thấy mảnh gãy
+2292|Thay lưỡi rồi làm tiếp
+2293|Đóng thùng lại
+2294|Mảnh gãy có thể nằm trong hàng của khách.
+2295|Bước đầu tiên của KYT là gì?
+2296|Tìm nguy hiểm tiềm ẩn
+2297|Thống nhất lời hứa của nhóm
+2298|Đếm tồn kho
+2299|Các bước: tìm nguy hiểm, chọn cái chính, nghĩ biện pháp, quyết định.
+2300|Quyền của người được chăm sóc và điều bị cấm
+2301|~: hạn chế thân thể người được chăm sóc. Về nguyên tắc bị cấm, kể cả quây giường để họ không ra được.
+2302|~: ngược đãi: bạo lực, lời nói nặng, bỏ mặc, xâm hại tình dục và lấy tiền. Nếu thấy, bạn phải báo cáo.
+2303|~: chất lượng cuộc sống. Mục tiêu không chỉ là sống, mà là sống theo cách người đó hài lòng.
+2304|~: bình thường hóa: mọi người, có khuyết tật hay không, sống cuộc sống bình thường trong cùng cộng đồng.
+2305|~: hoạt động cơ bản như ăn, đi lại, tắm và đi vệ sinh. <b>IADL</b> phức tạp hơn: mua sắm, nấu ăn và quản lý tiền.
+2306|Phòng lây nhiễm
+2307|Ba nguyên tắc: không mang mầm bệnh vào, không mang ra, không làm lây lan.
+2308|~: phòng ngừa chuẩn: coi máu, dịch cơ thể, chất nôn và chất thải của mọi người đều có thể lây bệnh. Luôn đeo găng tay.
+2309|Giọt bắn: cúm. Không khí: lao và sởi. Tiếp xúc: norovirus và O-157.
+2310|Thay găng tay cho từng người và từng việc, rồi rửa tay.
+2311|Chỗ hay bị bỏ sót khi rửa: đầu ngón tay, kẽ ngón, mu bàn tay, gốc ngón cái và cổ tay.
+2312|Dấu hiệu cần nhận biết
+2313|Mất nước: môi và da khô, ít nước tiểu, huyết áp giảm, mạch nhanh.
+2314|~): phù do tích nước. Nâng chân lên, theo dõi và báo cáo.
+2315|Nước tiểu bình thường khoảng 1.000 đến 1.500 ml mỗi ngày, 4 đến 6 lần, màu vàng nhạt.
+2316|Phân đỏ, đen hoặc trắng là bất thường. Không xả đi; cho y tá xem.
+2317|Táo bón: chất xơ, nước, vận động nhẹ và thói quen ngồi bồn cầu sau bữa ăn.
+2318|~: cơ thể yếu đi do nằm quá lâu. Giúp họ ngồi dậy và vận động trong khả năng.
+2319|Bốn loại sa sút trí tuệ chính
+2320|~: Alzheimer: bắt đầu từ từ bằng việc quên chuyện mới xảy ra và nặng dần.
+2321|~: do mạch máu: do mạch máu não bị tắc hoặc vỡ. Nặng lên theo từng bậc.
+2322|~: thể Lewy: thấy những thứ không có thật và cử động cứng như Parkinson.
+2323|~: trán thái dương: thay đổi tính cách và lặp lại cùng hành động.
+2324|~: triệu chứng cốt lõi như mất trí nhớ và nhầm lẫn thời gian, nơi chốn. <b>BPSD</b> là triệu chứng hành vi như lo âu, đi lang thang và tức giận, phụ thuộc vào môi trường.
+2325|Nói chuyện phù hợp với từng người
+2326|Mắt kém: gọi tên trước khi chạm. Giải thích vị trí theo mặt đồng hồ, ví dụ súp ở hướng 3 giờ.
+2327|Tai kém: nói từ phía trước, chậm và rõ, để họ thấy môi. Không cần hét. Cũng có thể viết ra.
+2328|~: mất ngôn ngữ do tổn thương não. Dùng câu ngắn, hình ảnh và câu hỏi có hoặc không.
+2329|~: bàn giao thông tin cho ca sau. Tách sự thật với ý kiến của bạn.
+2330|Ghi chép ngay và đúng sự thật: khi nào, ai, ở đâu, việc gì và bao nhiêu.
+2331|Hỗ trợ ăn uống và vệ sinh miệng
+2332|Ngồi bên cạnh ngang tầm mắt. Nếu bạn đứng, cằm họ ngẩng lên và dễ bị sặc.
+2333|Nếu liệt một bên, đưa thức ăn vào bên khỏe.
+2334|Rút thìa ra theo phương ngang, và không nói chuyện khi họ đang nhai.
+2335|Sau khi ăn: kiểm tra thức ăn còn trong miệng, vệ sinh miệng và để họ ngồi khoảng 30 phút.
+2336|Tháo răng giả hàm dưới trước, lắp hàm trên trước. Rửa bằng nước mát và ngâm trong nước.
+2340|hỗ trợ
+2341|nước tiểu
+2342|phân
+2343|táo bón
+2344|tiêu chảy
+2345|phù
+2346|sốt
+2347|trở mình trên giường
+2348|tay vịn
+2349|tã
+2350|răng giả
+2351|nuốt
+2352|đau
+2353|ghi chép
+2354|y tá
+2355|Quây giường để người được chăm sóc không ra được là gì?
+2356|Hạn chế thân thể, về nguyên tắc bị cấm
+2357|Chăm sóc tốt
+2358|Bắt buộc vào ban đêm
+2359|Đó được coi là 身体拘束.
+2360|Bệnh nào lây qua không khí?
+2361|Lao
+2362|Norovirus
+2363|Tiểu đường
+2364|Norovirus lây qua tiếp xúc, còn tiểu đường không lây.
+2365|Thấy những thứ không có thật và cử động cứng là loại sa sút trí tuệ nào?
+2366|Ảo giác và dấu hiệu giống Parkinson là đặc trưng của thể Lewy.
+2367|Tại sao phải ngồi khi giúp người khác ăn?
+2368|Để cằm họ không ngẩng lên
+2369|Để bạn không mệt
+2370|Để nhanh hơn
+2371|Khi cằm ngẩng, thức ăn dễ vào đường thở.
+2372|Người được chăm sóc nghe kém. Nên nói thế nào?
+2373|Từ phía trước, chậm và rõ
+2374|Hét từ phía sau
+2375|Thì thầm vào tai
+2376|Cử động môi và nét mặt giúp họ hiểu.
+2377|Mua sắm và quản lý tiền là?
+2378|IADL
+2379|ADL
+2380|BPSD
+2381|ADL là hoạt động cơ bản như ăn và tắm.
+2382|Sau bữa ăn, người được chăm sóc nên?
+2383|Ngồi khoảng 30 phút
+2384|Nằm xuống ngay
+2385|Tắm ngay
+2386|Giúp thức ăn không trào ngược vào phổi.
+2387|30 câu, 100 điểm
+2388|10 câu, 50 điểm
+2389|Phần lý thuyết có 25 câu an toàn thực phẩm, mỗi câu 3 điểm, và 5 câu an toàn lao động, mỗi câu 5 điểm. Các bài dưới đây tóm tắt giáo trình chính thức của OTAFF, có miễn phí bằng nhiều thứ tiếng.
+2390|Nhiệt độ cần nhớ
+2391|Vi khuẩn sinh sôi nhanh ở 20 đến 50°C, nhanh nhất ở 30 đến 40°C. Dưới 10°C chậm lại, và dưới −15°C thì dừng.
+2392|Hải sản tươi: 5°C trở xuống. Thịt và sữa: 10°C trở xuống. Đồ đông lạnh: −18°C trở xuống.
+2393|Sau khi nấu, làm nguội nhanh: xuống 20°C trong 30 phút hoặc 10°C trong 60 phút.
+2394|~: bào tử, dạng vi khuẩn sống được trên 100°C. Muốn diệt phải 120°C trong 4 phút.
+2395|Vì vậy không được để cà ri và món hầm ở nhiệt độ phòng. Vi khuẩn <b>ウエルシュ菌</b> (Clostridium perfringens) có thể sinh sôi trở lại.
+2396|Không nhồi quá đầy tủ lạnh để khí lạnh lưu thông. Tủ đông tốt nhất khi đầy 80 đến 90%.
+2397|Chất gây dị ứng
+2398|Bắt buộc ghi nhãn (<b>特定原材料</b>): tôm, cua, óc chó, lúa mì, kiều mạch, trứng, sữa, đậu phộng, và từ tháng 4 năm 2026 có thêm hạt điều.
+2399|Nấu chín không làm mất chất gây dị ứng, và chỉ một chút cũng có thể nguy hiểm.
+2400|Sau khi xử lý chất gây dị ứng, rửa máy và dụng cụ trước khi làm sản phẩm tiếp theo.
+2401|Làm sản phẩm không có chất gây dị ứng trước, rồi mới làm loại có.
+2402|Rửa tay và quần áo làm việc
+2403|Làm ướt, xoa xà phòng khoảng 30 giây, tráng khoảng 20 giây, lau bằng khăn giấy, rồi dùng cồn.
+2404|Cồn kém tác dụng trên tay ướt, nên hãy lau khô trước.
+2405|Cho hết tóc vào mũ, và đeo khẩu trang che từ mũi đến cằm.
+2406|Không đi vệ sinh khi mặc quần áo làm việc.
+2407|Dị vật và khử trùng
+2408|Tránh dị vật: không mang bút rời, ghim bấm hoặc trang sức vào, và đếm lưỡi dao.
+2409|Dung dịch clo: ngâm 5 phút ở 200 ppm, hoặc 10 phút ở 100 ppm.
+2410|Rửa trước, rồi khử trùng. Clo kém tác dụng trên bề mặt bẩn.
+2411|~: giun trong cá như cá thu saba. Chết ở 70°C, hoặc khi cấp đông −20°C trong 24 giờ.
+2412|Tính toán kế hoạch công việc
+2413|Câu hỏi về kế hoạch thường là phép tính đơn giản. Ví dụ: 600 hộp cơm, 4 người mỗi người làm 50 hộp một giờ: 600 ÷ (4 × 50) = <b>3 giờ</b>.
+2414|Nguyên liệu: 300 suất × 120 g = 36.000 g = <b>36 kg</b>.
+2415|Tính ngược từ giờ giao hàng để tìm giờ bắt đầu, gồm cả thời gian dọn vệ sinh.
+2416|Tai nạn trong nhà máy thực phẩm
+2417|Nhiều nhất năm 2022: trượt và vấp ngã khoảng 31%, bị máy kẹp khoảng 19%, đứt tay khoảng 11%.
+2418|Không chạy, và lau khô nước và dầu đổ ngay.
+2419|Để dao đúng chỗ, không để trong bồn rửa hoặc dưới khăn.
+2420|Bỏng: làm mát dưới vòi nước, rồi báo cáo dù nhẹ.
+2423|vi khuẩn
+2424|quản lý nhiệt độ
+2425|làm lạnh
+2426|rửa
+2427|trứng
+2428|lúa mì
+2429|đậu phộng
+2430|tóc
+2431|quần áo làm việc
+2432|công đoạn
+2433|bị thối, hỏng
+2434|Vi khuẩn sinh sôi nhanh nhất ở nhiệt độ nào?
+2435|30 đến 40°C
+2436|0 đến 5°C
+2437|70 đến 80°C
+2438|Gần bằng nhiệt độ cơ thể người.
+2439|Chất gây dị ứng nào bắt buộc ghi nhãn từ tháng 4 năm 2026?
+2440|Hạt điều
+2441|Gạo
+2442|Cà rốt
+2443|カシューナッツ được thêm vào danh sách bắt buộc từ tháng 4 năm 2026.
+2444|480 hộp cơm, 4 người, mỗi người 40 hộp một giờ. Mất bao nhiêu giờ?
+2445|3 giờ
+2446|4 giờ
+2447|12 giờ
+2448|Nên làm gì với cà ri còn thừa?
+2449|Làm nguội nhanh và cho vào tủ lạnh
+2450|Để trong nồi qua đêm
+2451|Đậy kín ở nhiệt độ phòng
+2452|Bào tử chịu nhiệt có thể sinh sôi trở lại khi nguội chậm.
+2453|Dụng cụ còn bẩn. Làm gì là đúng?
+2454|Rửa trước, rồi khử trùng
+2455|Khử trùng ngay
+2456|Chỉ lau qua
+2457|Chất bẩn làm thuốc khử trùng mất tác dụng.
+2458|250 suất, mỗi suất 80 g thịt. Tổng cộng bao nhiêu thịt?
+2459|Khoảng 70
+2461|Do đơn vị tổ chức quy định
+2462|Chọn một: trồng trọt nói chung (耕種農業全般) hoặc chăn nuôi nói chung (畜産農業全般). Kỳ thi có lý thuyết, thực hành bằng hình vẽ hoặc ảnh, và nghe chỉ dẫn công việc bằng tiếng Nhật.
+2463|Quan sát cây trồng
+2464|Lá dưới bị vàng: thường là thiếu đạm.
+2465|Đáy cà chua thối đen (<b>尻腐れ</b>): thiếu canxi, thường do đất quá khô.
+2466|Thân dài và yếu (<b>徒長</b>): thiếu ánh sáng, hoặc quá nhiều nước và nóng.
+2467|Đốm trắng như bột trên lá: <b>うどんこ病</b> (phấn trắng), một bệnh do nấm.
+2468|Héo ban ngày, tươi lại buổi sáng: kiểm tra rễ và bệnh trong đất.
+2469|Sâu bệnh, cỏ và phòng ngừa
+2470|~: rệp, hút nhựa cây và truyền virus.
+2471|~: nhện đỏ, ở mặt dưới lá khi trời nóng khô.
+2472|~: lưới chống côn trùng, bảo vệ cây không cần thuốc.
+2473|Không dùng mãi một loại thuốc, vì sâu bệnh sẽ kháng thuốc.
+2474|Nhổ cây bệnh và mang ra khỏi ruộng.
+2475|Lúa và nhà kính
+2476|Lúa: làm mạ, bừa ruộng (<b>代かき</b>), cấy (<b>田植え</b>), quản lý nước, phơi ruộng một thời gian (<b>中干し</b>), rồi gặt (<b>稲刈り</b>).
+2477|中干し làm rễ khỏe và hạn chế đẻ nhánh quá nhiều.
+2478|Nhà kính: mở cửa thông gió khi trời nóng ban ngày, và đóng lại trước đêm lạnh.
+2479|Độ ẩm cao gây bệnh nấm.
+2480|Thu hoạch và xuất hàng
+2481|Thu hoạch rau lá vào buổi sáng mát, rồi làm lạnh nhanh (<b>予冷</b>).
+2482|Phân loại theo cỡ (S, M, L) và chất lượng, loại bỏ cái hỏng.
+2483|Cầm trái cây nhẹ nhàng; vết dập nhỏ cũng nhanh thối.
+2484|Ghi xuất xứ, loại và trọng lượng lên bao bì.
+2485|Chăm sóc vật nuôi
+2486|Kiểm tra mỗi ngày: sức ăn, phân, dáng đi, hơi thở và mắt. Báo cáo con vật không ăn.
+2487|~: sữa non, sữa đầu tiên sau khi sinh, chứa miễn dịch. Cho bê uống càng sớm càng tốt.
+2488|Vắt sữa: lau sạch núm vú, kiểm tra những tia đầu, gắn máy, rồi nhúng thuốc khử trùng.
+2489|~: viêm vú. Dấu hiệu là sữa vón cục và bầu vú nóng. Không được xuất sữa này.
+2490|Bệnh như cúm gia cầm và dịch tả lợn cổ điển phải báo ngay. Không mang sản phẩm thịt từ nước ngoài vào.
+2492|cây lúa
+2493|rau
+2494|trái cây
+2495|lá
+2496|thân cây
+2497|hoa
+2498|cày xới đất
+2499|làm cỏ
+2500|xuất hàng
+2501|chuồng bò
+2502|bê con
+2503|Đáy quả cà chua bị đen. Nguyên nhân thường là gì?
+2504|Thiếu canxi
+2505|Quá nhiều ánh sáng
+2506|Hạt giống cũ
+2507|Gọi là 尻腐れ và hay gặp khi đất khô.
+2508|Tại sao phải đổi loại thuốc trừ sâu?
+2509|Để sâu bệnh không kháng thuốc
+2510|Để có mùi dễ chịu
+2511|Để lá to hơn
+2512|Con sống sót sinh sản và càng khó diệt.
+2513|中干し trong trồng lúa để làm gì?
+2514|Để rễ khỏe
+2515|Để diệt lúa già
+2516|Để tiết kiệm phân bón
+2517|Ruộng được phơi khô một thời gian để rễ có không khí.
+2518|Sáng nay một con bò không ăn. Bạn làm gì?
+2519|Báo cấp trên
+2520|Chờ một tuần
+2521|Tự cho uống thuốc
+2522|Bỏ ăn là dấu hiệu bệnh sớm nhất.
+2523|Sữa đầu tiên của bò sau khi sinh gọi là gì?
+2524|Chứa miễn dịch cho bê.
+2525|Đốm trắng như bột trên lá là gì?
+2526|Bệnh do nấm
+2527|Phân bón còn sót
+2528|Dấu hiệu sắp thu hoạch được
+2529|うどんこ病 do nấm gây ra.
+2530|20 câu, 20 phút
+2531|30 câu, 30 phút
+2532|Phải đỗ cả lý thuyết và thực hành. Phạm vi chính thức gồm chuẩn bị, dụng cụ, vật tư, máy móc, các bộ phận và nơi cần làm sạch, rác thải và bảo quản thiết bị.
+2533|Dụng cụ có trong phạm vi thi
+2534|~: cây lau sàn: khô, ướt và phẳng (フラット).
+2535|~: cây gạt nước cho kính. Cũng có loại cho sàn.
+2536|~: cây bôi nước lau kính, dùng trước cây gạt nước.
+2537|~: dao cạo bã kẹo cao su và nhãn dán.
+2538|~: ky hốt rác cán dài có nắp đóng.
+2539|~: cây thông bồn cầu.
+2540|Máy vệ sinh
+2541|~: máy đánh sàn có bàn chải quay. Nâng tay cầm thì máy đi sang phải, hạ xuống thì sang trái.
+2542|~: vừa chà vừa hút nước bẩn, dùng cho sàn rộng.
+2543|~: máy hút nước. Không bao giờ dùng máy hút bụi thường để hút nước.
+2544|~: máy giặt thảm, phun rồi hút lại.
+2545|~: máy phun áp lực cao cho khu vực ngoài trời. Không bao giờ hướng vào người.
+2546|Các loại sàn
+2547|~: sàn đàn hồi như PVC. Được phủ sáp và không hợp nhiều nước.
+2548|~: sàn cứng như đá cẩm thạch, đá granit và gạch. Axit làm hỏng đá cẩm thạch.
+2549|~: thảm. Hút bụi hằng ngày, và xử lý vết bẩn nhanh bằng cách thấm, không chà.
+2550|~: sàn gỗ. Dùng khăn vắt kỹ vì nước làm hỏng gỗ.
+2551|Vệ sinh hằng ngày và định kỳ
+2552|~: việc hằng ngày: quét, lau, rác và nhà vệ sinh.
+2553|~: việc định kỳ, ví dụ mỗi tháng: rửa và phủ sáp sàn.
+2554|Phủ sáp: dời đồ đạc, quét, chà bằng máy, hút nước bẩn, tráng, để khô, phủ lớp sáp mỏng, để khô, đặt đồ đạc lại.
+2555|Chụp ảnh hoặc ghi lại vị trí đồ đạc để đặt lại đúng chỗ.
+2556|Phòng khách sạn và bệnh viện
+2557|Phạm vi thi gồm dọn giường và thay đồ dùng cho khách (アメニティ).
+2558|Trải ga căng, không nhăn, gấp góc gọn gàng.
+2559|Bệnh viện: làm từ nơi sạch đến nơi bẩn, và thay khăn cho mỗi phòng.
+2560|Lau những chỗ hay chạm, như tay nắm cửa và công tắc, bằng thuốc khử trùng.
+2561|Pha loãng và bảo quản thiết bị
+2562|Pha 10 L với tỷ lệ 50 lần: 10.000 ÷ 50 = <b>200 ml</b> chất tẩy, còn lại là nước.
+2563|Cho nước trước, rồi chất tẩy, để tránh bọt và bắn.
+2564|Giặt, vắt và phơi khô cây lau và khăn sau khi dùng để không hôi hoặc mốc.
+2565|Kiểm tra dây điện và phích cắm trước khi dùng. Ở nơi ướt dùng cầu dao chống rò điện (漏電遮断器).
+2567|bồn cầu
+2568|bồn rửa mặt
+2569|cầu thang
+2570|trần nhà
+2571|tường
+2572|quạt thông gió
+2573|đèn chiếu sáng
+2574|pha loãng
+2575|bổ sung
+2576|lau
+2577|quét
+2578|chà, đánh bóng
+2579|Cần 5 L với tỷ lệ pha loãng 100 lần. Cần bao nhiêu chất tẩy?
+2580|Nước đổ ra sàn. Dùng máy nào?
+2581|Máy hút bụi thường
+2582|Máy hút bụi thường có thể chập điện nếu hút nước.
+2583|Cà phê đổ lên thảm. Làm gì là đúng?
+2584|Thấm bằng khăn
+2585|Chà mạnh
+2586|Đổ thuốc tẩy lên
+2587|Chà làm vết bẩn lan ra và hỏng sợi thảm.
+2588|Phủ sáp thế nào là đúng?
+2589|Mỏng, và để khô trước lớp tiếp theo
+2590|Một lớp dày
+2591|Khi sàn còn ướt
+2592|Lớp dày khô không đều và bong ra.
+2593|Bã kẹo cao su dính trên sàn. Dùng dụng cụ nào?
+2594|Cạo nhẹ để không làm xước sàn.
+2595|15 câu, 100 điểm
+2596|Phần lý thuyết có 10 câu vệ sinh, mỗi câu 4 điểm, 10 câu chế biến, mỗi câu 3 điểm, và 10 câu phục vụ, mỗi câu 3 điểm. Giáo trình chính thức có trên trang OTAFF.
+2597|Phục vụ khách từng bước
+2598|Chào, hỏi số người, mời ngồi, mang nước hoặc trà và thực đơn, nhận và nhắc lại món, phục vụ, dọn bàn, rồi thanh toán.
+2599|Nói tên món khi mang ra: <b>お待たせしました。〜でございます</b>.
+2600|Đĩa nóng: nhắc khách <b>お熱いのでお気をつけください</b>.
+2601|Trước khi dọn: <b>お下げしてもよろしいですか</b> (tôi dọn được không ạ?).
+2602|Tiền mặt: nói số tiền nhận và tiền thối, ví dụ “<b>一万円お預かりします</b>”.
+2603|Khách cần hỗ trợ thêm
+2604|Khách đi xe lăn: dọn lối đi và dời một ghế. Hỏi trước khi đẩy.
+2605|Trẻ nhỏ: mời ghế trẻ em và muỗng nĩa nhựa, để đồ nóng ra xa.
+2606|Khách Hồi giáo: ngoài thịt heo, hãy nói cả về cồn trong mirin và rượu nấu ăn.
+2607|Không phục vụ rượu bia cho người dưới 20 tuổi hoặc người lái xe.
+2608|Chuẩn bị nguyên liệu
+2609|Rửa rau dưới vòi nước. Rau ăn sống còn phải khử trùng theo quy định của quán.
+2610|Không rửa thịt sống trong bồn vì nước bắn làm lây vi khuẩn.
+2611|Khoai tây: cắt bỏ mầm và phần xanh vì có chất độc solanin.
+2612|Ghi ngày mở và hạn dùng lên hộp đựng.
+2613|Nấu và giữ thức ăn an toàn
+2614|Thịt xay như hamburg steak phải chín hẳn: 75°C trong 1 phút.
+2615|Giữ đồ nóng trên 65°C và đồ lạnh dưới 10°C.
+2616|Thay dầu chiên khi dầu sẫm, nhiều bọt hoặc bốc khói ở nhiệt độ thấp.
+2617|Lau khô nguyên liệu ướt trước khi chiên để dầu không bắn.
+2618|Vệ sinh quán
+2619|Thớt và dao: rửa bằng nước rửa, tráng, khử trùng, rồi để khô.
+2620|Để riêng khăn lau bàn và khăn bếp.
+2621|Vệ sinh bẫy mỡ (<b>グリストラップ</b>) thường xuyên để cống không tắc hoặc hôi.
+2622|Đổ rác mỗi ngày và luôn đậy nắp để chuột và gián không đến.
+2625|ghế, chỗ ngồi
+2626|nước
+2627|đĩa
+2628|đũa
+2629|đồ uống
+2630|mang về
+2631|món gợi ý
+2632|cay
+2633|tủ lạnh
+2634|dầu
+2635|sơ chế
+2636|bày món
+2637|tiền thối
+2638|Khoai tây mọc mầm. Làm gì là đúng?
+2639|Cắt bỏ mầm và phần xanh
+2640|Nấu cả mầm
+2641|Chỉ cần rửa
+2642|Mầm có chất độc solanin.
+2643|Tại sao không nên rửa thịt sống trong bồn?
+2644|Nước bắn làm lây vi khuẩn
+2645|Thịt bị dai
+2646|Tốn nước hơn
+2647|Nhiệt diệt vi khuẩn, rửa thì không.
+2648|Khách đi ô tô đến gọi bia. Bạn làm gì?
+2649|Lịch sự từ chối và mời đồ uống khác
+2650|Chỉ phục vụ một ly
+2651|Phục vụ nếu khách nài nỉ
+2652|Phục vụ rượu bia cho người lái xe cũng là vi phạm pháp luật.
+2653|Giữ đồ nóng ở nhiệt độ nào?
+2654|Trên 65°C
+2655|Khoảng 40°C
+2656|Nhiệt độ phòng
+2657|Vi khuẩn thích nhất 20 đến 50°C.
+2658|Bạn muốn dọn đĩa. Nói gì?
+2659|Hỏi trước, vì khách có thể chưa ăn xong.
+2662|Giáo trình JAC và lịch thi (nhiều thứ tiếng)
+2663|Hướng dẫn thi chính thức (PDF, tiếng Nhật)
+2664|Danh sách mọi kỳ thi SSW trên trang Cục Xuất nhập cảnh (tiếng Nhật)
+2665|Hướng dẫn thi phục vụ mặt đất (PDF, tiếng Nhật)
+2666|Hướng dẫn thi bảo dưỡng máy bay (PDF, tiếng Nhật)
+2667|Hướng dẫn thi bảo trì đường ray (PDF, tiếng Nhật)
+2668|Hướng dẫn thi bảo trì điện (PDF, tiếng Nhật)
+2669|Hướng dẫn thi bảo trì toa tàu (PDF, tiếng Nhật)
+2670|Hướng dẫn thi chế tạo toa tàu (PDF, tiếng Nhật)
+2671|Hướng dẫn thi nhân viên vận hành (PDF, tiếng Nhật)
+2672|Câu hỏi mẫu và tài liệu học chính thức (大日本水産会)
+2673|Hướng dẫn thi đánh bắt (PDF, tiếng Nhật)
+2674|Hướng dẫn thi nuôi trồng (PDF, tiếng Nhật)
+2675|Giáo trình chăm sóc chính thức (PDF, tiếng Anh)
+2676|Hướng dẫn thi kỹ năng (PDF, tiếng Nhật)
+2677|Hướng dẫn thi tiếng Nhật chăm sóc (PDF, tiếng Nhật)
+2678|Giáo trình chính thức của OTAFF (nhiều thứ tiếng)
+2679|Giáo trình chính thức của OTAFF (tiếng Nhật và ngôn ngữ khác)
