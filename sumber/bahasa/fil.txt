@@ -1036,3 +1036,1536 @@
 2022|Bagong larangan, Enero 2026
 2660|Nilalaman ng pahinang ito
 2661|Nasa Ingles pa ang ilang bagong aralin sa pahinang ito. Susunod ang salin.
+1098|30 tanong, 60 minuto
+1099|65% sa bawat bahagi
+1100|Sibil, gusali, lifeline
+1101|Pumili ng isa sa tatlong grupo: civil engineering (土木), gusali (建築), o lifeline at kagamitan (ライフライン・設備). Buod ng opisyal na aklat ng JAC ang mga aralin sa ibaba. Libre itong mada-download sa ilang wika.
+1102|Ang tatlong grupo ng trabaho
+1103|~: kalsada, tulay, tunnel, dam, at ilog.
+1104|~: bahay at gusali, mula balangkas hanggang finishing.
+1105|~: kuryente, tubig, gas, telekomunikasyon, at aircon.
+1106|~: ang pangunahing kontratista. Ang <b>下請</b> (shitauke) ay subkontratistang nasa ilalim nito.
+1107|~: ang foreman ng grupo mo. Sa kanya muna iulat ang bawat problema.
+1108|Mga bahagi ng gusali at ayos ng trabaho
+1109|~: ang pundasyon, na naglilipat ng bigat ng gusali sa lupa.
+1110|~: patayong haligi. Ang <b>梁</b> (hari) ay pahalang na biga na nagdurugtong sa mga haligi.
+1111|~: reinforced concrete (RC). Malakas ang kongkreto sa pagdiin at malakas ang bakal sa paghila, kaya nagtutulungan sila.
+1112|Karaniwang ayos sa kongkreto: ilagay ang bakal (鉄筋), ikabit ang porma (型枠), magbuhos (打設), mag-curing (養生), saka tanggalin ang porma.
+1113|~: pagpapanatiling basa at nasa tamang temperatura ang kongkreto hanggang tumibay. Ibig sabihin din nito ang pagtakip sa mga bagay para hindi masira o madumihan.
+1114|Pagbuhos ng kasunod na patong: sa loob ng 150 minuto kung mas mababa sa 25°C ang temperatura sa labas, at sa loob ng 120 minuto kung 25°C pataas.
+1115|Panukat at mga kagamitang pangkamay
+1116|~: spirit level, para tingnan kung pantay o tuwid ang isang bagay.
+1117|~: hulog o plumb bob, para tingnan ang tuwid na patayong linya.
+1118|~: paglalagay ng mga guhit at sukat sa site bago magsimula ang trabaho.
+1119|~: metro o tape measure. Ang <b>スパナ</b> (supana) ay liyabe para sa nut at bolt.
+1120|~: grinder. Magsuot ng proteksiyon sa mata at huwag kailanman tanggalin ang takip ng gulong.
+1121|Pagtatrabaho sa mataas
+1122|Ang pagkahulog mula sa mataas ang pinakamalaking sanhi ng pagkamatay sa konstruksiyon sa Japan: 110 sa 288 noong 2021.
+1123|Ang trabaho sa taas na 2 metro pataas ay kailangang may proteksiyon laban sa pagkahulog, tulad ng plataporma at barandilya. Dapat hindi bababa sa 40 cm ang lapad ng tuntungan ng scaffold.
+1124|~: kagamitang pumipigil sa pagkahulog. Kailangan ang full harness kapag lampas 6.75 metro, at sa konstruksiyon ay inirerekomenda kapag lampas 5 metro.
+1125|Ikabit ang hook sa matibay na bagay at sa pinakamataas na kaya mo. Ang harness na hindi nakakabit ay parang walang suot.
+1126|Isandal ang hagdan sa mga 75 degrees. Kapag masyadong matarik, puwede kang matumba patalikod; kapag masyadong mababa, puwede itong dumulas.
+1127|Heavy equipment at mga sertipiko
+1128|~: pagtatali ng karga sa hook ng crane. Ang crane na 1 tonelada pataas ay kailangan ng kursong <b>技能講習</b>; kapag mas mababa sa 1 tonelada, <b>特別教育</b> (espesyal na pagsasanay).
+1129|Kailangan ang 技能講習 para magpatakbo ng excavator o grader na 3 tonelada pataas. Kapag mas mababa sa 3 tonelada, sapat na ang 特別教育.
+1130|Kailangan ang 特別教育 sa pagtatayo o pagbabaklas ng scaffold.
+1131|Huwag kailanman tumayo sa ilalim ng nakabiting karga o sa loob ng ikot ng excavator.
+1132|Araw-araw na gawaing pangkaligtasan
+1133|~: ang pulong sa umaga: plano sa araw, mga panganib, at kalagayan ng lahat.
+1134|~: pag-uusap tungkol sa posibleng panganib sa araw at kung paano iiwasan, bago magsimula.
+1135|~: pagsasanay sa kaligtasan para sa bagong dating sa site. Halos kalahati ng nakamamatay na aksidente ay nangyayari sa unang linggo.
+1136|~: ayusin, isaayos sa lugar, linisin, panatilihing malinis, at disiplina. Mas kaunti ang natitisod sa malinis na site.
+1137|Sa tag-init, magpahinga sa lilim, uminom ng tubig at kumuha ng asin, at magsabi kapag nahihilo, para iwasan ang <b>熱中症</b> (heatstroke).
+1141|scaffold, andamyo
+1142|porma ng kongkreto
+1143|bakal na pampatibay
+1144|paghuhukay
+1145|pagwewelding
+1146|pagpipintura
+1147|waterproofing
+1148|pagtutubero
+1149|drowing, plano
+1150|lugar ng trabaho, site
+1151|pagkahulog mula sa mataas
+1152|pagkakuryente
+1153|heavy equipment
+1154|foreman
+1155|Ano ang pinakamaraming ikinamamatay sa konstruksiyon?
+1156|Pagkahulog mula sa mataas
+1157|Heatstroke
+1158|Pagkakuryente
+1159|Noong 2021, 110 sa 288 na namatay ay dahil sa pagkahulog.
+1160|Mula anong taas kailangan ang proteksiyon laban sa pagkahulog?
+1161|2 metro
+1162|5 metro
+1163|10 metro
+1164|Mula 2 metro, kailangan ng plataporma, barandilya, o kagamitang pumipigil sa pagkahulog.
+1165|Bakit nilalagyan ng bakal ang kongkreto?
+1166|Mahina ang kongkreto sa paghila
+1167|Para gumaan ang kongkreto
+1168|Para mabilis matuyo ang kongkreto
+1169|Malakas ang kongkreto sa pagdiin pero mahina sa paghila; tinatakpan ng bakal ang kahinaang iyon.
+1170|Aling kagamitan ang tumitingin kung pantay ang ibabaw?
+1171|Ang 水平器 ay spirit level.
+1172|Ano ang kailangan para magtali ng karga sa crane na 2.9 tonelada?
+1173|Wala
+1174|Sa crane na 1 tonelada pataas, kailangan ng 技能講習 sa pagtatali.
+1175|Ano ang ligtas na anggulo ng nakasandal na hagdan?
+1176|Mga 75 degrees
+1177|Mga 45 degrees
+1178|Mga 90 degrees
+1179|Mga 75 degrees: hindi masyadong matarik, hindi masyadong mababa.
+1180|Ano ang tawag sa pag-uusap tungkol sa panganib bago magtrabaho?
+1181|Ang KY ay 危険予知, paghula sa panganib.
+1182|Alin ang tamang ayos?
+1183|Porma, buhos, curing
+1184|Buhos, porma, curing
+1185|Curing, porma, buhos
+1186|Dapat handa muna ang porma, at kinu-cure ang kongkreto pagkatapos ibuhos.
+1188|30 tama o mali, 40 minuto
+1189|65 sa 100
+1190|10 tanong, 40 minuto
+1191|60 sa 100
+1192|Hinahati ang pagsusulit ayon sa uri ng trabaho, tulad ng pagpoproseso ng metal, pagbuo ng electronics, paggamot sa ibabaw ng metal, karton, kongkreto, pag-imprenta, tela, at pananahi. Batayang pareho sa maraming uri ang mga araling ito. Kami mismo ang sumulat, ayon sa opisyal na saklaw.
+1193|Pagpoproseso ng metal
+1194|~: pagbuhos ng tunaw na metal sa molde. Sa <b>ダイカスト</b> (die casting), itinutulak ito nang may presyon sa moldeng metal.
+1195|~: paghubog ng metal sa pamamagitan ng pagpukpok o pagdiin.
+1196|~: lathe. Umiikot ang piyesa.
+1197|~: milling machine. Umiikot ang pamputol.
+1198|~: pagdurugtong ng metal sa pagtunaw nito. Magsuot ng welding mask dahil nakasisira ng mata ang liwanag.
+1199|~: pagpapainit at pagpapalamig ng metal para baguhin ang tigas. Pinatitigas ng 焼入れ (quenching) ang bakal.
+1200|Pagsukat at inspeksiyon
+1201|~: vernier caliper, para sa labas, loob, at lalim. Karaniwang hanggang 0.05 mm ang basa.
+1202|~: micrometer, mas eksakto. Karaniwang hanggang 0.01 mm ang basa.
+1203|~: tolerance, ang pagkakaibang tinatanggap pa. Sa 20 ± 0.1 mm, pasado ang piyesang 19.9 hanggang 20.1 mm.
+1204|Suriin ang zero bago sumukat, at punasan ang pinagputulan at langis sa piyesa.
+1205|~: sample lang ang sinusuri. Sa <b>全数検査</b> (zensū kensa), sinusuri ang bawat piraso.
+1206|Quality control
+1207|~: ang pitong QC tools, tulad ng Pareto chart, cause-and-effect diagram, histogram, at control chart.
+1208|~: magplano, gawin, suriin, kumilos, saka ulitin.
+1209|~: tao, makina, materyal, at paraan. Kapag nagbago ang kalidad, hanapin ang nagbago sa apat na ito.
+1210|~: depektibong produkto. Ihiwalay, markahan, at iulat. Huwag kailanman ihalo sa maayos.
+1211|~: ang pamantayang paraan ng trabaho. Huwag baguhin ang ayos nang mag-isa; magmungkahi muna.
+1212|Pagbasa ng teknikal na drowing
+1213|Third-angle projection (<b>第三角法</b>) ang gamit sa drowing sa Japan: nasa itaas ng harap na tanaw ang tanaw mula sa itaas.
+1214|Makapal na buong linya: nakikitang gilid. Putol-putol na linya: nakatagong gilid. Manipis na chain line: gitnang linya.
+1215|Diyametro ang φ, radius ang R, at 45-degree na chamfer ang C.
+1216|Nasa milimetro ang sukat kapag walang nakasulat na yunit.
+1217|Kuryente at pagbuo
+1218|Batas ni Ohm: boltahe = kuryente × resistensiya. Ang 100 V sa 50 Ω ay 2 A.
+1219|Power = boltahe × kuryente. 100 V × 2 A = 200 W.
+1220|~: paghihinang. Painitin muna ang paa at pad, saka ilagay ang panghinang.
+1221|~: puwedeng masira ng static ang mga piyesa. Magsuot ng anti-static na pulseras.
+1222|Kaligtasan sa pabrika
+1223|Huwag magsuot ng telang guwantes kapag gumagamit ng drill o umiikot na makina; puwede nitong hilahin ang kamay mo.
+1224|Bago maglinis o magkumpuni: ihinto ang makina, patayin ang kuryente, at isabit ang karatulang <b>点検中</b> (sinusuri).
+1225|Huwag kailanman tanggalin o lampasan ang takip ng makina o safety sensor.
+1226|Kapag may mali: <b>止める・呼ぶ・待つ</b> (tomeru, yobu, matsu), huminto, tumawag, maghintay.
+1229|makina
+1230|piyesa
+1231|pagbuo, assembly
+1232|inspeksiyon
+1233|pagsukat
+1234|depektibong produkto
+1235|kalidad
+1236|sukat
+1237|moldeng metal
+1238|pagputol ng metal
+1239|pagliha, pagpapakintab
+1240|plating
+1241|emergency stop
+1242|pagsusuri, inspeksiyon
+1243|takdang petsa ng paghahatid
+1244|Ang sukat ay 20 ± 0.1 mm. Aling piyesa ang bagsak?
+1245|Tanggap ang 19.9 hanggang 20.1 mm.
+1246|Ano ang ibig sabihin ng putol-putol na linya sa drowing?
+1247|Nakatagong gilid
+1248|Nakikitang gilid
+1249|Gitnang linya
+1250|Putol-putol ang guhit ng gilid na hindi nakikita.
+1251|Sa lathe (旋盤), ano ang umiikot?
+1252|Ang piyesa
+1253|Ang pamputol
+1254|Ang mesa ng makina
+1255|Sa lathe, piyesa ang umiikot; sa milling machine, ang pamputol.
+1256|100 V ang boltahe at 50 Ω ang resistensiya. Ilan ang kuryente?
+1257|Kuryente = boltahe ÷ resistensiya = 100 ÷ 50.
+1258|May nakita kang depektibong produkto. Ano ang gagawin mo?
+1259|Ihiwalay, markahan, at iulat
+1260|Ayusin nang walang sinasabihan
+1261|Ihalo sa maayos
+1262|Dapat nakahiwalay ang depekto para hindi maipadala.
+1263|Telang guwantes kapag nagdi-drill?
+1264|Huwag magsuot
+1265|Dapat magsuot
+1266|Magsuot ng dalawang patong
+1267|Puwedeng sumabit ang tela at hilahin ang kamay mo.
+1268|Ano ang 4M sa quality control?
+1269|Tao, makina, materyal, paraan
+1270|Pera, makina, merkado, paraan
+1271|Umaga, tanghali, hapon, gabi
+1272|Suriin ang apat na ito kapag nagbago ang kalidad.
+1274|30 tama o mali, 60 minuto
+1275|Aktuwal na gawa
+1276|6 na uri ng trabaho
+1277|Pumili ng isa: welding (溶接), pagpipintura (塗装), ironwork (鉄工), finishing (仕上げ), machining (機械加工), o electrical assembly (電気機器組立て). Totoong piyesa ang gamit sa praktikal. Kami mismo ang sumulat ng mga aralin sa ibaba, ayon sa opisyal na saklaw.
+1278|Mga bahagi ng barko at paggawa nito
+1279|~: ang proa, nasa harap. Ang <b>船尾</b> (senbi) ay popa, nasa likod.
+1280|~: starboard, ang kanang panig. Ang <b>左舷</b> (sagen) ay port, ang kaliwa, kapag nakaharap sa unahan.
+1281|~: block construction: ginagawa ang barko sa malalaking bloke na pinagdurugtong sa dock.
+1282|Karaniwang ayos: gupitin ang plaka, baluktutin, buuin ang mga bloke, ilagay sa dock, i-weld, pinturahan, ilunsad (進水), saka subukan sa dagat.
+1283|Pagwewelding
+1284|~: manual arc welding gamit ang electrode na may balot.
+1285|~: semi-automatic: kusang lumalabas ang alambre at pinoprotektahan ng gas tulad ng CO₂ ang hinang.
+1286|~: TIG welding gamit ang tungsten electrode at argon. Malinis ang resulta at bagay sa stainless at aluminyo.
+1287|Karaniwang depekto: <b>ブローホール</b> (butas ng gas), <b>アンダーカット</b> (undercut), <b>溶込み不良</b> (kulang ang tagos), at <b>割れ</b> (bitak).
+1288|Linisin muna ang kalawang, langis, at tubig dahil nagdudulot ito ng butas ng gas. Nagugulo rin ng malakas na hangin ang gas.
+1289|Kailangan ang <b>特別教育</b> (espesyal na pagsasanay) sa arc welding.
+1290|Pagpipintura
+1291|~: pag-alis ng kalawang at langis bago magpintura. Ito ang pinakamahalaga sa tagal ng pintura.
+1292|Mga patong: primer (下塗り), gitna (中塗り), at panlabas (上塗り). Patuyuin ang bawat isa bago ang kasunod.
+1293|Nilalagyan ng anti-fouling na pintura ang ilalim ng barko para hindi kapitan ng talaba at lumot.
+1294|Madaling masunog ang solvent at masamang langhapin. Magbukas ng bentilasyon, magsuot ng maskang pang-organikong singaw, at ilayo sa apoy.
+1295|Saradong lugar at mataas na lugar
+1296|~: kakulangan sa oxygen. Mga 21% ang oxygen sa normal na hangin; mapanganib kapag mas mababa sa 18%.
+1297|Bago pumasok sa tangke: sukatin ang oxygen at nakalalasong gas, paandarin ang bentilasyon, at siguraduhing may nagbabantay sa labas.
+1298|Kung may kasamahang nawalan ng malay sa tangke, huwag sumugod nang walang kagamitan sa paghinga. Tumawag ng tulong.
+1299|Sa scaffold, magsuot ng harness at ikabit ito. Huwag mag-iwan ng kagamitan sa gilid; puwedeng mahulog sa nasa ibaba.
+1300|Pag-iwas sa sunog at pagkakuryente
+1301|Umaabot nang ilang metro ang tilamsik ng welding. Ilayo ang madaling masunog at ihanda ang pamatay-sunog.
+1302|Huwag mag-weld malapit sa nagpipintura.
+1303|Madaling makuryente ang pawisang katawan. Gumamit ng tuyong guwantes na balat at tingnan kung may sirang kable.
+1304|Isara ang balbula ng silindro ng gas pagkagamit, at itabi nang nakatayo at nakatali.
+1306|barko
+1307|pagawaan ng barko
+1308|plakang bakal
+1309|kubyerta
+1310|katawan ng barko
+1311|kalawang
+1312|tilamsik ng apoy
+1313|kakulangan sa oxygen
+1314|welding mask
+1315|pagputol
+1316|nakabiting karga
+1317|lifeline
+1318|Sa anong antas ng oxygen mapanganib na?
+1319|Mas mababa sa 18%
+1320|Mas mababa sa 21%
+1321|Kapag mas mababa lang sa 10%
+1322|Mga 21% ang normal. Kulang sa oxygen kapag mas mababa sa 18%.
+1323|Nawalan ng malay ang kasamahan mo sa tangke. Ano ang una mong gagawin?
+1324|Tumawag ng tulong at huwag pumasok nang walang kagamitan sa paghinga
+1325|Pumasok agad at hilahin siya
+1326|Hintaying magising siya
+1327|Maraming tagasagip ang namamatay dahil agad pumapasok.
+1328|Aling panig ang 右舷?
+1329|Kanan
+1330|Kaliwa
+1331|Likod
+1332|Kanan ang 右, kapag nakaharap sa unahan ng barko.
+1333|Ano ang tawag sa butas ng gas sa hinang?
+1334|Madalas dahil sa kalawang, langis, tubig, o nagulong gas.
+1335|Ano ang pinakamahalaga para tumagal ang pintura?
+1336|Paghahanda ng ibabaw
+1337|Ang kulay
+1338|Ang laki ng lata
+1339|Hindi kumakapit ang pintura sa kalawang o langis.
+1340|Aling welding ang gumagamit ng tungsten electrode at argon?
+1341|Gumagamit ang TIG ng tungsten electrode na hindi natutunaw.
+1342|Bakit bawal mag-weld malapit sa nagpipintura?
+1343|Puwedeng magliyab ang singaw ng solvent
+1344|Kumukupas ang pintura
+1345|Bumabagal ang welding
+1346|Madaling magliyab ang singaw ng solvent sa tilamsik.
+1348|3 gawain, 20 minuto
+1349|Kapantay ito ng grade 3 mechanic exam ng Japan (自動車整備士3級). Saklaw ang chassis at makina: kayarian, pagsusuri, pagkumpuni, panukat, at langis at materyales. Kami mismo ang sumulat ng mga aralin sa ibaba, ayon sa opisyal na saklaw.
+1350|Tatlong uri ng inspeksiyon
+1351|~: araw-araw na pagsusuri: gulong, ilaw, preno, langis, at coolant.
+1352|~: regular na inspeksiyon. Sa pribadong kotse, karaniwang tuwing 12 at 24 na buwan.
+1353|~: trabahong nagbabaklas ng mahahalagang sistema tulad ng makina, preno, at manibela. Dapat sertipikado ang talyer.
+1354|~: opisyal na inspeksiyon ng sasakyan. Sa bagong pribadong kotse: pagkaraan ng 3 taon, saka tuwing 2 taon.
+1355|Paano gumagana ang makina
+1356|Apat na stroke ng makinang gasolina: <b>吸入</b> (higop), <b>圧縮</b> (siksik), <b>燃焼</b> (sunog), <b>排気</b> (buga).
+1357|Sa isang four-stroke cycle, dalawang beses umiikot ang crankshaft at isang beses ang camshaft.
+1358|Spark plug ang nagsisindi sa makinang gasolina. Kusang nagliliyab ang diesel dahil napakainit ng siniksik na hangin.
+1359|Ang langis ng makina ay nagpapadulas, nagpapalamig, naglilinis, nagsasara ng siwang, at pumipigil sa kalawang.
+1360|Huwag buksan ang takip ng radiator habang mainit ang makina; puwedeng sumirit ang mainit na tubig.
+1361|Preno at gulong
+1362|~: iniipit ng pad ang disc. Sa <b>ドラムブレーキ</b> (drum brake), dumidiin ang shoe sa loob ng drum.
+1363|Lumalambot ang pedal kapag may hangin sa linya ng preno. Alisin ito sa <b>エア抜き</b> (bleeding).
+1364|Nakasisira ng pintura ang brake fluid. Kapag natapon, banlawan agad ng tubig.
+1365|1.6 mm ang limitasyon ng tread ng gulong ng kotse. Kapag lumabas ang <b>スリップサイン</b> (marka ng pudpod), palitan ang gulong.
+1366|Kapag kulang ang hangin, napupudpod ang gilid ng gulong; kapag sobra, ang gitna.
+1367|Kuryente
+1368|Sa pagtanggal ng baterya, unahin ang <b>negatibo (−)</b>. Sa pagkabit, unahin ang <b>positibo (+)</b>. Iniiwasan nito ang short circuit.
+1369|Naglalabas ng hydrogen ang pagcha-charge ng baterya. Ilayo sa apoy at magpahangin.
+1370|~: alternator, gumagawa ng kuryente habang umaandar ang makina. Ang <b>スターター</b> (sutātā) ang nagpapaikot sa makina para umandar.
+1371|Kapag pumutok ang fuse, hanapin muna ang sanhi, saka palitan ng parehong ampere. Huwag kailanman lagyan ng mas malaki.
+1372|Mataas na boltahe na may kulay-kahel na kable ang gamit ng hybrid at de-kuryenteng kotse. Huwag hawakan nang walang espesyal na pagsasanay.
+1373|Mga kagamitan at pagsukat
+1374|~: torque wrench, para higpitan sa itinakdang halaga. Huwag gamitin sa pagluwag ng bolt.
+1375|Higpitan ang nut ng gulong nang unti-unti at pakrus, hindi paikot.
+1376|~: feeler gauge, maninipis na talim para sukatin ang makitid na siwang.
+1377|~: multimeter, para sa boltahe, kuryente, at resistensiya.
+1378|Kaligtasan sa talyer
+1379|Pagkatapos i-jack ang kotse, lagyan ng <b>リジッドラック</b> (axle stand) bago sumuot sa ilalim. Hindi sapat ang jack lang.
+1380|Gumamit ng kalso (輪止め) at parking brake.
+1381|Mapanganib magpaandar ng makina sa loob dahil walang amoy ang carbon monoxide.
+1382|Puwedeng kusang masunog ang malangis na basahan. Ilagay sa metal na lalagyang may takip.
+1384|maintenance
+1385|pagpapalit
+1386|pagbabaklas
+1387|pag-a-adjust
+1388|higpitan
+1389|luwagan
+1390|pagkapudpod
+1391|tagas
+1392|coolant
+1393|pagpapadulas
+1394|usok ng tambutso
+1395|ilaw ng sasakyan
+1396|kakaibang tunog
+1397|Ano ang ayos ng apat na stroke?
+1398|Higop, siksik, sunog, buga
+1399|Siksik, higop, buga, sunog
+1400|Higop, sunog, siksik, buga
+1401|Aling kable ng baterya ang unang tinatanggal?
+1402|Negatibo (−)
+1403|Positibo (+)
+1404|Kahit alin
+1405|Kapag inuna ang positibo, puwedeng mag-short kapag dumikit ang liyabe sa katawan ng kotse.
+1406|Malambot ang pedal ng preno. Ano ang posibleng sanhi?
+1407|May hangin sa linya ng preno
+1408|Masyadong bago ang gulong
+1409|Puno ang baterya
+1410|Nasisiksik ang hangin kaya hindi umaabot ang presyon sa preno.
+1411|Ano ang limitasyon ng tread ng gulong ng kotse?
+1412|Bawal gamitin ang gulong na mas mababa sa 1.6 mm.
+1413|Mas mabilis mapudpod ang gitna ng gulong. Ano ang presyon?
+1414|Masyadong mataas
+1415|Masyadong mababa
+1416|Tama lang
+1417|Gitna lang halos ang dumidikit sa kalsada kapag sobra sa hangin.
+1418|Bago sumuot sa ilalim ng naka-jack na kotse?
+1419|Lagyan ng axle stand
+1420|Paandarin ang makina
+1421|Bitawan ang parking brake
+1422|Puwedeng biglang bumaba ang jack.
+1423|Paano higpitan ang nut ng gulong?
+1424|Pakrus at unti-unti
+1425|Paikot nang isang beses
+1426|Isang nut lang ang higpitan
+1427|Para pantay ang lapat ng gulong.
+1428|Pumutok ang 15 A na fuse. Ano ang ipapalit?
+1429|Piraso ng alambre
+1430|Puwedeng masunog ang mga kable kapag mas malaki ang fuse.
+1432|Teorya (lupa)
+1433|30 tanong, 45 minuto
+1434|Praktikal (lupa)
+1435|Lupa o maintenance
+1436|May dalawang pagsusulit: ground handling (空港グランドハンドリング) at aircraft maintenance (航空機整備). Para sa ground handling ang mga numero sa itaas. Ang maintenance ay may mga 30 tanong sa teorya at praktikal sa paghihigpit at pagsukat ng kuryente. Kami mismo ang sumulat ng mga aralin sa ibaba, ayon sa opisyal na saklaw.
+1437|Mga trabaho sa ground handling
+1438|~: paggabay sa eroplano papasok (マーシャリング) at pagtulak nito palabas (プッシュバック).
+1439|~: pagtanggap, pagbubukod, pagkakarga, at pagbababa ng bagahe at kargamento.
+1440|~: mabilis na paglilinis ng cabin habang tumitingin ng naiwan at kahina-hinalang bagay.
+1441|Mayroon ding serbisyo sa pasahero, paghahatid ng pagkain sa eroplano, at pagkakarga ng gasolina.
+1442|Mapanganib na lugar sa paligid ng eroplano
+1443|~: laging una ang eroplano. Humihinto at nagbibigay-daan ang mga sasakyan.
+1444|Sa harap ng jet engine, puwedeng mahigop ang tao at bagay. Sa likod, puwedeng maihagis ng buga ang tao at sasakyan.
+1445|Ang kumikislap na pulang ilaw sa eroplano (<b>衝突防止灯</b>, anti-collision light) ay nangangahulugang umaandar o malapit nang umandar ang makina. Lumayo.
+1446|~: mga nakakalat na bagay tulad ng bolt, plastik, o bato. Laging pulutin dahil nakasisira ng makina.
+1447|Bigat, balanse, at mapanganib na kargamento
+1448|~: dapat pasok sa limitasyon ang kabuuang bigat at center of gravity. Magkarga ayon sa plano at huwag maglipat nang mag-isa.
+1449|~: tulad ng madaling masunog, lithium battery, at siniksik na gas. May sariling label at patakaran.
+1450|I-lock nang maayos ang container (ULD) at net para hindi gumalaw ang karga sa himpapawid.
+1451|Kung tumatagas ang pakete ng mapanganib na bagay, lumayo at iulat. Huwag hawakan.
+1452|Seguridad sa paliparan
+1453|~: pagpigil sa hijacking at pananabotahe. Isuot ang access pass sa nakikitang lugar.
+1454|Huwag ipahiram ang pass at huwag hayaang may sumunod sa iyo sa pinto.
+1455|Kahina-hinalang bagay: huwag hawakan, huwag ilipat, at iulat agad.
+1456|Sasakyan, panahon, at damit
+1457|Sundin ang speed limit sa apron, at magpagabay kapag inilalapit ang sasakyan sa eroplano.
+1458|Pagkahinto, ilagay ang parking brake at kalsuhan ang gulong.
+1459|Kidlat: humihinto ang trabaho sa labas ayon sa patakaran ng paliparan. Malakas na hangin: itali ang kagamitan at mga walang lamang container.
+1460|Magsuot ng reflective vest, safety shoes, at proteksiyon sa tainga.
+1461|Pag-iwas sa pagkakamali
+1462|~: ituro at sabihin nang malakas para kumpirmahin.
+1463|~: muntik nang aksidente. Iulat ito para hindi mangyari sa iba.
+1464|Huwag laktawan ang hakbang kahit huli na ang flight. Mas mahalaga ang kaligtasan kaysa oras.
+1465|Kahit bahagya mong nabangga ang eroplano, dapat iulat. Puwedeng maging mapanganib sa himpapawid ang maliit na gasgas.
+1466|Batayan ng aircraft maintenance
+1467|~: paghihigpit ng bolt, turnilyo, at nut gamit ang tamang kagamitan at itinakdang torque.
+1468|~: pag-lock para hindi lumuwag ang nut, tulad ng safety wire (セーフティワイヤ) o split pin.
+1469|~: tool control: bilangin ang kagamitan bago at pagkatapos ng trabaho. Kapag may kulang, hindi lilipad ang eroplano hangga't hindi nakikita.
+1470|Magtrabaho ayon sa manual, saka itala at pirmahan. Huwag umasa sa alaala.
+1473|eroplano
+1474|paliparan
+1475|runway
+1476|apron
+1477|bagahe
+1478|kargamento
+1479|pagkakarga
+1480|pagbababa ng karga
+1481|towing tractor
+1482|pagkakarga ng gasolina
+1483|mapanganib na lugar
+1484|security check
+1485|pag-alis
+1486|pagdating
+1487|pagkaantala
+1488|Kumikislap ang pulang ilaw sa eroplano. Ano ang ibig sabihin?
+1489|Umaandar o malapit nang umandar ang makina
+1490|Nililinis ang eroplano
+1491|Puwede nang magkarga ng bagahe
+1492|Lumayo sa eroplano habang kumikislap ito.
+1493|May nakita kang bolt sa apron. Ano ang gagawin mo?
+1494|Pulutin at iulat
+1495|Hayaan
+1496|Sipain sa gilid
+1497|FOD ito at puwedeng mahigop ng makina.
+1498|Nakasalubong ng truck mo ng bagahe ang eroplano. Sino ang mauuna?
+1499|Ang eroplano
+1500|Ang truck ng bagahe
+1501|Kung sino ang mas mabilis
+1502|航空機優先: laging una ang eroplano.
+1503|Nabangga ng kariton mo ang eroplano pero wala kang nakikitang sira. Ano ang gagawin mo?
+1504|Iulat pa rin
+1505|Manahimik
+1506|Iulat bukas
+1507|Puwedeng hindi nakikita pero mapanganib ang maliit na sira.
+1508|May bag na walang bantay sa pasilyo. Ano ang tama?
+1509|Huwag hawakan; iulat agad
+1510|Buksan para maghanap ng pangalan
+1511|Ilipat sa gilid
+1512|Bawal ilipat ang kahina-hinalang bagay.
+1513|Bakit bawal maglipat ng karga nang mag-isa?
+1514|Nagbabago ang balanse ng eroplano
+1515|Lumalamig ang cabin
+1516|Nadudumihan ang bagahe
+1517|Dapat tugma sa plano ng karga ang center of gravity.
+1518|May kulang na kagamitan pagkatapos ng maintenance. Ano ang mangyayari?
+1519|Hindi pinalilipad ang eroplano hangga't hindi nakikita
+1520|Bumili na lang ng bago
+1521|Itala sa susunod na buwan
+1522|Puwedeng bumara sa kontrol o makasira ng makina ang naiwang kagamitan.
+1524|Mga 30 multiple choice
+1525|Front desk, bisita, restawran
+1526|Saklaw ng pagsusulit ang apat na trabaho: front desk, promosyon, serbisyo sa bisita, at serbisyo sa restawran, pati asal at kaligtasan. Kami mismo ang sumulat ng mga aralin sa ibaba, ayon sa opisyal na saklaw.
+1527|Asal at ayos
+1528|~: maayos na buhok, maikling kuko, malinis na uniporme, name badge, at walang matapang na pabango.
+1529|Tatlong yuko: <b>会釈</b> (eshaku) mga 15 degrees, <b>敬礼</b> (keirei) mga 30 degrees, at <b>最敬礼</b> (saikeirei) mga 45 degrees.
+1530|Kapag may dumaraang bisita, huminto, tumabi, at bumati. Huwag dumaan sa pagitan ng mga bisita.
+1531|Ituro ang direksiyon gamit ang bukas na palad, hindi isang daliri.
+1532|Huwag kailanman ibigay sa iba ang impormasyon ng bisita, pati numero ng kuwarto.
+1533|Magalang na salita para sa bisita
+1534|~: maligayang pagdating po.
+1535|~: opo, masusunod po. Gamitin kapag tinatanggap ang hiling, hindi わかった.
+1536|~: sandali lang po.
+1537|~: lubos po kaming humihingi ng paumanhin.
+1538|~: pasensiya na po sa abala… Ginagamit bago humiling.
+1539|~: magpahinga po kayo nang mabuti.
+1540|Front desk
+1541|Check-in: bumati, kumpirmahin ang booking, ipasulat sa rehistro (<b>宿泊者名簿</b>), ipaliwanag ang pasilidad at almusal, saka ibigay ang susi.
+1542|Ang dayuhang bisita na hindi nakatira sa Japan ay dapat magpakita ng pasaporte, at nagtatabi ng kopya ang hotel.
+1543|Check-out: kunin ang susi, tingnan ang dagdag na bayad, tumanggap ng bayad, at magpasalamat.
+1544|Sabihin nang mahina o ituro sa papel ang numero ng kuwarto para hindi marinig ng iba.
+1545|Telepono: sagutin sa loob ng tatlong ring, sabihin ang pangalan ng hotel, at ulitin ang mensahe.
+1546|Mga kuwarto
+1547|Kumatok at magpakilala bago pumasok, kahit mukhang walang tao.
+1548|Karaniwang ayos: buksan ang bintana, alisin ang basura at gamit na linen, linisin ang banyo, ayusin ang kama, magpunas, mag-vacuum, saka suriin ang mga amenity.
+1549|Huwag galawin ang gamit ng bisita. Itala ang naiwang bagay: lugar, oras, at numero ng kuwarto.
+1550|Ang karatulang <b>起こさないでください</b> ay huwag istorbohin, kaya huwag pumasok.
+1551|Japanese inn at paliguan
+1552|~: Japanese-style na inn na may tatami, futon, at karaniwang hapunan.
+1553|Hubarin ang sapatos at tsinelas bago tumapak sa tatami.
+1554|~: hot spring. Sabihin sa bisita: maghugas muna, huwag ilubog ang tuwalya, at huwag magsuot ng swimsuit.
+1555|~: isinusuot na nasa ibabaw ng kanan ang kaliwa. Para sa patay ang kabaligtaran.
+1556|Serbisyo sa restawran
+1557|Ihatid ang bisita sa mesa, hilahin ang upuan, at iabot ang menu. Magtanong tungkol sa allergy at pagkaing bawal sa kanila.
+1558|Huwag hawakan ang labi ng baso o ang dulo ng kutsarang isinusubo.
+1559|Bisitang halal o vegetarian: huwag manghula. Magtanong sa kusina, pati tungkol sa sabaw at mirin.
+1560|Ayos ng hapag sa Japan: kanin sa kaliwang harap, sabaw sa kanang harap.
+1561|Promosyon, reklamo, at emergency
+1562|~: paggawa ng mga stay plan at pag-promote sa website, social media, at travel agent.
+1563|Reklamo: humingi ng paumanhin, makinig hanggang dulo, magtala, iulat sa supervisor, at sabihin sa bisita ang susunod. Huwag makipagtalo.
+1564|Sunog: sumigaw ng babala, tumawag sa 119, at dalhin ang bisita sa emergency stairs. Huwag gumamit ng elevator.
+1565|Biglang nagkasakit na bisita: huwag iwan, tawagin ang supervisor, at tumawag sa 119 kung malubha.
+1567|panunuluyan
+1568|kuwarto ng bisita
+1569|puno na
+1570|bakanteng kuwarto
+1571|susi
+1572|may kasamang almusal
+1573|kuwarto lang, walang pagkain
+1574|futon
+1575|paggabay, impormasyon
+1576|resibo
+1577|pag-iiwan ng bagahe
+1578|reklamo
+1579|May tumawag at nagtanong ng numero ng kuwarto ng bisita. Ano ang gagawin mo?
+1580|Huwag sabihin
+1581|Sabihin
+1582|Sabihin kung magalang ang boses
+1583|Dapat protektahan ang impormasyon ng bisita.
+1584|Humihingi ng dagdag na tuwalya ang bisita. Ano ang magalang na sagot?
+1585|かしこまりました ang magalang na pagtanggap ng hiling.
+1586|May sunog sa hotel. Saan mo padaraanin ang bisita?
+1587|Emergency stairs
+1588|Elevator
+1589|Maghintay sa kuwarto
+1590|Puwedeng tumigil o mapuno ng usok ang elevator.
+1591|Paano ang tamang suot ng yukata?
+1592|Kaliwa ang nasa ibabaw
+1593|Kanan ang nasa ibabaw
+1594|Kahit alin
+1595|Para sa patay ang kanan sa ibabaw.
+1596|Ano ang pinakamalalim na yuko, na gamit sa paghingi ng paumanhin?
+1597|Mga 45 degrees ang 最敬礼.
+1598|Ano ang ibig sabihin ng 「素泊まり」?
+1599|Kuwarto lang, walang pagkain
+1600|Kuwarto at almusal
+1601|Puno na
+1602|Ang 素泊まり ay kuwarto lang, walang pagkain.
+1603|Mukhang walang tao ang kuwarto at gusto mong linisin. Ano ang una?
+1604|Kumatok at magpakilala
+1605|Pumasok agad
+1606|Tumawag ng pulis
+1607|Baka nasa loob pa ang bisita.
+1608|Saan nakalagay ang kanin at sabaw sa ayos ng Japan?
+1609|Kanin sa kaliwa, sabaw sa kanan
+1610|Kanin sa kanan, sabaw sa kaliwa
+1611|Parehong nasa gitna
+1612|Mula sa panig ng bisita.
+1614|30 tama o mali
+1615|20 multiple choice
+1617|60% sa bawat bahagi
+1618|Pumili ng trak, taxi, o bus. Kailangan mo rin ang tamang lisensiya sa Japan: class 1 sa trak, class 2 (第二種免許) sa taxi at bus. Mas mataas na Japanese ang hinihingi sa taxi at bus kaysa trak; tingnan ang pinakabagong patakaran. Kami mismo ang sumulat ng mga aralin sa ibaba, ayon sa opisyal na saklaw.
+1619|Bago at pagkatapos magmaneho
+1620|~: roll call bago at pagkatapos ng duty: kalusugan, alak, sasakyan, at ruta.
+1621|Kailangan ang alcohol check gamit ang device. Kahit bakas lang ng alak, bawal magmaneho.
+1622|~: suriin ang gulong, nut ng gulong, preno, ilaw, langis, at salamin bago umalis.
+1623|~: araw-araw na talaan: oras, distansiya, pahinga, at anumang nangyari.
+1624|Kung kulang ang tulog mo o masama ang pakiramdam, sabihin sa 点呼. Huwag pilitin ang sarili.
+1625|Batas-trapiko sa Japan
+1626|Sa <b>kaliwa</b> ang daan ng sasakyan.
+1627|~: pulang baligtad na tatsulok na may nakasulat na 止まれ. Huminto nang ganap sa linya, hindi basta bumagal.
+1628|60 km/h ang pangkalahatang limitasyon sa karaniwang kalsadang walang karatula. Mula Setyembre 2026, 30 km/h sa makikitid na kalsadang walang gitnang linya.
+1629|Laging una ang tumatawid sa pedestrian lane. Kung may tatawid, huminto.
+1630|Bawal humawak ng telepono habang nagmamaneho at mabigat ang multa.
+1631|Pagliko sa kaliwa: bantayan ang bisikleta at motor sa blind spot (<b>巻き込み</b>).
+1632|Distansiya ng paghinto at oras ng trabaho
+1633|Distansiya ng paghinto = distansiya ng reaksiyon (空走距離) + distansiya ng pagpreno (制動距離).
+1634|Kapag dinoble ang bilis, humahaba nang mga apat na beses ang distansiya ng pagpreno.
+1635|Humahaba ang paghinto sa basang kalsada, mabigat na karga, at pudpod na gulong.
+1636|Driver ng trak: pagkatapos ng 4 na oras na pagmamaneho, magpahinga nang hindi bababa sa 30 minuto.
+1637|Mahabang pababa: gamitin ang engine brake. Kapag laging inaapakan ang preno, puwede itong uminit at hindi na kumagat.
+1638|Trak: pagkakarga
+1639|~: ang pinakamabigat na kargang nakasulat sa sasakyan. <b>過積載</b> (overloading) kapag lumampas, at labag sa batas.
+1640|Ikalat nang pantay ang karga sa gitna, mabibigat sa ilalim, saka itali. Madaling tumaob ang trak kapag tabingi ang karga.
+1641|Suriin ulit ang tali pagkaraan ng ilang sandaling pagmamaneho at sa bawat pahinga.
+1642|Magsuot ng helmet kapag umaakyat sa kargahan, at huwag tumalon pababa.
+1643|Ilagay ang parking brake at kalsuhan ang gulong bago magkarga o magbaba.
+1644|Taxi at bus: serbisyo sa pasahero
+1645|Taxi: ulitin ang destinasyon at kumpirmahin ang ruta, “<b>〜までですね</b>”. Ang driver ang nagbubukas at nagsasara ng kaliwang pinto sa likod.
+1646|Tiyaking naka-seat belt ang pasahero: <b>シートベルトをお締めください</b>.
+1647|Bus: huwag umandar hangga't hindi nakaupo o nakakapit ang mga pasahero. Ianunsiyo ang “<b>発車します</b>” (aalis na po tayo).
+1648|Wheelchair: ibaba ang ramp, i-lock ang preno, itali, at magsabi bago umandar.
+1649|Bago matapos, tingnan ang mga upuan kung may naiwan o natutulog.
+1650|Kapag may aksidente
+1651|Ayos: huminto, tulungan ang nasaktan, tumawag sa <b>119</b>, pigilan ang ikalawang aksidente, mag-ulat sa pulis sa <b>110</b>, saka tawagan ang kompanya.
+1652|Hit and run (<b>ひき逃げ</b>) ang pag-alis sa lugar, isang mabigat na krimen.
+1653|Nasiraan sa expressway: buksan ang hazard, ilagay ang tatsulok, at maghintay sa likod ng guard rail, hindi sa loob ng sasakyan.
+1654|Kahit maliit na aksidente ay dapat iulat sa pulis.
+1656|driver
+1657|lisensiya
+1658|pasahero
+1659|kargahan ng trak
+1660|sobrang karga
+1661|interseksiyon
+1662|ilaw-trapiko
+1663|trapik
+1664|expressway
+1665|mabagal na takbo
+1666|pag-overtake
+1667|agwat ng mga sasakyan
+1668|paghahatid
+1669|pamasahe
+1670|Nakita mo ang karatulang 止まれ. Ano ang gagawin mo?
+1671|Huminto nang ganap
+1672|Bumagal lang
+1673|Bumusina at tumuloy
+1674|Dapat ganap na huminto ang gulong sa linya.
+1675|Mula 30 naging 60 km/h ang bilis. Ano ang distansiya ng pagpreno?
+1676|Mga 4 na beses na mas mahaba
+1677|Mga doble
+1678|Pareho lang
+1679|Lumalaki ang distansiya ng pagpreno ayon sa parisukat ng bilis.
+1680|May kaunting alak na lumabas sa 点呼. Ano ang mangyayari?
+1681|Bawal kang magmaneho
+1682|Puwedeng magmaneho nang mabagal
+1683|Puwede pagkatapos magkape
+1684|Hindi naaalis ng kape ang alak.
+1685|Ang trak na may limitasyong 4,000 kg ay may 80 kahon na tig-55 kg. Ano ang resulta?
+1686|Sobra ang karga
+1687|Pasok sa limitasyon
+1688|Sakto sa limitasyon
+1689|80 × 55 = 4,400 kg, sobra ng 400 kg.
+1690|Pagkatapos magmaneho ng trak nang 4 na oras, magpahinga nang hindi bababa sa?
+1691|30 minuto
+1692|5 minuto
+1693|Hindi kailangan
+1694|Patakaran sa driver ng trak: 30 minuto pagkatapos ng 4 na oras.
+1695|Nakabangga ka ng nagbibisikleta. Ano ang una mong gagawin?
+1696|Huminto at tulungan ang nasaktan
+1697|Tawagan ang amo at tumuloy
+1698|Kunan ng litrato ang sasakyan
+1699|Ang pagtulong sa nasaktan ang unang tungkulin.
+1700|Nasiraan ka sa expressway. Saan ligtas maghintay?
+1701|Sa likod ng guard rail
+1702|Sa loob ng sasakyan
+1703|Sa likod ng sasakyan
+1704|Madalas mabangga mula sa likod ang nakahintong sasakyan.
+1705|Anong lisensiya ang kailangan sa taxi at bus?
+1706|International permit lang
+1707|Kailangan ang class 2 kapag nagsasakay ng nagbabayad na pasahero.
+1709|30 tanong
+1710|20 tanong
+1711|Pumili ng isa sa lima: maintenance ng riles (軌道整備), maintenance ng kuryente (電気設備整備), maintenance ng tren (車両整備), paggawa ng tren (車両製造), o tauhan sa transportasyon (運輸係員). Mas mataas na Japanese ang kailangan ng tauhan sa transportasyon; tingnan ang pinakabagong patakaran. Kami mismo ang sumulat ng mga aralin sa ibaba, batay sa bawat uri ng trabaho.
+1712|Riles at daanan
+1713|~: riles. Ang <b>まくらぎ</b> (makuragi) ay mga durmiyente sa ilalim, at ang <b>バラスト</b> (barasuto) ay durog na batong sumusuporta sa mga ito.
+1714|~: gauge, ang agwat ng dalawang riles. 1,067 mm sa maraming karaniwang linya; 1,435 mm sa Shinkansen.
+1715|~: points, naglilipat ng tren sa ibang riles. Huwag kailanman tapakan; puwedeng biglang gumalaw.
+1716|Lumalawak ang riles sa init at puwedeng bumaluktot, kaya sinusuri ang siwang sa dugtong (遊間).
+1717|Sinisiksik ang bato para bumalik sa pantay ang riles (つき固め).
+1718|Pagtatrabaho malapit sa riles
+1719|~: ang tagabantay na tren lang ang binabantayan at nagbibigay ng hudyat. Wala siyang ibang ginagawa.
+1720|Kapag may babala: ihinto ang trabaho, dalhin lahat ng kagamitan, at pumunta sa ligtas na lugar (<b>待避</b>, taihi).
+1721|Huwag kailanman pumasok sa riles nang walang pahintulot, kahit walang nakikitang tren.
+1722|Bago tumawid sa riles: huminto, ituro ang kanan at kaliwa, at sabihin ang “<b>右よし、左よし</b>”.
+1723|Pagkatapos, bilangin ang kagamitan. Puwedeng madiskaril ang tren sa isang naiwang liyabe.
+1724|Kuryente sa riles
+1725|~: kable sa itaas. Puwedeng 1,500 V DC o 20,000 V AC; 25,000 V AC ang Shinkansen.
+1726|Puwede kang makuryente ng mataas na boltahe kahit hindi hawakan, basta malapit. Mapanganib ang mahahabang bagay tulad ng hagdan.
+1727|Ligtas na ayos: patayin ang kuryente, i-test na wala na (検電), ikabit ang ground (接地), saka lang magtrabaho.
+1728|~: signal. Pula ay hinto, dilaw ay ingat, berde ay sulong. Kapag sira ang signal, ituring na hinto.
+1729|Tren at pagsusuri nito
+1730|~: sa riles, bogie ito, ang balangkas na may gulong at ehe. Sa bodega, kariton ang ibig sabihin ng parehong salita.
+1731|~: aparato sa bubong na kumukuha ng kuryente sa kable.
+1732|~: brake block na dumidiin sa gulong. Sinusuri ang kapal nito.
+1733|Sinusuri ang gulong kung pudpod, may bitak, o may patag na bahagi (フラット) dahil sa na-lock na gulong.
+1734|May marka ang mga bolt (<b>合いマーク</b>). Kapag lumihis ang guhit, maluwag ang bolt.
+1735|Tauhan sa istasyon at tren
+1736|Ianunsiyo ang pagdating: <b>電車がまいります。黄色い線の内側へお下がりください</b> (parating na ang tren; tumayo sa likod ng dilaw na linya).
+1737|May nahulog sa riles: pindutin muna ang <b>非常停止ボタン</b> (emergency stop button). Huwag bumaba para sundan siya.
+1738|Bagay na nahulog sa riles: kukunin ng tauhan gamit ang panghawak kapag ligtas na.
+1739|Naka-wheelchair: dalhin ang ramp at sabihan ang istasyong pupuntahan.
+1740|Kapag huli ang tren: ipaliwanag kung bakit, gaano katagal, at anong ibang linya ang puwede.
+1746|riles
+1747|istasyon
+1748|tren
+1749|tawiran sa riles
+1750|bagon
+1751|gulong
+1752|kable sa itaas
+1753|brownout
+1754|pag-iwas sa ligtas na lugar
+1755|huling tren
+1756|paglipat ng tren
+1757|suspendidong biyahe
+1758|pagkadiskaril
+1759|konduktor
+1760|May nahulog sa riles. Ano ang unang gagawin ng tauhan?
+1761|Pindutin ang emergency stop button
+1762|Bumaba para tumulong
+1763|Mag-anunsiyo ng pagkaantala
+1764|Dapat ihinto ang mga tren bago may bumaba.
+1765|Ano ang ginagawa ng 列車見張員?
+1766|Nagbabantay lang ng tren
+1767|Nagbabantay habang nagtatrabaho
+1768|Nagbebenta ng tiket
+1769|Nahahati ang atensiyon kapag may ibang ginagawa.
+1770|Pagkatapos patayin ang kuryente, ano ang kasunod?
+1771|I-test na wala nang kuryente
+1772|Hawakan ang kable
+1773|Tawagin ang tren
+1774|Ang ayos ay patayin, i-test (検電), i-ground (接地), saka magtrabaho.
+1775|Lumihis ang marka sa bolt. Ano ang ibig sabihin?
+1776|Maluwag ang bolt
+1777|Sobrang higpit ang bolt
+1778|Bago ang bolt
+1779|Ipinapakita ng 合いマーク kapag gumalaw ang bolt.
+1780|Ano ang gauge ng Shinkansen?
+1781|1,067 mm sa maraming karaniwang linya.
+1782|Bakit bawal tapakan ang points?
+1783|Puwedeng gumalaw at maipit ang paa mo
+1784|Puwedeng madumihan
+1785|Malakas ang tunog
+1786|Mula sa malayo ginagalaw ang points nang walang babala.
+1788|Tama o mali
+1789|Multiple choice na may larawan
+1790|Pasado sa pangingisda
+1791|65% pinagsama
+1792|Pasado sa pag-aalaga
+1793|74% pinagsama
+1794|Pumili ng pangingisda (漁業) o aquaculture (養殖業). Nakasulat sa hiragana ang opisyal na halimbawang tanong, at sa praktikal ay kikilalanin mo ang isda sa litrato, kaya sabay pag-aralan ang pangalan at larawan. Kami mismo ang sumulat ng mga aralin sa ibaba, ayon sa opisyal na saklaw.
+1795|Mga uri ng pangingisda
+1796|~: pangingisda malapit sa baybayin gamit ang maliit na bangka, karaniwang uwian sa araw ring iyon.
+1797|~: sa laot, nang ilang araw. Ang <b>遠洋漁業</b> (en'yō gyogyō) ay sa malayong karagatan at puwedeng tumagal ng ilang buwan.
+1798|~: bottom trawl, hinihila sa ilalim ng dagat.
+1799|~: purse seine, inilalatag paikot sa grupo ng isda.
+1800|~: longline na maraming kawil, halimbawa para sa tuna.
+1801|~: lambat na nakapirmi sa isang lugar at naghihintay ng papasok na isda.
+1802|~: gill net; sumasabit ang isda sa butas ng lambat.
+1803|Mga isdang dapat makilala
+1804|~: tuna. <b>かつお</b> (katsuo): gulyasan, may guhit sa tiyan.
+1805|~: mackerel, may alon-alon sa likod. <b>あじ</b> (aji): galunggong, may matigas na kaliskis sa tagiliran.
+1806|~: sardinas, may tuldok sa tagiliran. <b>さんま</b> (sanma): saury, mahaba at payat na parang espada.
+1807|~: sea bream, pula. <b>ぶり</b> (buri): yellowtail, may dilaw na guhit sa tagiliran.
+1808|~: isdang lapad. Kapag nasa ibaba ang tiyan, karaniwang nasa kaliwa ang mata ng hirame at nasa kanan ang karei.
+1809|~: pusit at pugita. <b>かに・えび</b> (kani, ebi): alimasag at hipon.
+1810|Pagpapanatiling sariwa ng isda
+1811|~: kasariwaan. Palamigin ang huli sa lalong madaling panahon.
+1812|~: mabilis na pagpatay sa isda at pagpapatulo ng dugo (血抜き) para mas matagal na sariwa.
+1813|Sariwang isda: malinaw ang mata, matingkad na pula ang hasang, matigas ang katawan, at walang masamang amoy.
+1814|Mas mabilis at pantay magpalamig ang tubig na may yelo (氷水) kaysa yelo lang.
+1815|~: pagbubukod ayon sa uri, laki, at kalidad. Huwag ihagis ang isda.
+1816|Aquaculture
+1817|~: pag-aalaga sa dagat gamit ang kulungan, lubid, o balsa. Ang <b>陸上養殖</b> (rikujō yōshoku) ay gumagamit ng tangke sa lupa.
+1818|~: pagpapakain. Dumudumi ang tubig kapag sobra; bumabagal ang paglaki kapag kulang.
+1819|Suriin araw-araw: temperatura ng tubig, oxygen, gana, paglangoy, at patay na isda. Alisin agad ang patay.
+1820|~: red tide, pagdami ng plankton na nagpapapula sa dagat at puwedeng pumatay ng isda. Iulat agad.
+1821|Hindi pinapakain ang talaba (かき), scallop, at nori; nabubuhay sila sa nasa dagat.
+1822|Kaligtasan sa bangka
+1823|~: life jacket. Laging isuot sa kubyerta.
+1824|Huwag kailanman tumayo sa loob ng ikot ng lubid o lambat na lumalabas; puwede kang mahila sa dagat.
+1825|Huwag tumayo sa linya ng banat na lubid. Malakas ang balik nito kapag naputol.
+1826|May nahulog sa dagat: isigaw ang “<b>人が落ちた</b>”, maghagis ng salbabida, at laging ituro ang tao.
+1827|Higpitan ang strap ng helmet at magsuot ng botang hindi madulas.
+1828|Emergency sa dagat: tawagan ang Coast Guard sa <b>118</b>.
+1829|Mga patakaran sa pangingisda
+1830|~: panahong bawal mangisda. <b>禁漁区</b> (kinryōku): lugar na bawal.
+1831|Ibinabalik sa dagat ang napakaliit na isda para hindi maubos.
+1832|Huwag magtapon ng basura, lumang lambat, o langis sa dagat. Iuwi ito.
+1836|isda
+1837|bangkang pangisda
+1838|lambat
+1839|pamimingwit
+1840|pain, pagkain ng isda
+1841|daungan
+1842|alon
+1843|agos, laki ng tubig
+1844|pagbababa ng huli
+1845|pag-aalaga ng isda
+1846|batang isda, binhi
+1847|kabibe
+1848|halamang-dagat
+1849|kapitan
+1850|bagyo
+1851|Ano ang emergency number ng Japan Coast Guard?
+1852|118 sa dagat, 110 sa pulis, 119 sa ambulansiya at bumbero.
+1853|Aling lambat ang inilalatag paikot sa grupo ng isda?
+1854|Ibig sabihin ng 巻く (maku) ay ibalot paikot.
+1855|Ano ang itsura ng sariwang isda?
+1856|Malinaw ang mata at pula ang hasang
+1857|Malabo ang mata at kayumanggi ang hasang
+1858|Malambot ang katawan
+1859|Mata, hasang, at tigas ang pinakamadaling palatandaan.
+1860|Lumalabas ang lubid ng lambat. Saan bawal tumayo?
+1861|Sa loob ng ikot ng lubid
+1862|Malapit sa cabin
+1863|Sa likod ng barandilya
+1864|Puwedeng mahuli at mahila ang paa mo.
+1865|Pumula ang dagat at namatay ang mga alagang isda. Ano ang tawag dito?
+1866|Sobrang plankton ang sanhi ng 赤潮.
+1867|Ano ang tawag sa pangingisda malapit sa baybayin gamit ang maliit na bangka?
+1868|Ibig sabihin ng 沿岸 ay sa may baybayin.
+1869|Ano ang mangyayari kapag sobra ang pakain?
+1870|Dumudumi ang tubig
+1871|Lumiliit ang isda
+1872|Lumalamig ang dagat
+1873|Nabubulok ang tira at inuubos ang oxygen.
+1875|30 tama o mali, 30 minuto
+1876|Aktuwal na pagsusulit sa chainsaw
+1877|Totoong chainsaw ang gamit sa praktikal, sa antas ng pambansang grade 3 na pagsusulit sa kagubatan. Kailangan mong magsanay kasama ng instruktor; hindi sapat ang pagbabasa. Kami mismo ang sumulat ng mga aralin sa ibaba, ayon sa opisyal na saklaw.
+1878|Siklo ng kagubatan
+1879|~: paglilinis ng mga sanga sa lupa bago magtanim.
+1880|~: pagtatanim ng punla. Pangunahing uri: <b>スギ</b> (cedar), <b>ヒノキ</b> (cypress), at <b>カラマツ</b> (larch).
+1881|~: pagputol ng damo at palumpong sa tag-init para masikatan ang punla.
+1882|~: pagputol ng mababang sanga para walang buko ang kahoy.
+1883|~: pagbabawas ng puno para lumaki ang natitira at umabot ang liwanag sa lupa.
+1884|~: huling pag-ani para ibenta, saka muling magtatanim.
+1885|Pagputol ng puno
+1886|~: ang bingaw sa panig na babagsakan ng puno. Hindi bababa sa sangkapat ng diyametro ng tuod ang lalim; sa malaking puno (70 cm pataas), hindi bababa sa sangkatlo.
+1887|~: ang hiwa sa likod mula sa kabilang panig, bahagyang mas mataas sa ilalim ng bingaw.
+1888|~: ang bisagrang iniiwan sa pagitan ng dalawang hiwa, mga ikasampu ng diyametro. Ginagabayan nito ang pagbagsak at hindi dapat putulin nang tuluyan.
+1889|~: kalsong ipinapasok sa hiwa sa likod para hindi maipit ang lagari at tama ang bagsak ng puno.
+1890|Bago magputol: piliin ang direksiyon, linisin ang paligid ng paa, at maghanda ng daan ng pagtakas na pahilis sa likod.
+1891|Walang ibang tao sa loob ng <b>dalawang beses ng taas ng puno</b>. Magbigay ng hudyat gamit ang pito at boses.
+1892|Punong nasabit
+1893|~: naputol na punong sumabit sa ibang puno. Maraming namamatay dahil dito.
+1894|Huwag kailanman putulin ang punong sumasalo rito, at huwag dumaan o magtrabaho sa ilalim.
+1895|Ibaba ito gamit ang tamang kagamitan, tulad ng turning hook o winch. Kung hindi kaya, harangan ang lugar at iulat.
+1896|Ang chainsaw
+1897|Kailangan ang <b>特別教育</b> (espesyal na pagsasanay) sa pagputol gamit ang chainsaw sa trabaho.
+1898|~: kickback: tumatalon ang lagari papunta sa iyo kapag may natamaan ang itaas ng dulo ng bar. Huwag pumutol gamit ang dulo.
+1899|Hawakan ng dalawang kamay, nakaikot ang hinlalaki sa hawakan, at huwag itaas nang lampas balikat.
+1900|Paandarin sa lupa nang naka-chain brake, at patayin kapag lumilipat.
+1901|Magkarga lang ng gasolina kapag patay at malamig na ang makina, malayo sa apoy.
+1902|Mapanganib ang mapurol na kadena: kapag parang harina ang kusot, kailangan nang hasain.
+1903|Damit at panganib sa kagubatan
+1904|Magsuot ng helmet na may proteksiyon sa mukha at tainga, guwantes, safety boots, at <b>防護ズボン</b> (pantalong pang-chainsaw).
+1905|Nasisira ng sobrang panginginig ang ugat at daloy ng dugo sa daliri (<b>振動障害</b>). Karaniwang hanggang 2 oras sa isang araw ang gamit.
+1906|Putakti (ハチ): huwag hampasin; dahan-dahang lumayo. Kung hirap huminga pagkatapos matusok, tumawag sa 119.
+1907|Mayroon ding oso, ahas na mamushi, at garapata. Magtrabaho nang hindi bababa sa dalawa at laging makipag-ugnayan.
+1908|Sa dalisdis, huwag kailanman magtrabaho sa mismong itaas o ibaba ng iba.
+1910|kagubatan
+1911|bundok
+1912|puno, kahoy
+1913|punla
+1914|pagputol ng puno
+1915|troso
+1916|sanga
+1917|ugat
+1918|dalisdis
+1919|brush cutter
+1920|paglabas ng troso
+1921|pito
+1922|bubuyog, putakti
+1923|oso
+1924|Pumuputol ka ng punong 20 m ang taas. Gaano kalayo dapat ang iba?
+1925|Dalawang beses ng taas ng puno ang layo.
+1926|Ano ang tawag sa bingaw sa panig ng pagbagsak?
+1927|Sa kabilang panig hinihiwa ang 追い口.
+1928|Para saan ang つる?
+1929|Bisagrang gumagabay sa pagbagsak
+1930|Upuan
+1931|Talian ng lubid
+1932|Nawawala ang kontrol sa pagbagsak kapag naputol ito.
+1933|Sumabit sa ibang puno ang naputol na puno. Ano ang bawal?
+1934|Putulin ang punong sumasalo
+1935|Harangan ang lugar
+1936|Puwedeng bumagsak sa iyo ang dalawang puno.
+1937|Kailan nangyayari ang kickback?
+1938|Kapag may natamaan ang itaas ng dulo ng bar
+1939|Kapag naubos ang gasolina
+1940|Kapag masyadong matalas ang kadena
+1941|Kaya hindi pumuputol gamit ang dulo.
+1942|Para saan ang 間伐?
+1943|Para magkaroon ng puwang at liwanag
+1944|Para matuyo ang lupa
+1945|Para itaboy ang oso
+1946|Lumalaki ang natitirang puno dahil sa pagbabawas.
+1948|32 tanong
+1949|3 tanong
+1950|Sa praktikal, susuri ka ng larawan at magkukuwenta ng plano ng trabaho, tulad ng bilang ng tabla o volume ng kahoy. Kami mismo ang sumulat ng mga aralin sa ibaba, ayon sa opisyal na saklaw.
+1951|Pagkilala sa kahoy
+1952|~: softwood tulad ng cedar at cypress. Magaan, tuwid, at madaling gawin.
+1953|~: hardwood tulad ng oak at zelkova. Karaniwang mas mabigat at matigas.
+1954|~: heartwood, ang mas madilim na gitna na hindi madaling mabulok. <b>辺材</b> (henzai): sapwood, ang mas maputlang labas na madaling atakihin ng insekto.
+1955|~: growth ring. <b>節</b> (fushi): buko, kung saan dating may sanga.
+1956|~: tuwid ang hilatsa, mas matatag. <b>板目</b> (itame): alon-alon ang hilatsa, mas madaling bumaluktot.
+1957|Halumigmig at pagpapatuyo
+1958|~: moisture content: bigat ng tubig na hinati sa bigat ng tuyong kahoy, beses 100.
+1959|Halimbawa: 150 kg ang basang kahoy at 100 kg kapag tuyong-tuyo. Ang moisture ay (150 − 100) ÷ 100 × 100 = <b>50%</b>.
+1960|Lumiliit ang kahoy habang natutuyo, lalo na kapag mas mababa sa mga 30%. Kapag ginamit nang hindi pa tuyo, puwedeng bumitak at bumaluktot.
+1961|~: pagpapatuyo sa hangin, mabagal. <b>人工乾燥</b> (jinkō kansō): pagpapatuyo sa kiln, mabilis at kontrolado.
+1962|Maglagay ng maliliit na patpat (桟木) sa pagitan ng tabla para dumaan ang hangin.
+1963|Mga produktong kahoy
+1964|~: trosong nilagari para maging biga at tabla.
+1965|~: plywood. Magkakrus ang hilatsa ng maninipis na patong (単板) kaya matibay sa lahat ng direksiyon.
+1966|~: glued laminated timber, iisa ang direksiyon ng hilatsa, para sa malalaking biga.
+1967|~: kahoy na pinutol at ginawan ng dugtong sa pabrika bago dalhin sa site.
+1968|Pagkuwenta ng kahoy
+1969|Volume ng biga: kapal × lapad × haba sa metro. 10.5 cm × 10.5 cm × 3 m = 0.105 × 0.105 × 3 = mga <b>0.033 m³</b>.
+1970|Mga 3.3 m³ ang isang daan nito.
+1971|~: yield: produkto na hinati sa hilaw na materyal. Kapag 10 m³ na troso ang naging 6 m³ na tabla, 60% ito.
+1972|Araw na kailangan = kabuuang trabaho ÷ gawa bawat araw. 4 na araw ang 1,200 tabla sa 300 bawat araw.
+1973|Mga makina at kaligtasan
+1974|~: band saw na panghati ng malaking kahoy. <b>丸のこ盤</b> (marunokoban): circular saw.
+1975|~: planer na nagpapakinis ng ibabaw.
+1976|Huwag magguwantes malapit sa umiikot na talim. Itulak ang maliliit na piraso gamit ang push stick, hindi daliri.
+1977|~: kickback, kapag ibinabalik ng lagari ang kahoy. Huwag tumayo sa mismong likod ng linya ng putol.
+1978|Patayin at hintaying ganap na huminto ang talim bago alisin ang retaso o maglinis.
+1979|Puwedeng masunog at sumabog ang alikabok ng kahoy. Paandarin ang dust collector, magmaskara, at ilayo sa apoy.
+1980|Puwedeng gumulong ang nakasalansang kahoy. Gumamit ng kalso at kumuha mula sa itaas.
+1982|kahoy na panggawa
+1983|lagarian
+1984|tabla
+1985|haligi
+1986|pagpapatuyo
+1987|pandikit
+1988|talim
+1989|kapal
+1990|lapad
+1991|haba
+1992|bitak
+1993|pagkabaluktot
+1994|retaso ng kahoy
+1995|dust collector
+1996|130 kg ang basang kahoy, 100 kg kapag tuyong-tuyo. Ano ang moisture content?
+1997|Bakit matibay sa lahat ng direksiyon ang plywood?
+1998|Magkakrus ang hilatsa ng bawat patong
+1999|Gawa ito sa bakal
+2000|Makapal ang pintura
+2001|Nakadikit nang 90 degrees sa isa't isa ang mga patong.
+2002|Pumuputol ka ng maliit na piraso sa circular saw. Ano ang ligtas?
+2003|Gumamit ng push stick
+2004|Itulak ng dulo ng daliri
+2005|Magsuot ng makapal na guwantes
+2006|Ilayo ang daliri sa talim; puwedeng sumabit ang guwantes.
+2007|900 tabla sa 150 bawat araw. Ilang araw?
+2008|6 na araw
+2009|5 araw
+2010|9 na araw
+2011|Alin ang 針葉樹?
+2012|Sugi (cedar)
+2013|Keyaki
+2014|Parang karayom ang dahon ng sugi; malapad ang sa oak at keyaki.
+2015|Ano ang panganib ng alikabok ng kahoy sa hangin?
+2016|Puwedeng masunog at sumabog
+2017|Nababasa ang kahoy
+2018|Wala
+2019|Kaya dapat bukas ang dust collector.
+2021|Katayuan
+2025|Lugar ng trabaho
+2026|Pang-industriyang labahan
+2027|Hindi pa namin nahahanap ang opisyal na gabay sa pagsusulit ng larangang ito, kaya hindi namin inilista ang bilang ng tanong o pasadong marka. Batayan ng trabaho ang mga aralin sa ibaba, hindi saklaw ng pagsusulit. Tingnan ang pinakabagong anunsiyo bago mag-apply.
+2028|Ano ang linen supply
+2029|Nagpapaupa at naglalaba ang kompanya ng kumot, tuwalya, uniporme, at damit ng pasyente para sa hotel, ospital, at restawran.
+2030|Daloy: kolekta, bukod, laba, piga, tuyo, plantsa, tiklop, suri, balot, saka hatid.
+2031|~: kumot, punda, tuwalya, at katulad na tela.
+2032|Pagbubukod at kalinisan
+2033|~: gamit nang linen. Nakahiwalay sa malinis para hindi kumalat ang mikrobyo.
+2034|Ibukod ayon sa tela, kulay, dumi, at kustomer.
+2035|Tingnan kung may naiwan sa loob: bolpen, susi, pati karayom sa linen ng ospital. Huwag pigain nang walang guwantes.
+2036|Nasa espesyal na supot ang linen na puwedeng makahawa. Magsuot ng guwantes, maskara, at apron.
+2037|Maghugas ng kamay at magpalit ng apron bago lumipat sa malinis na lugar.
+2038|Paglalaba at pagpapatuyo
+2039|Apat ang nagpapasya sa resulta: temperatura ng tubig, sabon, galaw ng makina, at oras.
+2040|Huwag punuin nang sobra ang makina; hindi matatanggal ang dumi.
+2041|Huwag kailanman ihalo ang chlorine bleach sa asido; nakalalasong gas ang lalabas.
+2042|~: dryer. Linisin araw-araw ang lint filter dahil madaling masunog ang himulmol.
+2043|Puwedeng kusang masunog ang nakabuntong mainit na linen. Palamigin muna.
+2044|Pamamalantsa, pagtitiklop, at pagsusuri
+2045|~: malaking roller na plantsa para sa kumot. Puwede nitong hilahin ang kamay, kaya sa gilid ng tela humawak kapag nagpapasok.
+2046|Alamin kung nasaan ang emergency stop bago magsimula.
+2047|Tingnan kung may mantsa, punit, buhok, at amoy. Itabi ang bagsak para labhan ulit o ayusin.
+2048|Bilangin ang piraso sa bawat bigkis at itugma sa delivery slip.
+2049|Kaligtasan at kalusugan
+2050|Mainit ang silid. Regular na uminom ng tubig at kumuha ng asin para iwasan ang <b>熱中症</b> (heatstroke).
+2051|Madulas ang basang sahig at mabigat ang kariton ng linen. Itulak nang marahan at tumingin sa harap.
+2052|Kapag naipit ang tela, pindutin muna ang stop bago ito hilahin.
+2053|Kapag matagal nakatayo, magpalit ng bigat sa paa at mag-inat.
+2054|paglalaba
+2055|pagbubukod
+2056|dryer
+2057|pagpiga
+2058|tiklupin
+2059|kumot, bedsheet
+2060|punda
+2061|uniporme
+2062|mantsa
+2063|punit
+2064|bleach
+2065|impeksiyon
+2066|paghahatid sa kustomer
+2067|pagkolekta
+2068|Bakit magkahiwalay ang gamit at malinis na linen?
+2069|Para hindi kumalat ang mikrobyo
+2070|Para mabilis matuyo
+2071|Para makatipid
+2072|Puwedeng marumihan ulit ang malinis na linen.
+2073|Hindi nililinis ang lint filter ng dryer. Ano ang panganib?
+2074|Sunog
+2075|Nagbabago ang kulay ng tela
+2076|Umaapaw ang tubig
+2077|Napakadaling masunog ng himulmol.
+2078|Naipit ang tela sa roller na plantsa. Ano ang una mong gagawin?
+2079|Pindutin ang stop
+2080|Hilahin agad ng kamay
+2081|Magdagdag ng tela
+2082|Puwedeng hilahin ng roller ang kamay mo.
+2083|May nakita kang karayom sa linen ng ospital. Ano ang gagawin mo?
+2084|Huwag hawakan at iulat
+2085|Itapon sa karaniwang basurahan
+2086|Ilagay sa bulsa
+2087|Puwedeng magdala ng sakit ang gamit na karayom.
+2088|Saan hindi kailanman dapat ihalo ang chlorine bleach?
+2089|Asido
+2090|Tuwalya
+2092|Planta ng pagpoproseso
+2093|Mga uri ng basura sa Japan
+2094|~: karaniwang basura ng bahay at opisina, na hawak ng lungsod.
+2095|~: basurang industriyal mula sa negosyo, tulad ng durog na kongkreto, plastik, at gamit na langis. Lisensiyadong kompanya lang ang puwedeng humawak.
+2096|~: dokumentong sumusubaybay sa basurang industriyal mula pinagmulan hanggang huling pagtatapunan.
+2097|~: ilegal na pagtatapon. Mabigat ang parusa, pati kulong.
+2098|Ang 3R at daloy ng trabaho
+2099|~: bawasan (リデュース), gamitin ulit (リユース), at i-recycle (リサイクル), ayon sa ayos na ito.
+2100|Daloy: tanggap at timbang, unang bukod, durog (破砕), bukod ng makina, siksik (圧縮), saka padala.
+2101|~: timbangan ng trak. Bigat ng karga = bigat pagdating − bigat ng walang laman.
+2102|Halimbawa: 9,200 kg ang trak pagdating at 5,700 kg kapag walang laman. 3,500 kg ang karga.
+2103|Pagbubukod ng materyales
+2104|Naaakit ng magnet ang bakal pero hindi ang aluminyo, kaya napaghihiwalay ng makina.
+2105|~: bote ng plastik: tanggalin ang takip at label, banlawan, at yupiin.
+2106|Ibinubukod ayon sa kulay ang bote ng salamin: malinaw, kayumanggi, at iba pa.
+2107|Bumababa ang kalidad ng buong batch kapag nahaluan ng maruming basura. Ihiwalay sa simula pa lang.
+2108|Mapanganib na bagay
+2109|~: lithium-ion battery sa telepono, vape, at power bank. Puwedeng magliyab kapag nadurog sa makina. Laging alisin.
+2110|~: puwedeng sumabog ang spray can at gas canister.
+2111|Nakasisira ng baga ang asbestos (石綿). Huwag basagin ang lumang materyales na maaaring mayroon nito; iulat.
+2112|Karayom, salamin, at pako: magsuot ng guwantes na hindi nahihiwa at botang hindi natutusok.
+2113|Hindi kilalang likido: huwag amuyin o paghaluin.
+2114|Kaligtasan sa makina at sunog
+2115|Huwag kailanman umakyat sa conveyor o ipasok ang kamay sa pandurog.
+2116|Kapag bumara: patayin, putulin ang kuryente, magsabit ng karatula, saka alisin ang bara.
+2117|Maraming gumagalaw na excavator at forklift. Magsuot ng matingkad na vest at huwag dumaan sa likod nila.
+2118|Kapag umuusok ang bunton: balaan ang lahat, tumawag sa 119, at huwag itong hukayin nang mag-isa.
+2119|Alikabok at amoy: magmaskara, maghugas ng kamay, at magpalit ng damit bago kumain.
+2120|yaman, resources
+2121|basura
+2122|pagbubukod ng basura
+2123|muling paggamit
+2124|bakal
+2125|metal
+2126|papel
+2127|baterya
+2128|pandurog
+2129|pagsisiksik
+2130|pagsusunog
+2131|tambakan
+2132|pagliliyab
+2133|pagtitimbang
+2134|alikabok
+2135|8,000 kg ang trak pagdating at 5,500 kg kapag walang laman. Gaano kabigat ang karga?
+2136|Bakit dapat alisin ang lithium battery?
+2137|Puwedeng magliyab kapag nadurog
+2138|Masyadong magaan
+2139|Madilim ang kulay
+2140|Karaniwang sanhi ito ng sunog sa planta.
+2141|Paano ihiwalay ang bakal sa aluminyo?
+2142|Gamit ang magnet
+2143|Gamit ang tubig
+2144|Gamit ang mainit na hangin
+2145|Hindi naaakit ng magnet ang aluminyo.
+2146|Bumara ang pandurog. Ano ang tama?
+2147|Patayin at putulin muna ang kuryente
+2148|Itulak ng paa
+2149|Magdagdag ng materyal para matulak
+2150|Puwedeng biglang umandar ulit ang makina.
+2151|Ano ang tawag sa dokumentong sumusubaybay sa basurang industriyal?
+2152|Kasama ito ng basura hanggang sa huling pagtatapunan.
+2153|Ano ang tamang ayos ng 3R?
+2154|Bawasan, gamitin ulit, i-recycle
+2155|I-recycle, gamitin ulit, bawasan
+2156|Gamitin ulit, i-recycle, bawasan
+2157|Pinakamabuti pa rin ang pagbabawas ng basura.
+2158|Mga uri ng bodega at temperatura
+2159|~: karaniwang bodega para sa karaniwang produkto.
+2160|~: malamig na bodega na 10°C pababa.
+2161|~: imbakan ng personal na gamit tulad ng muwebles at dokumento.
+2162|May mga klase ang temperatura: C (malamig, 10°C hanggang −18°C), F (frozen, mas mababa sa −18°C hanggang −35°C), at SF (super-frozen, tulad ng tuna, mas mababa sa −35°C).
+2163|Nasa mga 15 hanggang 25°C ang dry goods (ドライ).
+2164|Rack, pallet, at kagamitan
+2165|~: rack na nakakabit sa sahig. Ang <b>移動ラック</b> (idō rakku) ay dumudulas para makatipid sa puwang.
+2166|~: bakal na balangkas na napagpapatong, gamit kapag mahina ang kahon o madalas magbago ang ayos.
+2167|~: <b>1,100 × 1,100 mm</b> (type 11) ang pinakakaraniwang laki sa Japan. Huwag gumamit ng sirang pallet.
+2168|~: bigat na kaya ng sahig. Huwag kailanman lampasan.
+2169|~: hawak-kamay na barcode scanner.
+2170|Huwag magpatong ng 30 o higit pang walang lamang pallet.
+2171|Container at trak
+2172|~: container sa barko, karaniwang 20 ft (mga 6.1 m) at 40 ft (mga 12.2 m).
+2173|~: pagkakarga sa container. <b>デバンニング</b> (debanningu): pagbababa mula rito.
+2174|Buksan nang marahan ang pinto ng container dahil puwedeng bumagsak ang karga. Kapag ayaw bumukas, huwag pilitin; tawagan ang namamahala.
+2175|Tinatawag ang trak ayon sa karga: 2, 4, at 10 tonelada. Bumubukas na parang pakpak ang gilid ng <b>ウイング車</b> (uingu-sha).
+2176|~: platapormang pang-angat sa likod ng trak. May pagsasanay lang ang puwedeng gumamit.
+2177|Kontrata, bayad, at tungkulin
+2178|~: ipinagkakatiwala ng may-ari ng produkto (<b>寄託者</b>) ang mga ito sa bodega.
+2179|~: mas dapat ingatan ang produkto ng kustomer kaysa sarili mong gamit.
+2180|~: hindi dapat lumabas ang sikreto ng trabaho, pati litrato sa social media.
+2181|Dalawa ang bayad: <b>保管料</b> (hokanryō) sa pag-iimbak at <b>荷役料</b> (niyakuryō) sa paghawak.
+2182|~: hinahati sa tatlo ang buwan: 1–10, 11–20, at 21 hanggang katapusan.
+2183|Sa pagkuwenta ng bayad, ang 1 tonelada ay 1,000 kg o 1.133 m³.
+2184|Pagprotekta sa produkto
+2185|Inilalayo sa iba ang produktong may amoy (<b>発散貨物</b>), tulad ng abono, gulong, at citrus.
+2186|Sumisipsip ng amoy ang tabako at produktong gatas, kaya mag-ingat nang husto. Sumisipsip din ang karton at plastik.
+2187|Sa mainit at maulang panahon, suriin ang temperatura, halumigmig, at pamamawis (<b>結露</b>). Palatandaan ang namamagang kahon.
+2188|Mag-iwan ng puwang sa pagitan ng dingding at produkto, na kasya ang tao.
+2189|Huwag maglipat ng produkto nang mag-isa. Iulat muna, saka itala ang bagong lugar.
+2190|Dagdag tungkol sa lokasyon, picking, at stock
+2191|~: iisa lagi ang lugar ng produkto. Madaling tandaan pero sayang ang bakanteng puwang.
+2192|~: inilalagay kung saan may puwang. Tipid sa lugar pero dapat itala.
+2193|~: dikitan ng label ang bawat kinuha. Kapag ubos na ang label, tapos na, kaya kaunti ang mali.
+2194|~: kulang ang stock sa order. Iulat; huwag kailanman baguhin ang numero sa dokumento.
+2195|~: salit-salit na bilang ng ilang item tuwing ilang araw. Sa <b>一斉棚卸</b> (issei tanaoroshi), sabay-sabay binibilang lahat.
+2196|Dapat nakasulat sa tala ng imbentaryo kung sino ang nagbilang, petsa, at dami.
+2197|Mga yunit at salitang pambilang
+2198|1 inch = 2.54 cm. 1 foot = 30.48 cm. Madalas ito sa inangkat na produkto.
+2199|Lawak = haba × lapad. Mga 3.3 m² ang 1 tsubo (坪).
+2200|~ maliliit na bagay, <b>枚</b> (mai) lapad tulad ng papel at pallet, <b>本</b> (hon) mahahaba, <b>台</b> (dai) sasakyan at makina.
+2201|~ kahon, <b>袋</b> (fukuro) supot, <b>束</b> (taba) bigkis.
+2202|Pag-aralan ang bigkas: 1本 ippon, 3本 sanbon, 6本 roppon. 1個 ikko, 6個 rokko.
+2203|Ligtas na pagmamaneho ng forklift
+2204|Magmaneho nang <b>15 hanggang 20 cm</b> ang taas ng fork sa sahig at nakahilig pabalik ang mast.
+2205|Sundin ang limitasyon sa bodega, halimbawa 8 km/h, at bumagal sa mga dugtong ng sahig.
+2206|Bago mag-angat: huminto sa harap ng karga, ituwid ang mast, ipasok nang diretso ang fork, saka iangat nang kaunti para suriin.
+2207|Walang biglang hinto, biglang liko, o biglang andar.
+2208|Limang hakbang sa pagparada: <b>ibaba ang fork, parking brake, patayin ang makina, tanggalin ang susi, kalsuhan ang gulong</b>. Gawin kahit sandali ka lang bababa.
+2209|Mga label ng panganib at kemikal
+2210|~: mga label ng panganib na pareho sa buong mundo: diyamanteng may pulang gilid.
+2211|Apoy: madaling masunog. Bungo: nakalalason. Likidong tumutulo sa kamay: nakasusunog ng balat at metal.
+2212|Basahin ang label bago hawakan, magsuot ng proteksiyon, at ilayo sa apoy, init, kiskis, at bangga.
+2213|Value-added work (流通加工)
+2214|~: pagdidikit ng label. <b>札付け</b> (fudatsuke): paglalagay ng price tag o brand tag.
+2215|~: pagsasama ng ilang produkto bilang isang set.
+2216|~: pagsusuri ng damit gamit ang detector kung may naiwang karayom.
+2217|Pagbukas ng kahon: kaunti lang ilabas ang talim ng cutter para hindi magasgas ang produkto. Kapag naputol ang talim, hanapin hanggang makita ang piraso.
+2218|Mga aksidente at pag-iwas
+2219|Ayon sa opisyal na aklat, pagkadulas at pagkatisod ang pinakakaraniwang aksidente, mga 26% noong 2024.
+2220|Pagbuhat nang mag-isa: hanggang mga 40% ng timbang sa lalaki at 24% sa babae. Kapag lampas, magpatulong.
+2221|Roll cage: isang tao kapag mas mababa sa 300 kg. Bumagal 2 metro bago huminto o lumiko.
+2222|~: pagsasanay sa paghula ng panganib sa 4 na hakbang: ano ang mga panganib, alin ang pinakamahalaga, ano ang gagawin mo, at ano ang napagkasunduan ng lahat.
+2223|Sa 指差呼称 (ituro at sabihin), bumababa ang pagkakamali mula 2.38% hanggang 0.38%.
+2224|Lindol sa loob: lumayo sa rack at protektahan ang ulo. Nawalan ng kuryente sa malamig na bodega: lumabas agad, sundan ang emergency light.
+2225|pagpasok ng produkto sa bodega
+2226|kulang o walang stock
+2227|produktong naiwan
+2228|may-ari ng ipinatagong produkto
+2229|waybill
+2230|tag ng kargamento
+2231|pamamawis, condensation
+2232|temperatura
+2233|halumigmig
+2234|bigat
+2235|daanan
+2236|kalso ng gulong
+2237|paggabay sa sasakyan
+2238|ibinalik na produkto
+2239|serial number
+2240|pamatay-sunog
+2241|nakapipinsala
+2242|Sa anong temperatura ang 冷蔵倉庫?
+2243|10°C pababa
+2244|20°C pababa
+2245|Eksaktong 0°C
+2246|10°C ang pinakamataas sa malamig na bodega.
+2247|Gaano kataas ang fork kapag nagmamaneho nang may pallet?
+2248|15 hanggang 20 cm
+2249|50 hanggang 60 cm
+2250|Nakadikit sa sahig
+2251|Mababa para matatag, sapat ang taas para hindi sumabit.
+2252|Ano ang tamang ayos sa pagparada ng forklift?
+2253|Ibaba ang fork, preno, patay-makina, susi, kalso
+2254|Patay-makina, susi, ibaba ang fork, preno, kalso
+2255|Preno, susi, patay-makina, kalso, ibaba ang fork
+2256|Ito ang limang hakbang sa opisyal na aklat.
+2257|Sa 三期制, anong petsa ang ikalawang bahagi?
+2258|Tatlo ang bahagi ng buwan: 1–10, 11–20, at 21–katapusan.
+2259|Puwedeng ilagay sa kahit anong bakanteng lugar ang produkto. Anong sistema ito?
+2260|Tipid sa lugar, pero dapat laging itala ang lokasyon.
+2261|Aling produkto ang dapat ihiwalay dahil sa amoy?
+2262|Abono at gulong
+2263|Papel at bolpen
+2264|Plato at baso
+2265|発散貨物 ang tawag sa mga ito.
+2266|8 ang stock pero 10 ang nasa order. Ano ang gagawin mo?
+2267|Iulat sa opisina
+2268|Baguhin ang order sa 8
+2269|Ipadala ang 8 at manahimik
+2270|欠品 iyon. Bawal mong baguhin ang dokumento.
+2271|Ano ang 「デバンニング」?
+2272|Pagbababa mula sa container
+2273|Pagkakarga sa container
+2274|Paghuhugas ng container
+2275|Pagkakarga ang バンニング, pagbababa ang デバンニング.
+2276|Aling salitang pambilang ang gamit sa pallet?
+2277|Binibilang na lapad ang pallet: 1枚, 2枚.
+2278|60 kg ang timbang ng lalaki. Mga ilan ang kaya niyang buhatin nang mag-isa?
+2279|24 kg ang 40% ng 60 kg.
+2280|Ayaw bumukas ng pinto ng container. Ano ang tama?
+2281|Huwag pilitin; tawagan ang namamahala
+2282|Buksan nang pilit gamit ang forklift
+2283|Pukpukin ng martilyo
+2284|Bodega ang mananagot kapag nasira ang container.
+2285|Ano ang ibig sabihin ng diyamanteng label na may bungo?
+2286|Nakalalason
+2287|Babasagin
+2288|Madaling masunog
+2289|GHS label ito para sa lason.
+2290|Naputol ang talim ng cutter habang nagbubukas ng kahon. Ano ang gagawin mo?
+2291|Hanapin hanggang makita ang piraso
+2292|Palitan ang talim at tumuloy
+2293|Isara ang kahon
+2294|Puwedeng mapunta ang piraso sa produkto ng kustomer.
+2295|Ano ang unang hakbang ng KYT?
+2296|Hanapin ang nakatagong panganib
+2297|Magkasundo sa pangako ng grupo
+2298|Bilangin ang stock
+2299|Mga hakbang: hanapin ang panganib, piliin ang pangunahin, mag-isip ng paraan, magpasya.
+2300|Karapatan ng inaalagaan at mga bawal
+2301|~: pagpigil sa katawan ng inaalagaan. Bawal sa prinsipyo, pati paghaharang sa kama para hindi makababa.
+2302|~: pang-aabuso: pananakit, masasakit na salita, pagpapabaya, seksuwal na pang-aabuso, at pagkuha ng pera. Kapag nakita mo, dapat mong iulat.
+2303|~: kalidad ng buhay. Hindi lang mabuhay ang layunin, kundi mabuhay sa paraang nasisiyahan ang tao.
+2304|~: normalisasyon: lahat, may kapansanan man o wala, ay namumuhay nang karaniwan sa iisang komunidad.
+2305|~: batayang gawain tulad ng pagkain, paglakad, pagligo, at pagbanyo. Mas masalimuot ang <b>IADL</b>: pamimili, pagluluto, at paghawak ng pera.
+2306|Pag-iwas sa impeksiyon
+2307|Tatlong tuntunin: huwag magpasok, huwag maglabas, at huwag magkalat ng impeksiyon.
+2308|~: standard precautions: ituring na nakahahawa ang dugo, likido ng katawan, suka, at dumi ng lahat. Laging magguwantes.
+2309|Talsik: trangkaso. Hangin: tuberkulosis at tigdas. Kontak: norovirus at O-157.
+2310|Magpalit ng guwantes sa bawat tao at bawat gawain, saka maghugas ng kamay.
+2311|Madalas makaligtaan sa paghuhugas: dulo ng daliri, pagitan ng daliri, likod ng kamay, puno ng hinlalaki, at pulso.
+2312|Mga palatandaang dapat makilala
+2313|Dehydration: tuyong labi at balat, kaunting ihi, mababang presyon, mabilis na pulso.
+2314|~): pamamaga dahil sa likido. Itaas ang binti, obserbahan, at iulat.
+2315|Mga 1,000 hanggang 1,500 ml bawat araw ang normal na ihi, 4 hanggang 6 na beses, maputlang dilaw.
+2316|Hindi normal ang pula, itim, o puting dumi. Huwag i-flush; ipakita sa nars.
+2317|Hirap sa pagdumi: fiber, inumin, magaang ehersisyo, at ugaling umupo sa inidoro pagkakain.
+2318|~: nanghihina ang katawan sa sobrang tagal na paghiga. Tulungang bumangon at gumalaw hanggang kaya.
+2319|Apat na pangunahing uri ng dementia
+2320|~: Alzheimer's: dahan-dahang nagsisimula sa paglimot ng bagong pangyayari at lumalala.
+2321|~: vascular: dahil sa barado o pumutok na ugat sa utak. Paunti-unting lumalala nang pahakbang.
+2322|~: Lewy body: nakakakita ng wala roon, at matigas ang galaw na parang Parkinson's.
+2323|~: frontotemporal: nagbabago ang ugali at paulit-ulit ang kilos.
+2324|~: pangunahing sintomas tulad ng pagkalimot at pagkalito sa oras o lugar. Ang <b>BPSD</b> ay sintomas sa kilos tulad ng pagkabalisa, paggala, at galit, na nakadepende sa paligid.
+2325|Pakikipag-usap na bagay sa tao
+2326|Malabo ang mata: sabihin ang pangalan bago humawak. Ipaliwanag ang puwesto na parang orasan, tulad ng sabaw sa alas-3.
+2327|Mahina ang pandinig: magsalita mula sa harap, marahan at malinaw, nakikita ang labi. Hindi kailangang sumigaw. Puwede ring isulat.
+2328|~: aphasia, hirap sa wika dahil sa pinsala sa utak. Gumamit ng maikling pangungusap, larawan, at tanong na oo o hindi.
+2329|~: pagpapasa ng impormasyon sa susunod na shift. Ihiwalay ang katotohanan sa opinyon mo.
+2330|Magtala agad at ayon sa katotohanan: kailan, sino, saan, ano, at gaano karami.
+2331|Tulong sa pagkain at pangangalaga sa bibig
+2332|Umupo sa tabi, kapantay ng mata. Kapag nakatayo ka, tumataas ang baba nila at mas madaling mabulunan.
+2333|Kung paralisado ang isang panig, isubo sa malusog na panig.
+2334|Ilabas nang pahalang ang kutsara, at huwag kausapin habang ngumunguya.
+2335|Pagkakain: tingnan kung may tira sa bibig, linisin ang bibig, at panatilihing nakaupo nang mga 30 minuto.
+2336|Unahing alisin ang ibabang pustiso at unahing ikabit ang itaas. Hugasan sa malamig na tubig at ibabad sa tubig.
+2340|tulong, pag-alalay
+2341|ihi
+2342|dumi
+2343|hirap sa pagdumi
+2344|pagtatae
+2345|pamamaga
+2346|lagnat
+2347|pagbaling sa kama
+2348|hawakan, barandilya
+2349|diaper
+2350|pustiso
+2351|lunukin
+2352|sakit, kirot
+2353|tala
+2354|nars
+2355|Ang pagharang sa kama para hindi makababa ang inaalagaan ay?
+2356|Pagpigil, bawal sa prinsipyo
+2357|Mabuting pag-aalaga
+2358|Kailangan sa gabi
+2359|Kabilang ito sa 身体拘束.
+2360|Aling sakit ang kumakalat sa hangin?
+2361|Tuberkulosis
+2362|Norovirus
+2363|Diabetes
+2364|Sa kontak kumakalat ang norovirus, at hindi nakahahawa ang diabetes.
+2365|Anong dementia ang ipinahihiwatig ng pagkakita ng wala roon at matigas na galaw?
+2366|Karaniwan sa Lewy body dementia ang halusinasyon at parang Parkinson's.
+2367|Bakit ka uupo habang tumutulong sa pagkain?
+2368|Para hindi tumaas ang baba ng inaalagaan
+2369|Para hindi ka mapagod
+2370|Para mas mabilis
+2371|Napupunta sa daanan ng hangin ang pagkain kapag nakataas ang baba.
+2372|Mahina ang pandinig ng inaalagaan. Paano ka magsasalita?
+2373|Mula sa harap, marahan at malinaw
+2374|Sumigaw mula sa likod
+2375|Bumulong sa tainga
+2376|Nakatutulong ang galaw ng labi at mukha para maintindihan.
+2377|Ang pamimili at paghawak ng pera ay?
+2378|IADL
+2379|ADL
+2380|BPSD
+2381|Batayang gawain tulad ng pagkain at pagligo ang ADL.
+2382|Pagkakain, ang inaalagaan ay dapat?
+2383|Manatiling nakaupo nang mga 30 minuto
+2384|Humiga agad
+2385|Maligo agad
+2386|Pinipigilan nitong umakyat ang pagkain at pumasok sa baga.
+2387|30 tanong, 100 puntos
+2388|10 tanong, 50 puntos
+2389|May 25 tanong sa kaligtasan ng pagkain na tig-3 puntos at 5 sa kaligtasan sa trabaho na tig-5 puntos ang teorya. Buod ng opisyal na aklat ng OTAFF ang mga aralin sa ibaba, na libre sa ilang wika.
+2390|Mga temperaturang dapat sauluhin
+2391|Mabilis dumami ang bakterya sa 20 hanggang 50°C, pinakamabilis sa 30 hanggang 40°C. Bumabagal sa ilalim ng 10°C, at tumitigil sa ilalim ng −15°C.
+2392|Sariwang lamang-dagat: 5°C pababa. Karne at gatas: 10°C pababa. Frozen: −18°C pababa.
+2393|Pagkaluto, palamigin agad: 20°C sa loob ng 30 minuto o 10°C sa loob ng 60 minuto.
+2394|~: spore, anyo ng bakterya na nabubuhay kahit lampas 100°C. Kailangan ng 120°C nang 4 na minuto para mapatay.
+2395|Kaya hindi dapat iwan sa temperatura ng silid ang curry at nilaga. Puwedeng dumami ulit ang bakteryang <b>ウエルシュ菌</b> (Clostridium perfringens).
+2396|Huwag punuin nang sobra ang ref para dumaloy ang lamig. Pinakamainam ang freezer kapag 80 hanggang 90% puno.
+2397|Mga allergen
+2398|Dapat nasa label (<b>特定原材料</b>): hipon, alimasag, walnut, trigo, buckwheat, itlog, gatas, mani, at mula Abril 2026 kasoy.
+2399|Hindi naaalis ng pagluluto ang allergen, at mapanganib kahit bakas lang.
+2400|Pagkatapos humawak ng allergen, hugasan ang makina at kagamitan bago ang susunod na produkto.
+2401|Unahin ang produktong walang allergen, saka ang mayroon.
+2402|Paghuhugas ng kamay at damit pantrabaho
+2403|Basain, sabunin nang mga 30 segundo, banlawan nang mga 20 segundo, patuyuin ng paper towel, saka mag-alkohol.
+2404|Mahina ang bisa ng alkohol sa basang kamay, kaya patuyuin muna.
+2405|Ipasok lahat ng buhok sa sombrero, at takpan ng maskara mula ilong hanggang baba.
+2406|Huwag pumunta sa banyo nang suot ang damit pantrabaho.
+2407|Banyagang bagay at pagdidisimpekta
+2408|Iwasan ang banyagang bagay: walang maluwag na bolpen, staple, o alahas sa loob, at bilangin ang mga talim.
+2409|Solusyong chlorine: ibabad nang 5 minuto sa 200 ppm, o 10 minuto sa 100 ppm.
+2410|Hugasan muna, saka disimpektahin. Mahina ang chlorine sa maruming ibabaw.
+2411|~: bulate sa isda tulad ng mackerel. Namamatay sa 70°C, o kapag naka-freeze sa −20°C nang 24 na oras.
+2412|Kuwenta sa plano ng trabaho
+2413|Simpleng kuwenta ang karaniwang tanong sa plano. Halimbawa: 600 bento, 4 na tao na tig-50 bawat oras: 600 ÷ (4 × 50) = <b>3 oras</b>.
+2414|Sangkap: 300 serving × 120 g = 36,000 g = <b>36 kg</b>.
+2415|Magbilang pabalik mula sa oras ng delivery para makuha ang oras ng simula, kasama ang paglilinis.
+2416|Mga aksidente sa pabrika ng pagkain
+2417|Pinakamarami noong 2022: dulas at tisod mga 31%, naipit sa makina mga 19%, at hiwa mga 11%.
+2418|Huwag tumakbo, at patuyuin agad ang natapong tubig at langis.
+2419|Ilagay ang kutsilyo sa lugar nito, hindi sa lababo o ilalim ng basahan.
+2420|Paso: palamigin sa umaagos na tubig, saka iulat kahit maliit.
+2423|bakterya
+2424|pagkontrol ng temperatura
+2425|pagpapalamig
+2426|paghuhugas
+2427|itlog
+2428|trigo
+2429|mani
+2430|buhok
+2431|damit pantrabaho
+2432|hakbang ng proseso
+2433|mabulok
+2434|Sa anong temperatura pinakamabilis dumami ang bakterya?
+2435|30 hanggang 40°C
+2436|0 hanggang 5°C
+2437|70 hanggang 80°C
+2438|Halos kapareho ng temperatura ng katawan.
+2439|Aling allergen ang dapat nasa label mula Abril 2026?
+2440|Kasoy
+2441|Kanin
+2442|Karot
+2443|Idinagdag ang カシューナッツ sa listahan noong Abril 2026.
+2444|480 bento, 4 na tao, tig-40 bawat oras. Ilang oras?
+2445|3 oras
+2446|4 na oras
+2447|12 oras
+2448|Ano ang gagawin sa natirang curry?
+2449|Palamigin agad at ilagay sa ref
+2450|Iwan sa kaldero magdamag
+2451|Takpan nang mahigpit sa temperatura ng silid
+2452|Puwedeng dumami ulit ang spore kapag mabagal ang paglamig.
+2453|Marumi pa ang kagamitan. Ano ang tama?
+2454|Hugasan muna, saka disimpektahin
+2455|Disimpektahin agad
+2456|Punasan lang
+2457|Pinipigilan ng dumi ang bisa ng disinfectant.
+2458|250 serving na tig-80 g ng karne. Ilan lahat ang karne?
+2459|Mga 70
+2461|Itinatakda ng nag-oorganisa
+2462|Pumili ng isa: pangkalahatang pagtatanim (耕種農業全般) o pangkalahatang paghahayupan (畜産農業全般). May teorya, praktikal na may larawan, at pakikinig sa utos sa trabaho sa Japanese.
+2463|Pagbasa sa tanim
+2464|Naninilaw ang ibabang dahon: madalas kulang sa nitrogen.
+2465|Itim na bulok sa dulo ng kamatis (<b>尻腐れ</b>): kulang sa calcium, madalas dahil tuyo ang lupa.
+2466|Mahaba at mahinang tangkay (<b>徒長</b>): kulang sa liwanag, o sobra sa tubig at init.
+2467|Puting parang harina sa dahon: <b>うどんこ病</b> (powdery mildew), sakit na dulot ng fungus.
+2468|Lanta sa araw, sariwa sa umaga: suriin ang ugat at sakit sa lupa.
+2469|Peste, damo, at pag-iwas
+2470|~: aphid, sumisipsip ng katas at nagkakalat ng virus.
+2471|~: spider mite, nasa ilalim ng dahon kapag mainit at tuyo.
+2472|~: lambat laban sa insekto, proteksiyong walang pestisidyo.
+2473|Huwag laging iisang pestisidyo ang gamitin dahil nasasanay ang peste.
+2474|Bunutin ang may sakit na tanim at ilabas sa bukid.
+2475|Palay at greenhouse
+2476|Palay: magpunla, magsuyod ng basang bukid (<b>代かき</b>), maglipat-tanim (<b>田植え</b>), kontrolin ang tubig, patuyuin sandali (<b>中干し</b>), saka mag-ani (<b>稲刈り</b>).
+2477|Pinatitibay ng 中干し ang ugat at pinipigilan ang sobrang suwi.
+2478|Greenhouse: buksan ang bintana kapag mainit sa araw, at isara bago ang malamig na gabi.
+2479|Nagdudulot ng sakit na fungus ang mataas na halumigmig.
+2480|Pag-aani at pagpapadala
+2481|Anihin ang madahong gulay sa malamig na umaga, saka palamigin agad (<b>予冷</b>).
+2482|Ibukod ayon sa laki (S, M, L) at kalidad, at alisin ang sira.
+2483|Hawakan nang marahan ang prutas; mabilis mabulok ang maliit na pasa.
+2484|Isulat sa pakete ang pinagmulan, uri, at bigat.
+2485|Pag-aalaga ng hayop
+2486|Suriin araw-araw: gana, dumi, lakad, paghinga, at mata. Iulat ang hayop na ayaw kumain.
+2487|~: colostrum, unang gatas pagkapanganak, may dalang resistensiya. Ibigay sa guya sa lalong madaling panahon.
+2488|Paggagatas: linisin ang utong, tingnan ang unang piga, ikabit ang makina, saka isawsaw sa disinfectant.
+2489|~: mastitis, pamamaga ng suso. Palatandaan ang buo-buong gatas at mainit na suso. Bawal ipadala ang gatas.
+2490|Dapat iulat agad ang mga sakit tulad ng bird flu at classical swine fever. Huwag magdala ng produktong karne mula sa ibang bansa.
+2492|palay
+2493|gulay
+2494|prutas
+2495|dahon
+2496|tangkay
+2497|bulaklak
+2498|magbungkal, mag-araro
+2499|pag-aalis ng damo
+2500|pagpapadala
+2501|kulungan ng baka
+2502|guya
+2503|Nangingitim ang ilalim ng kamatis. Ano ang karaniwang sanhi?
+2504|Kulang sa calcium
+2505|Sobra sa liwanag
+2506|Lumang binhi
+2507|尻腐れ ang tawag at karaniwan sa tuyong lupa.
+2508|Bakit pinapalitan ang uri ng pestisidyo?
+2509|Para hindi masanay ang peste
+2510|Para bumango
+2511|Para lumaki ang dahon
+2512|Dumarami ang nakaligtas at mas mahirap patayin.
+2513|Para saan ang 中干し sa pagtatanim ng palay?
+2514|Para tumibay ang ugat
+2515|Para mamatay ang lumang palay
+2516|Para makatipid sa abono
+2517|Pinatutuyo sandali ang bukid para mahanginan ang ugat.
+2518|Ayaw kumain ng baka ngayong umaga. Ano ang gagawin mo?
+2519|Iulat sa supervisor
+2520|Maghintay ng isang linggo
+2521|Bigyan ng gamot nang mag-isa
+2522|Ang kawalan ng gana ang pinakamaagang palatandaan ng sakit.
+2523|Ano ang tawag sa unang gatas ng baka pagkapanganak?
+2524|May dala itong resistensiya para sa guya.
+2525|Ang puting parang harina sa dahon ay?
+2526|Sakit na dulot ng fungus
+2527|Tirang abono
+2528|Palatandaang puwede nang anihin
+2529|Fungus ang sanhi ng うどんこ病.
+2530|20 tanong, 20 minuto
+2531|30 tanong, 30 minuto
+2532|Dapat pasado ang teorya at praktikal. Saklaw ang paghahanda, kagamitan, supply, makina, mga bahagi at lugar na nililinis, basura, at pag-aalaga ng kagamitan.
+2533|Mga kagamitang nasa saklaw ng pagsusulit
+2534|~: mop: tuyo, basa, at flat (フラット).
+2535|~: squeegee para sa salamin. May pang-sahig din.
+2536|~: panghugas ng bintana, gamit bago ang squeegee.
+2537|~: scraper para sa chewing gum at sticker.
+2538|~: dustpan na mahaba ang hawakan at nagsasara.
+2539|~: plunger para sa baradong inidoro.
+2540|Mga makinang panlinis
+2541|~: floor polisher na may umiikot na brush. Itaas ang hawakan at pupunta sa kanan; ibaba at pupunta sa kaliwa.
+2542|~: sabay na nagkukuskos at humihigop ng maruming tubig, para sa malalaking sahig.
+2543|~: wet vacuum. Huwag kailanman gumamit ng karaniwang vacuum sa tubig.
+2544|~: carpet extractor na nag-i-spray at humihigop pabalik.
+2545|~: pressure washer para sa labas. Huwag kailanman itutok sa tao.
+2546|Mga uri ng sahig
+2547|~: malambot-lambot na sahig tulad ng PVC. Nilalagyan ng wax at ayaw ng sobrang tubig.
+2548|~: matigas na sahig tulad ng marmol, granite, at tile. Nasisira ng asido ang marmol.
+2549|~: karpet. Mag-vacuum araw-araw, at tapikin agad ang mantsa, huwag kuskusin.
+2550|~: sahig na kahoy. Gumamit ng pigang basahan dahil nakasisira ng kahoy ang tubig.
+2551|Araw-araw at pana-panahong paglilinis
+2552|~: araw-araw: walis, mop, basura, at banyo.
+2553|~: pana-panahon, halimbawa buwanan: paghuhugas at pagwa-wax ng sahig.
+2554|Pagwa-wax: ilipat ang muwebles, magwalis, hugasan gamit ang makina, higupin ang maruming tubig, banlawan, patuyuin, maglagay ng manipis na wax, patuyuin, ibalik ang muwebles.
+2555|Kunan ng litrato o itala ang puwesto ng muwebles para maibalik nang tama.
+2556|Kuwarto ng hotel at ospital
+2557|Kasama sa saklaw ang pag-aayos ng kama at pagpapalit ng amenity ng bisita (アメニティ).
+2558|Banat at walang gusot ang bedsheet, at maayos ang tiklop ng sulok.
+2559|Ospital: mula malinis papunta sa marumi, at magpalit ng basahan sa bawat kuwarto.
+2560|Punasan ng disinfectant ang madalas hawakan, tulad ng hawakan ng pinto at switch.
+2561|Pagtitimpla at pag-aalaga ng kagamitan
+2562|Para sa 10 L sa 50 beses na dilution: 10,000 ÷ 50 = <b>200 ml</b> na sabon, at tubig ang natitira.
+2563|Tubig muna, saka sabon, para iwas bula at talsik.
+2564|Hugasan, pigain, at patuyuin ang mop at basahan pagkagamit para hindi bumaho o amagin.
+2565|Suriin ang kable at plug bago gamitin. Sa basang lugar, gumamit ng earth-leakage breaker (漏電遮断器).
+2567|inidoro
+2568|lababo
+2569|hagdan
+2570|kisame
+2571|dingding
+2572|exhaust fan
+2573|ilaw
+2574|pagtitimpla, dilution
+2575|pag-refill
+2576|magpunas
+2577|magwalis
+2578|magkuskos, magpakintab
+2579|Kailangan mo ng 5 L sa 100 beses na dilution. Gaano karaming sabon?
+2580|May natapong tubig sa sahig. Aling makina ang tama?
+2581|Karaniwang vacuum
+2582|Puwedeng mag-short ang karaniwang vacuum kapag humigop ng tubig.
+2583|May natapong kape sa karpet. Ano ang tama?
+2584|Tapikin ng basahan
+2585|Kuskusin nang malakas
+2586|Buhusan ng bleach
+2587|Kumakalat ang mantsa at nasisira ang hibla kapag kinuskos.
+2588|Ano ang tamang paglalagay ng wax?
+2589|Manipis, at patuyuin bago ang susunod
+2590|Isang makapal na patong
+2591|Habang basa pa ang sahig
+2592|Hindi pantay ang tuyo ng makapal at natutuklap.
+2593|May chewing gum na nakadikit sa sahig. Aling kagamitan?
+2594|Kayurin nang marahan para hindi magasgas ang sahig.
+2595|15 tanong, 100 puntos
+2596|May 10 tanong sa kalinisan na tig-4 na puntos, 10 sa pagluluto na tig-3 puntos, at 10 sa serbisyo na tig-3 puntos ang teorya. Nasa site ng OTAFF ang opisyal na aklat.
+2597|Pagseserbisyo sa bisita, hakbang-hakbang
+2598|Bumati, itanong kung ilan, paupuin, dalhin ang tubig o tsaa at menu, kunin at ulitin ang order, ihain, magligpit, saka tumanggap ng bayad.
+2599|Sabihin ang pangalan ng pagkain kapag inihahain: <b>お待たせしました。〜でございます</b>.
+2600|Mainit na plato: magbabala ng <b>お熱いのでお気をつけください</b>.
+2601|Bago magligpit: <b>お下げしてもよろしいですか</b> (puwede na po bang kunin?).
+2602|Cash: sabihin ang natanggap at sukli, halimbawa “<b>一万円お預かりします</b>”.
+2603|Mga bisitang kailangan ng dagdag na tulong
+2604|Naka-wheelchair: linisin ang daan at alisin ang isang upuan. Magtanong bago itulak.
+2605|Maliliit na bata: mag-alok ng upuang pambata at plastik na kubyertos, at ilayo ang mainit.
+2606|Bisitang Muslim: bukod sa baboy, ipaliwanag din ang alak sa mirin at cooking sake.
+2607|Huwag maghain ng alak sa wala pang 20 taong gulang o sa magmamaneho.
+2608|Paghahanda ng sangkap
+2609|Hugasan ang gulay sa umaagos na tubig. Dinidisimpekta rin ang kakaining hilaw ayon sa patakaran ng tindahan.
+2610|Huwag hugasan ang hilaw na karne sa lababo dahil kumakalat ang bakterya sa talsik.
+2611|Patatas: alisin ang usbong at berdeng bahagi na may lasong solanine.
+2612|Isulat sa lalagyan ang petsa ng pagbukas at takdang gamit.
+2613|Ligtas na pagluluto at pag-iimbak
+2614|Dapat luto hanggang loob ang giniling tulad ng hamburg steak: 75°C nang 1 minuto.
+2615|Panatilihing lampas 65°C ang mainit at mas mababa sa 10°C ang malamig na pagkain.
+2616|Palitan ang mantika kapag maitim, mabula, o umuusok sa mababang init.
+2617|Patuyuin ang basang sangkap bago iprito para hindi tumalsik ang mantika.
+2618|Paglilinis ng tindahan
+2619|Sangkalan at kutsilyo: hugasan ng sabon, banlawan, disimpektahin, saka patuyuin.
+2620|Paghiwalayin ang basahang pang-mesa at pang-kusina.
+2621|Regular na linisin ang grease trap (<b>グリストラップ</b>) para hindi bumara o bumaho ang kanal.
+2622|Ilabas ang basura araw-araw at laging takpan para walang daga at ipis.
+2625|upuan
+2626|tubig
+2627|plato
+2628|chopsticks
+2629|inumin
+2630|take-out
+2631|rekomendado
+2632|maanghang
+2633|ref
+2634|mantika
+2635|paghahanda ng sangkap
+2636|pag-aayos sa plato
+2637|sukli
+2638|May usbong ang patatas. Ano ang tama?
+2639|Alisin ang usbong at berdeng bahagi
+2640|Lutuin kasama ang usbong
+2641|Hugasan lang
+2642|May lasong solanine ang usbong.
+2643|Bakit hindi dapat hugasan sa lababo ang hilaw na karne?
+2644|Kumakalat ang bakterya sa talsik
+2645|Tumitigas ang karne
+2646|Mas mahal ang tubig
+2647|Init ang pumapatay sa bakterya, hindi ang pagbanlaw.
+2648|Umorder ng beer ang bisitang nagmaneho. Ano ang gagawin mo?
+2649|Magalang na tumanggi at mag-alok ng ibang inumin
+2650|Isang baso lang ang ihain
+2651|Ihain kapag nagpumilit
+2652|Labag din sa batas ang maghain ng alak sa driver.
+2653|Sa anong temperatura pinananatili ang mainit na pagkain?
+2654|Lampas 65°C
+2655|Mga 40°C
+2656|Temperatura ng silid
+2657|Pinakagusto ng bakterya ang 20 hanggang 50°C.
+2658|Gusto mong magligpit ng plato. Ano ang sasabihin mo?
+2659|Magtanong muna dahil baka hindi pa tapos ang bisita.
+2662|Mga aklat ng JAC at petsa ng pagsusulit (sa ilang wika)
+2663|Opisyal na gabay sa pagsusulit (PDF, Japanese)
+2664|Listahan ng lahat ng pagsusulit sa SSW sa site ng Immigration (Japanese)
+2665|Gabay sa pagsusulit sa ground handling (PDF, Japanese)
+2666|Gabay sa pagsusulit sa aircraft maintenance (PDF, Japanese)
+2667|Gabay sa pagsusulit sa maintenance ng riles (PDF, Japanese)
+2668|Gabay sa pagsusulit sa maintenance ng kuryente (PDF, Japanese)
+2669|Gabay sa pagsusulit sa maintenance ng tren (PDF, Japanese)
+2670|Gabay sa pagsusulit sa paggawa ng tren (PDF, Japanese)
+2671|Gabay sa pagsusulit ng tauhan sa transportasyon (PDF, Japanese)
+2672|Opisyal na halimbawang tanong at materyales (大日本水産会)
+2673|Gabay sa pagsusulit sa pangingisda (PDF, Japanese)
+2674|Gabay sa pagsusulit sa aquaculture (PDF, Japanese)
+2675|Opisyal na aklat sa pag-aalaga (PDF, Ingles)
+2676|Gabay sa pagsusulit sa kasanayan (PDF, Japanese)
+2677|Gabay sa pagsusulit sa Japanese para sa pag-aalaga (PDF, Japanese)
+2678|Opisyal na aklat ng OTAFF (sa ilang wika)
+2679|Opisyal na aklat ng OTAFF (Japanese at iba pang wika)
