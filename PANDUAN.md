@@ -16,7 +16,8 @@ Nama menu di Firebase bisa sedikit berbeda.
 Di GitHub: Settings > Pages > Deploy from a branch > `main` dan `/ (root)`.
 
 ## Berkas
-- `data.js` materi, `saya.js` peta jalan dan penyimpanan, `index.html` tampilan, `gaya.css` gaya, `gambar.js` ilustrasi.
+- `sumber/materi/*.txt` materi tambahan (Indonesia ¦ Inggris). Setelah diubah, jalankan `node sumber/bangun-materi.js` lalu `node sumber/bangun-bahasa.js`. `materi.js` dibuat otomatis.
+- `data.js` materi dasar, `saya.js` peta jalan dan penyimpanan, `index.html` tampilan, `gaya.css` gaya, `gambar.js` ilustrasi.
 - `firebase.js` dibangun dari `sumber/firebase.js`:
 
 ```bash

@@ -1,0 +1,570 @@
+@+gudang
+# Jenis gudang dan suhunya ¦ Types of warehouse and temperature
+*普通倉庫/futsū sōko: gudang biasa untuk barang sehari-hari. ¦ an ordinary warehouse for everyday goods.
+*冷蔵倉庫/reizō sōko: gudang dingin yang menyimpan pada 10°C atau kurang. ¦ a cold store that keeps goods at 10°C or below.
+*トランクルーム/toranku rūmu: penyimpanan barang pribadi, seperti perabot dan dokumen. ¦ storage for personal items such as furniture and documents.
+Suhu dibagi kelas: kelas C (dingin, 10°C sampai −18°C), kelas F (beku, di bawah −18°C sampai −35°C), dan SF (sangat beku, misalnya tuna, di bawah −35°C). ¦ Temperatures come in classes: C (chilled, 10°C down to −18°C), F (frozen, below −18°C down to −35°C), and SF (super-frozen, for items such as tuna, below −35°C).
+Barang kering (ドライ) disimpan pada sekitar 15 sampai 25°C. ¦ Dry goods (ドライ) are kept at about 15 to 25°C.
+# Rak, palet, dan alat ¦ Racks, pallets, and equipment
+*固定ラック/kotei rakku: rak tetap yang terpasang di lantai. <b>移動ラック</b> (idō rakku) bisa digeser untuk menghemat tempat. ¦ fixed racks attached to the floor. <b>移動ラック</b> (idō rakku) can slide to save space.
+*ネステナー/nesutenā: rangka besi yang bisa ditumpuk. Dipakai kalau kardusnya lemah atau tata letak sering berubah. ¦ stackable steel frames, used when boxes are weak or the layout often changes.
+*パレット/paretto: ukuran yang paling umum di Jepang <b>1.100 × 1.100 mm</b> (tipe 11). Palet yang rusak jangan dipakai. ¦ the most common size in Japan is <b>1,100 × 1,100 mm</b> (type 11). Do not use a broken pallet.
+*床耐荷重/yuka taikajū: beban yang kuat ditahan lantai. Jangan dilewati. ¦ the load the floor can bear. Never go over it.
+*ハンディターミナル/handi tāminaru: alat genggam untuk memindai barcode. ¦ a handheld barcode scanner.
+Palet kosong jangan ditumpuk sampai 30 lapis atau lebih. ¦ Do not stack empty pallets 30 high or more.
+# Kontainer dan truk ¦ Containers and trucks
+*海上コンテナ/kaijō kontena: kontainer laut, umumnya 20 kaki (sekitar 6,1 m) dan 40 kaki (sekitar 12,2 m). ¦ sea containers, usually 20 ft (about 6.1 m) and 40 ft (about 12.2 m).
+*バンニング/banningu: memuat ke dalam kontainer. <b>デバンニング</b> (debanningu): membongkarnya. ¦ loading a container. <b>デバンニング</b> (debanningu): unloading it.
+Buka pintu kontainer pelan-pelan, karena muatan bisa roboh keluar. Kalau pintunya macet, jangan dipaksa; hubungi penanggung jawab. ¦ Open container doors slowly, because the load may fall out. If a door is stuck, do not force it; contact the person in charge.
+Truk disebut menurut muatannya: 2 ton, 4 ton, dan 10 ton. <b>ウイング車</b> (uingu-sha) sisinya terbuka ke atas seperti sayap. ¦ Trucks are named by load: 2, 4, and 10 tonnes. The sides of a <b>ウイング車</b> (uingu-sha) open up like wings.
+*パワーゲート/pawā gēto: papan angkat di belakang truk. Hanya boleh dioperasikan yang sudah dilatih. ¦ the lift platform at the back of a truck. Only trained people may use it.
+# Kontrak, biaya, dan kewajiban ¦ Contracts, fees, and duties
+*寄託/kitaku: pemilik barang (<b>寄託者</b>) menitipkan barang ke gudang. ¦ the owner of the goods (<b>寄託者</b>) leaves them in the warehouse's care.
+*善管注意義務/zenkan chūi gimu: barang titipan dijaga dengan lebih hati-hati daripada barang sendiri. ¦ you must take more care of customers' goods than of your own.
+*守秘義務/shuhi gimu: rahasia pekerjaan tidak boleh diceritakan ke luar, termasuk lewat foto di media sosial. ¦ work secrets must not leave the workplace, including photos on social media.
+Biaya gudang ada dua: <b>保管料</b> (hokanryō), biaya simpan, dan <b>荷役料</b> (niyakuryō), biaya bongkar muat. ¦ There are two fees: <b>保管料</b> (hokanryō) for storage and <b>荷役料</b> (niyakuryō) for handling.
+*三期制/sankisei: sebulan dibagi tiga masa: tanggal 1–10, 11–20, dan 21 sampai akhir bulan. ¦ a month is split into three periods: 1st–10th, 11th–20th, and 21st to the end.
+Untuk menghitung biaya, 1 ton berarti 1.000 kg atau 1,133 m³. ¦ For fees, 1 tonne means 1,000 kg or 1.133 m³.
+# Menjaga mutu barang ¦ Protecting the goods
+Barang berbau (<b>発散貨物</b>) seperti pupuk, ban, dan jeruk dijauhkan dari barang lain. ¦ Goods that smell (<b>発散貨物</b>), such as fertiliser, tyres, and citrus fruit, are kept away from others.
+Tembakau dan produk susu menyerap bau, jadi lebih hati-hati lagi. Kardus dan plastik juga menyerap bau. ¦ Tobacco and dairy products absorb smells, so take extra care. Cardboard and plastic absorb them too.
+Musim panas dan hujan: cek suhu, kelembapan, dan embun (<b>結露</b>). Kardus menggembung adalah tandanya. ¦ In hot, wet weather, check temperature, humidity, and condensation (<b>結露</b>). Swollen boxes are a sign.
+Beri jarak antara dinding dan barang, cukup untuk satu orang lewat. ¦ Leave a gap between the wall and the goods, wide enough for a person.
+Jangan memindahkan lokasi barang sendiri. Lapor dulu, lalu catat lokasi barunya. ¦ Do not move goods to another place on your own. Report first, then record the new location.
+# Lokasi, picking, dan stok lebih dalam ¦ More on locations, picking, and stock
+*固定ロケーション/kotei rokēshon: barang selalu di tempat yang sama. Mudah dihafal, tapi ruang kosong tidak terpakai. ¦ goods always have the same place. Easy to remember, but empty space is wasted.
+*フリーロケーション/furī rokēshon: barang ditaruh di tempat kosong mana saja. Hemat ruang, tapi harus dicatat. ¦ goods go wherever there is space. It saves room but must be recorded.
+*シールピッキング/shīru pikkingu: setiap barang yang diambil ditempeli stiker. Stiker habis berarti selesai, jadi kesalahan sedikit. ¦ stick a label on each item you pick. When the labels are gone you are done, so there are few mistakes.
+*欠品/keppin: stok kurang dari pesanan. Lapor; jangan mengubah angka di dokumen. ¦ less stock than ordered. Report it; never change the number on the document.
+*循環棚卸/junkan tanaoroshi: menghitung sebagian barang bergantian setiap beberapa hari. <b>一斉棚卸</b> (issei tanaoroshi) menghitung semuanya sekaligus. ¦ counting some items in turn every few days. <b>一斉棚卸</b> (issei tanaoroshi) counts everything at once.
+Catatan stok opname wajib berisi: nama petugas, tanggal, dan jumlah hasil hitung. ¦ A stock count record must show who counted, the date, and the quantity.
+# Satuan dan kata hitung ¦ Units and counting words
+1 inci = 2,54 cm. 1 kaki = 30,48 cm. Satuan ini sering muncul pada barang impor. ¦ 1 inch = 2.54 cm. 1 foot = 30.48 cm. You often see these on imported goods.
+Luas = panjang × lebar. 1 tsubo (坪) sekitar 3,3 m². ¦ Area = length × width. 1 tsubo (坪) is about 3.3 m².
+<b>個</b> (ko) barang kecil, <b>枚</b> (mai) lembaran seperti kertas dan palet, <b>本</b> (hon) benda panjang, <b>台</b> (dai) kendaraan dan mesin. ¦ <b>個</b> (ko) small items, <b>枚</b> (mai) flat items such as paper and pallets, <b>本</b> (hon) long items, <b>台</b> (dai) vehicles and machines.
+<b>箱</b> (hako) dus, <b>袋</b> (fukuro) karung, <b>束</b> (taba) ikat. ¦ <b>箱</b> (hako) boxes, <b>袋</b> (fukuro) bags, <b>束</b> (taba) bundles.
+Baca bunyinya: 1本 ippon, 3本 sanbon, 6本 roppon. 1個 ikko, 6個 rokko. ¦ Learn the sounds: 1本 ippon, 3本 sanbon, 6本 roppon. 1個 ikko, 6個 rokko.
+# Mengemudikan forklift dengan aman ¦ Driving a forklift safely
+Jalan dengan garpu <b>15 sampai 20 cm</b> dari lantai dan tiang dimiringkan ke belakang. ¦ Drive with the forks <b>15 to 20 cm</b> off the floor and the mast tilted back.
+Patuhi batas kecepatan gudang, contohnya 8 km/jam, dan jalan pelan saat melewati sambungan lantai. ¦ Keep to the warehouse limit, for example 8 km/h, and go slowly over floor joints.
+Sebelum mengangkat: berhenti dulu di depan barang, tegakkan tiang, masukkan garpu lurus, lalu angkat sedikit untuk mengecek. ¦ Before lifting: stop in front of the load, set the mast upright, put the forks in straight, then lift a little to check.
+Dilarang berhenti mendadak, berbelok mendadak, dan jalan mendadak. ¦ No sudden stops, sudden turns, or sudden starts.
+Lima langkah parkir: <b>garpu turun, rem parkir, mesin mati, kunci dicabut, ganjal roda</b>. Lakukan juga saat turun sebentar. ¦ Five parking steps: <b>forks down, parking brake on, engine off, key out, wheels chocked</b>. Do them even when you get off for a moment.
+# Label bahaya dan bahan kimia ¦ Hazard labels and chemicals
+*GHSラベル/GHS raberu: label gambar bahaya yang sama di seluruh dunia. Gambarnya belah ketupat berbingkai merah. ¦ hazard labels that are the same worldwide: a diamond with a red border.
+Api berarti mudah terbakar. Tengkorak berarti beracun. Cairan mengenai tangan berarti merusak kulit dan logam. ¦ A flame means flammable. A skull means toxic. Liquid dripping on a hand means it burns skin and metal.
+Cek label sebelum menyentuh, pakai pelindung, dan jauhkan dari api, panas, gesekan, dan benturan. ¦ Check the label before touching, wear protection, and keep it away from fire, heat, friction, and knocks.
+# Pekerjaan tambahan di gudang (流通加工) ¦ Value-added work (流通加工)
+*ラベル貼り/raberu-hari: menempel label. <b>札付け</b> (fudatsuke): memasang label harga atau merek. ¦ sticking on labels. <b>札付け</b> (fudatsuke): attaching price or brand tags.
+*セット組み/setto-gumi: menggabungkan beberapa barang menjadi satu set. ¦ putting several items together as a set.
+*検針/kenshin: memeriksa jarum yang tertinggal di pakaian dengan alat. ¦ checking clothes for leftover needles with a detector.
+Memotong kardus: keluarkan mata cutter sedikit saja supaya isinya tidak tergores. Cari sampai ketemu kalau mata pisaunya patah. ¦ Opening boxes: push the cutter blade out only a little so you do not scratch the goods. If the blade snaps, search until you find the piece.
+# Kecelakaan dan cara mencegahnya ¦ Accidents and how to prevent them
+Buku resminya menyebut jatuh terpeleset sebagai kecelakaan terbanyak, sekitar 26% pada 2024. ¦ The official textbook lists slips and trips as the most common accident, about 26% in 2024.
+Mengangkat: batas sendirian sekitar 40% berat badan untuk laki-laki dan 24% untuk perempuan. Lebih dari itu berdua. ¦ Lifting alone: up to about 40% of body weight for men and 24% for women. Above that, lift with someone else.
+Troli keranjang: satu orang untuk muatan di bawah 300 kg. Pelankan 2 meter sebelum berhenti atau berbelok. ¦ Roll cages: one person for loads under 300 kg. Slow down 2 metres before you stop or turn.
+*KYT/kē wai tī: latihan mengenali bahaya dalam 4 langkah: apa bahayanya, mana yang terpenting, apa yang kamu lakukan, dan apa janji kita. ¦ hazard prediction training in 4 steps: what are the dangers, which matters most, what would you do, and what do we all agree to do.
+Dengan 指差呼称, kesalahan turun dari 2,38% menjadi 0,38%. ¦ With 指差呼称 (point and call), mistakes fall from 2.38% to 0.38%.
+Gempa saat di dalam gudang: menjauh dari rak dan lindungi kepala. Mati listrik di gudang dingin: segera keluar lewat lampu darurat. ¦ Earthquake inside: move away from racks and protect your head. Power cut in a cold store: get out at once, following the emergency lights.
+v 倉入れ|くらいれ|kuraire|memasukkan barang ke tempat simpan ¦ putting goods into storage
+v 仕分け|しわけ|shiwake|pemilahan ¦ sorting
+v 欠品|けっぴん|keppin|stok kurang ¦ out of stock, short
+v 残貨|ざんか|zanka|barang tertinggal yang seharusnya terkirim ¦ goods left behind by mistake
+v 寄託者|きたくしゃ|kitakusha|pemilik barang titipan ¦ owner of stored goods
+v 送り状|おくりじょう|okurijō|surat pengiriman ¦ waybill
+v 荷札|にふだ|nifuda|label barang ¦ cargo tag
+v 結露|けつろ|ketsuro|embun, pengembunan ¦ condensation
+v 冷凍|れいとう|reitō|pembekuan ¦ freezing
+v 温度|おんど|ondo|suhu ¦ temperature
+v 湿度|しつど|shitsudo|kelembapan ¦ humidity
+v 重量|じゅうりょう|jūryō|berat ¦ weight
+v 通路|つうろ|tsūro|jalur, lorong ¦ aisle
+v 歯止め|はどめ|hadome|ganjal roda ¦ wheel chock
+v 誘導|ゆうどう|yūdō|memandu kendaraan ¦ guiding a vehicle
+v 返品|へんぴん|henpin|barang retur ¦ returned goods
+v 賞味期限|しょうみきげん|shōmi kigen|baik sebelum (kualitas) ¦ best-before date
+v 製造番号|せいぞうばんごう|seizō bangō|nomor produksi ¦ serial number
+v 消火器|しょうかき|shōkaki|alat pemadam api ¦ fire extinguisher
+v 有害|ゆうがい|yūgai|berbahaya bagi kesehatan ¦ harmful
+? Gudang dingin (冷蔵倉庫) menyimpan pada suhu? ¦ A 冷蔵倉庫 keeps goods at what temperature?
++ 10°C atau kurang ¦ 10°C or below
+x 20°C atau kurang ¦ 20°C or below
+x Tepat 0°C ¦ Exactly 0°C
+= Batas atas gudang dingin adalah 10°C. ¦ The upper limit for a cold store is 10°C.
+? Tinggi garpu saat forklift berjalan membawa palet? ¦ How high are the forks when driving with a pallet?
++ 15 sampai 20 cm ¦ 15 to 20 cm
+x 50 sampai 60 cm ¦ 50 to 60 cm
+x Menyentuh lantai ¦ Touching the floor
+= Cukup rendah supaya stabil, cukup tinggi supaya tidak menyangkut. ¦ Low enough to be stable, high enough not to catch.
+? Urutan parkir forklift yang benar? ¦ What is the right order for parking a forklift?
++ Garpu turun, rem, mesin mati, kunci, ganjal ¦ Forks down, brake, engine off, key, chock
+x Mesin mati, kunci, garpu turun, rem, ganjal ¦ Engine off, key, forks down, brake, chock
+x Rem, kunci, mesin mati, ganjal, garpu turun ¦ Brake, key, engine off, chock, forks down
+= Ini lima langkah parkir di buku teks resmi. ¦ These are the five parking steps in the official textbook.
+? Dalam 三期制, masa kedua adalah tanggal? ¦ In 三期制, which dates are the second period?
++ 11–20 ¦ 11th–20th
+x 1–15 ¦ 1st–15th
+x 21–31 ¦ 21st–31st
+= Sebulan dibagi tiga: 1–10, 11–20, 21–akhir. ¦ The month has three periods: 1–10, 11–20, and 21–end.
+? Rak kosong mana saja boleh dipakai. Ini sistem? ¦ Goods may go in any empty space. Which system is this?
++ フリーロケーション
+x 固定ロケーション
+x 先入先出
+= Hemat ruang, tapi lokasinya harus selalu dicatat. ¦ It saves space, but the location must always be recorded.
+? Barang apa yang harus dijauhkan karena mengeluarkan bau? ¦ Which goods must be kept apart because they smell?
++ Pupuk dan ban ¦ Fertiliser and tyres
+x Kertas dan pulpen ¦ Paper and pens
+x Piring dan gelas ¦ Plates and glasses
+= Barang seperti ini disebut 発散貨物. ¦ These are called 発散貨物.
+? Stok hanya 8, pesanan 10. Kamu? ¦ There are 8 in stock but the order says 10. What do you do?
++ Lapor ke kantor ¦ Report it to the office
+x Mengubah angka pesanan menjadi 8 ¦ Change the order to 8
+x Mengirim 8 tanpa bilang ¦ Send 8 and say nothing
+= Itu 欠品. Dokumen tidak boleh diubah sendiri. ¦ That is 欠品. You must not change the document yourself.
+? 「デバンニング」 adalah? ¦ What is 「デバンニング」?
++ Membongkar kontainer ¦ Unloading a container
+x Memuat kontainer ¦ Loading a container
+x Mencuci kontainer ¦ Washing a container
+= バンニング memuat, デバンニング membongkar. ¦ バンニング is loading, デバンニング is unloading.
+? Kata hitung untuk palet? ¦ Which counting word is used for pallets?
++ 枚
+x 本
+x 台
+= Palet dihitung sebagai benda datar: 1枚, 2枚. ¦ Pallets count as flat objects: 1枚, 2枚.
+? Pekerja laki-laki berbobot 60 kg. Batas mengangkat sendirian sekitar? ¦ A man weighs 60 kg. About how much may he lift alone?
++ 24 kg
+x 40 kg
+x 60 kg
+= 40% dari 60 kg = 24 kg. ¦ 40% of 60 kg is 24 kg.
+? Pintu kontainer macet. Yang benar? ¦ A container door is stuck. What is right?
++ Jangan dipaksa, hubungi penanggung jawab ¦ Do not force it; contact the person in charge
+x Dibuka paksa dengan forklift ¦ Force it open with a forklift
+x Dipukul dengan palu ¦ Hit it with a hammer
+= Kalau kontainer rusak, gudang yang bertanggung jawab. ¦ If the container is damaged, the warehouse is responsible.
+? Label belah ketupat bergambar tengkorak artinya? ¦ What does a diamond label with a skull mean?
++ Beracun ¦ Toxic
+x Mudah pecah ¦ Fragile
+x Mudah terbakar ¦ Flammable
+= Itu label GHS untuk racun. ¦ It is the GHS label for poison.
+? Mata cutter patah saat membuka kardus. Kamu? ¦ Your cutter blade snaps while opening a box. What do you do?
++ Mencari potongannya sampai ketemu ¦ Search until you find the piece
+x Mengganti pisau lalu lanjut ¦ Change the blade and carry on
+x Menutup kardusnya ¦ Close the box
+= Potongannya bisa masuk ke barang pelanggan. ¦ The piece could end up in a customer's goods.
+? Langkah pertama KYT? ¦ What is the first step of KYT?
++ Mencari bahaya yang tersembunyi ¦ Find the hidden dangers
+x Menentukan janji tim ¦ Agree on the team's promise
+x Menghitung stok ¦ Count the stock
+= Langkahnya: cari bahaya, pilih yang terpenting, pikirkan cara, tetapkan. ¦ The steps: find dangers, pick the main one, think of measures, decide.
+
+@+kaigo
+# Hak pengguna dan larangan ¦ Users' rights and what is forbidden
+*身体拘束/shintai kōsoku: mengikat atau mengurung pengguna. Pada dasarnya dilarang, termasuk memagari ranjang supaya tidak bisa turun. ¦ physically restraining a user. It is forbidden in principle, including fencing in the bed so they cannot get out.
+*虐待/gyakutai: kekerasan fisik, kata-kata kasar, penelantaran, pelecehan, dan mengambil uang. Kalau melihat, wajib lapor. ¦ abuse: physical violence, harsh words, neglect, sexual abuse, and taking money. If you see it, you must report it.
+*QOL/kyū ō eru: kualitas hidup. Tujuannya bukan sekadar hidup, tapi hidup yang memuaskan bagi orang itu. ¦ quality of life. The goal is not only to live, but to live in a way that satisfies the person.
+*ノーマライゼーション/nōmaraizēshon: semua orang, dengan atau tanpa disabilitas, hidup normal di masyarakat yang sama. ¦ normalisation: everyone, with or without a disability, lives an ordinary life in the same community.
+*ADL/ē dī eru: kegiatan dasar seperti makan, berjalan, mandi, dan ke toilet. <b>IADL</b> lebih rumit: belanja, memasak, dan mengatur uang. ¦ basic activities such as eating, walking, bathing, and using the toilet. <b>IADL</b> are more complex: shopping, cooking, and managing money.
+# Mencegah penularan ¦ Preventing infection
+Tiga prinsip: jangan membawa masuk, jangan membawa keluar, dan jangan menyebarkan. ¦ Three rules: do not bring infection in, do not take it out, and do not spread it.
+*標準予防策/hyōjun yobōsaku: darah, cairan tubuh, muntahan, dan kotoran semua orang dianggap bisa menular. Selalu pakai sarung tangan. ¦ standard precautions: treat everyone's blood, body fluids, vomit, and waste as infectious. Always wear gloves.
+Percikan: influenza. Udara: tuberkulosis dan campak. Kontak: norovirus dan O-157. ¦ Droplets: influenza. Airborne: tuberculosis and measles. Contact: norovirus and O-157.
+Sarung tangan diganti untuk setiap orang dan setiap tindakan, lalu cuci tangan. ¦ Change gloves for every person and every task, then wash your hands.
+Bagian tangan yang sering terlewat: ujung jari, sela jari, punggung tangan, pangkal ibu jari, dan pergelangan. ¦ Parts often missed when washing: fingertips, between fingers, back of the hand, base of the thumb, and wrist.
+# Gejala yang harus kamu kenali ¦ Signs you should recognise
+Dehidrasi: bibir dan kulit kering, air seni sedikit, tekanan darah turun, denyut nadi naik. ¦ Dehydration: dry lips and skin, little urine, lower blood pressure, faster pulse.
+*浮腫/fushu (むくみ): bengkak karena cairan. Angkat kaki, amati, dan lapor. ¦ swelling from fluid. Raise the legs, observe, and report.
+Air seni normal sekitar 1.000 sampai 1.500 ml sehari, 4 sampai 6 kali, berwarna kuning muda. ¦ Normal urine is about 1,000 to 1,500 ml a day, 4 to 6 times, pale yellow.
+Kotoran merah, hitam, atau putih tidak normal. Jangan dibuang dulu, tunjukkan ke perawat. ¦ Red, black, or white stool is not normal. Do not flush it; show the nurse.
+Sembelit: serat, cairan, gerak ringan, dan biasakan duduk di toilet setelah makan. ¦ Constipation: fibre, fluids, light exercise, and the habit of sitting on the toilet after meals.
+*廃用症候群/haiyō shōkōgun: tubuh melemah karena terlalu lama berbaring. Ajak bangun dan bergerak sesuai kemampuan. ¦ the body weakens from lying down too long. Help the person get up and move as far as they can.
+# Empat jenis utama demensia ¦ Four main types of dementia
+*アルツハイマー型/arutsuhaimā-gata: mulai pelan dengan lupa kejadian baru, lalu makin berat. ¦ Alzheimer's: starts slowly with forgetting recent events and gets worse.
+*血管性/kekkansei: karena pembuluh darah otak tersumbat atau pecah. Memburuk bertahap seperti tangga. ¦ vascular: caused by blocked or burst blood vessels in the brain. It worsens in steps.
+*レビー小体型/rebī shōtai-gata: melihat benda yang tidak ada, dan gerak kaku seperti Parkinson. ¦ Lewy body: seeing things that are not there, and stiff movement like Parkinson's.
+*前頭側頭型/zentō sokutō-gata: kepribadian berubah dan mengulang perbuatan yang sama. ¦ frontotemporal: changes in personality and repeating the same actions.
+*中核症状/chūkaku shōjō: gejala inti, seperti lupa dan bingung waktu atau tempat. <b>BPSD</b> adalah gejala perilaku, seperti cemas, berkeliaran, dan marah, yang dipengaruhi lingkungan. ¦ core symptoms such as memory loss and confusion about time or place. <b>BPSD</b> are behavioural symptoms such as anxiety, wandering, and anger, which depend on surroundings.
+# Bicara sesuai keadaan pengguna ¦ Talking to suit the person
+Sulit melihat: panggil namanya dulu sebelum menyentuh. Jelaskan letak dengan arah jam, misalnya sup di arah jam 3. ¦ Poor sight: say the person's name before touching. Explain positions like a clock, such as soup at 3 o'clock.
+Sulit mendengar: dari depan, pelan, jelas, dan gerak bibir terlihat. Tidak perlu berteriak. Bisa juga dengan tulisan. ¦ Poor hearing: speak from the front, slowly and clearly, with your lips visible. No need to shout. You can also write.
+*失語症/shitsugoshō: sulit memakai bahasa karena kerusakan otak. Pakai kalimat pendek, gambar, dan pertanyaan ya atau tidak. ¦ aphasia, difficulty with language after brain damage. Use short sentences, pictures, and yes or no questions.
+*申し送り/mōshiokuri: serah terima informasi ke shift berikutnya. Bedakan fakta dan pendapatmu. ¦ handing over information to the next shift. Keep facts separate from your opinion.
+Catatan ditulis segera, memakai fakta: kapan, siapa, di mana, apa, dan berapa. ¦ Write records at once and with facts: when, who, where, what, and how much.
+# Bantuan makan dan mulut ¦ Help with eating and mouth care
+Duduk di sisi pengguna, sejajar mata. Kalau kamu berdiri, dagunya terangkat dan mudah tersedak. ¦ Sit beside the person at eye level. If you stand, their chin lifts and they choke more easily.
+Kalau lumpuh satu sisi, masukkan makanan dari sisi yang sehat. ¦ If one side is paralysed, put food in from the healthy side.
+Tarik sendok lurus mendatar, dan jangan mengajak bicara saat sedang mengunyah. ¦ Pull the spoon out level, and do not talk to the person while they chew.
+Setelah makan: cek sisa di mulut, bersihkan mulut, dan tetap duduk sekitar 30 menit. ¦ After eating: check for food left in the mouth, clean the mouth, and keep them sitting for about 30 minutes.
+Gigi palsu dilepas mulai dari bawah, dan dipasang mulai dari atas. Cuci dengan air biasa dan simpan di dalam air. ¦ Take dentures out starting with the lower set and put them in starting with the upper. Wash in cool water and store them in water.
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://www.mhlw.go.jp/content/12000000/001471475.pdf | Buku teks resmi kaigo (PDF, Inggris) ¦ Official care textbook (PDF, English)
+L https://www.moj.go.jp/isa/content/930005132.pdf | Panduan ujian keterampilan (PDF, Jepang) ¦ Skills exam guidelines (PDF, Japanese)
+L https://www.moj.go.jp/isa/content/930005133.pdf | Panduan ujian bahasa Jepang kaigo (PDF, Jepang) ¦ Care Japanese exam guidelines (PDF, Japanese)
+v 介助|かいじょ|kaijo|bantuan ¦ assistance
+v 尿|にょう|nyō|air seni ¦ urine
+v 便|べん|ben|kotoran, tinja ¦ stool
+v 便秘|べんぴ|benpi|sembelit ¦ constipation
+v 下痢|げり|geri|diare ¦ diarrhoea
+v むくみ|むくみ|mukumi|bengkak ¦ swelling
+v 発熱|はつねつ|hatsunetsu|demam ¦ fever
+v 感染|かんせん|kansen|penularan ¦ infection
+v 寝返り|ねがえり|negaeri|berguling saat berbaring ¦ turning over in bed
+v 手すり|てすり|tesuri|pegangan ¦ handrail
+v おむつ|おむつ|omutsu|popok ¦ nappy, incontinence pad
+v 入れ歯|いれば|ireba|gigi palsu ¦ dentures
+v 飲み込む|のみこむ|nomikomu|menelan ¦ to swallow
+v 痛み|いたみ|itami|rasa sakit ¦ pain
+v 記録|きろく|kiroku|catatan ¦ record
+v 看護師|かんごし|kangoshi|perawat ¦ nurse
+? Memagari ranjang supaya pengguna tidak bisa turun adalah? ¦ Fencing in the bed so a user cannot get out is?
++ Pengekangan yang pada dasarnya dilarang ¦ Restraint, forbidden in principle
+x Perawatan yang baik ¦ Good care
+x Kewajiban di malam hari ¦ Required at night
+= Itu termasuk 身体拘束. ¦ It counts as 身体拘束.
+? Penyakit yang menular lewat udara? ¦ Which disease is airborne?
++ Tuberkulosis ¦ Tuberculosis
+x Norovirus
+x Diabetes
+= Norovirus menular lewat kontak, dan diabetes tidak menular. ¦ Norovirus spreads by contact, and diabetes is not infectious.
+? Melihat benda yang tidak ada dan gerak kaku adalah ciri demensia? ¦ Seeing things that are not there and stiff movement suggest which dementia?
++ レビー小体型
+x アルツハイマー型
+x 血管性
+= Halusinasi dan gejala mirip Parkinson khas Lewy body. ¦ Hallucinations and Parkinson-like signs are typical of Lewy body dementia.
+? Kenapa membantu makan sambil duduk? ¦ Why do you sit while helping someone eat?
++ Supaya dagu pengguna tidak terangkat ¦ So the user's chin does not lift
+x Supaya kamu tidak capek ¦ So you do not get tired
+x Supaya lebih cepat ¦ To be quicker
+= Dagu terangkat membuat makanan mudah masuk ke saluran napas. ¦ A lifted chin lets food slip into the airway.
+? Pengguna sulit mendengar. Cara bicara terbaik? ¦ A user has poor hearing. How should you talk?
++ Dari depan, pelan dan jelas ¦ From the front, slowly and clearly
+x Berteriak dari belakang ¦ Shout from behind
+x Berbisik di telinga ¦ Whisper in their ear
+= Gerak bibir dan ekspresi membantu mereka mengerti. ¦ Lip movement and expression help them understand.
+? Belanja dan mengatur uang termasuk? ¦ Shopping and managing money are?
++ IADL
+x ADL
+x BPSD
+= ADL adalah kegiatan dasar seperti makan dan mandi. ¦ ADL are basic activities such as eating and bathing.
+? Setelah makan, pengguna sebaiknya? ¦ After a meal, the user should?
++ Tetap duduk sekitar 30 menit ¦ Stay sitting for about 30 minutes
+x Langsung berbaring ¦ Lie down at once
+x Langsung mandi ¦ Take a bath at once
+= Mencegah makanan naik dan masuk ke paru-paru. ¦ It stops food coming back up and entering the lungs.
+
+@+makanan
+e Teori ¦ Theory = 30 soal, 100 poin ¦ 30 questions, 100 points
+e Praktik ¦ Practical = 10 soal, 50 poin ¦ 10 questions, 50 points
+e Lulus ¦ Pass mark = 65% gabungan ¦ 65% combined
+e Bahasa ¦ Language = JFT-Basic atau N4 ¦ JFT-Basic or N4
+note Teorinya 25 soal keamanan pangan masing-masing 3 poin dan 5 soal keselamatan kerja masing-masing 5 poin. Pelajaran di bawah meringkas buku teks resmi OTAFF, yang tersedia gratis dalam beberapa bahasa termasuk Indonesia. ¦ The theory has 25 food-safety questions worth 3 points each and 5 work-safety questions worth 5 points each. The lessons below summarise the official OTAFF textbook, which is free in several languages including English.
+# Suhu yang wajib hafal ¦ Temperatures to memorise
+Bakteri tumbuh cepat pada 20 sampai 50°C, paling cepat 30 sampai 40°C. Di bawah 10°C lambat, dan di bawah −15°C berhenti. ¦ Bacteria grow fast from 20 to 50°C, fastest at 30 to 40°C. Below 10°C they slow down, and below −15°C they stop.
+Ikan segar 5°C atau kurang. Daging dan susu 10°C atau kurang. Makanan beku −18°C atau kurang. ¦ Fresh seafood: 5°C or below. Meat and milk: 10°C or below. Frozen food: −18°C or below.
+Setelah dimasak, dinginkan cepat: 20°C dalam 30 menit, atau 10°C dalam 60 menit. ¦ After cooking, chill quickly: to 20°C within 30 minutes or 10°C within 60 minutes.
+*芽胞/gahō: bentuk bakteri yang tahan panas, bisa bertahan di atas 100°C. Membasminya butuh 120°C selama 4 menit. ¦ spores, a form of bacteria that can survive above 100°C. Killing them takes 120°C for 4 minutes.
+Karena itu kari dan sup jangan didiamkan di suhu ruang. Bakteri <b>ウエルシュ菌</b> bisa tumbuh lagi. ¦ That is why curry and stew must not be left at room temperature. The bacteria <b>ウエルシュ菌</b> (Clostridium perfringens) can grow again.
+Kulkas jangan terlalu penuh supaya udara dingin beredar. Freezer sebaiknya terisi 80 sampai 90%. ¦ Do not overfill the fridge, so cold air can move. A freezer works best 80 to 90% full.
+# Alergen ¦ Allergens
+Yang wajib ditulis di label (<b>特定原材料</b>): udang, kepiting, kenari, gandum, soba, telur, susu, kacang tanah, dan sejak April 2026 kacang mete. ¦ Must be on the label (<b>特定原材料</b>): shrimp, crab, walnut, wheat, buckwheat, egg, milk, peanut, and since April 2026 cashew.
+Alergi tidak hilang dengan memasak, dan sedikit saja bisa berbahaya. ¦ Cooking does not remove allergens, and even a trace can be dangerous.
+Setelah mengolah bahan beralergen, mesin dan alat dicuci dulu sebelum produk berikutnya. ¦ After handling an allergen, wash machines and tools before the next product.
+Kerjakan produk tanpa alergen lebih dulu, baru yang mengandung alergen. ¦ Make allergen-free products first, then the ones that contain allergens.
+# Cuci tangan dan pakaian kerja ¦ Handwashing and work clothes
+Bilas, sabuni sekitar 30 detik, bilas sekitar 20 detik, keringkan dengan tisu sekali pakai, lalu alkohol. ¦ Rinse, lather for about 30 seconds, rinse for about 20 seconds, dry with a paper towel, then use alcohol.
+Alkohol pada tangan basah kurang ampuh, jadi keringkan dulu. ¦ Alcohol works poorly on wet hands, so dry them first.
+Rambut masuk semua ke penutup kepala, dan masker menutup hidung sampai dagu. ¦ Tuck all hair into the cap, and cover from nose to chin with the mask.
+Jangan masuk toilet dengan baju kerja. ¦ Do not go to the toilet in your work clothes.
+# Benda asing dan disinfeksi ¦ Foreign objects and disinfection
+Cegah benda asing: tidak membawa pulpen lepas, staples, atau perhiasan ke dalam, dan hitung mata pisau. ¦ Keep foreign objects out: no loose pens, staples, or jewellery inside, and count the blades.
+Larutan klorin 200 ppm rendam 5 menit, atau 100 ppm rendam 10 menit. ¦ Chlorine solution: soak for 5 minutes at 200 ppm, or 10 minutes at 100 ppm.
+Cuci dulu, baru disinfeksi. Klorin tidak ampuh di permukaan yang masih kotor. ¦ Wash first, then disinfect. Chlorine does not work well on dirty surfaces.
+*アニサキス/anisakisu: cacing pada ikan seperti makerel. Mati pada 70°C, atau dibekukan −20°C selama 24 jam. ¦ a worm in fish such as mackerel. It dies at 70°C, or when frozen at −20°C for 24 hours.
+# Menghitung rencana kerja ¦ Work planning sums
+Soal rencana umumnya hitungan sederhana. Contoh: 600 bento, 4 orang, masing-masing 50 per jam: 600 ÷ (4 × 50) = <b>3 jam</b>. ¦ Planning questions are usually simple sums. Example: 600 bento, 4 people making 50 each per hour: 600 ÷ (4 × 50) = <b>3 hours</b>.
+Bahan: 300 porsi × 120 g = 36.000 g = <b>36 kg</b>. ¦ Ingredients: 300 portions × 120 g = 36,000 g = <b>36 kg</b>.
+Hitung mundur waktu mulai dari jam kirim, dan masukkan waktu bersih-bersih. ¦ Work back from the delivery time to find the start time, and include cleaning.
+# Kecelakaan di pabrik makanan ¦ Accidents in food factories
+Yang terbanyak pada 2022: terpeleset atau tersandung sekitar 31%, terjepit sekitar 19%, dan teriris sekitar 11%. ¦ Most common in 2022: slips and trips about 31%, getting caught in machines about 19%, and cuts about 11%.
+Jangan berlari, dan segera keringkan tumpahan air dan minyak. ¦ Do not run, and dry spilled water and oil at once.
+Pisau diletakkan di tempatnya, bukan di dalam bak cuci atau di bawah kain. ¦ Put knives in their place, not in the sink or under a cloth.
+Luka bakar: dinginkan dengan air mengalir, lalu lapor walaupun kecil. ¦ Burns: cool under running water, then report it even if it is small.
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://otaff.or.jp/tokutei/insyoku-1/materials/ | Buku teks resmi OTAFF (ada bahasa Indonesia) ¦ Official OTAFF textbooks (in several languages)
+L https://www.moj.go.jp/isa/content/001464642.pdf | Panduan ujian resmi (PDF, Jepang) ¦ Official exam guidelines (PDF, Japanese)
+v 細菌|さいきん|saikin|bakteri ¦ bacteria
+v 温度管理|おんどかんり|ondo kanri|pengendalian suhu ¦ temperature control
+v 冷却|れいきゃく|reikyaku|pendinginan ¦ cooling
+v 洗浄|せんじょう|senjō|pencucian ¦ washing
+v 記録|きろく|kiroku|catatan ¦ record
+v 卵|たまご|tamago|telur ¦ egg
+v 小麦|こむぎ|komugi|gandum ¦ wheat
+v 落花生|らっかせい|rakkasei|kacang tanah ¦ peanut
+v 髪の毛|かみのけ|kaminoke|rambut ¦ hair
+v 作業着|さぎょうぎ|sagyōgi|baju kerja ¦ work clothes
+v 工程|こうてい|kōtei|tahap proses ¦ process step
+v 腐る|くさる|kusaru|busuk ¦ to rot
+? Bakteri paling cepat tumbuh pada suhu? ¦ At what temperature do bacteria grow fastest?
++ 30 sampai 40°C ¦ 30 to 40°C
+x 0 sampai 5°C ¦ 0 to 5°C
+x 70 sampai 80°C ¦ 70 to 80°C
+= Sekitar suhu badan manusia. ¦ About the temperature of the human body.
+? Alergen yang wajib ditulis sejak April 2026? ¦ Which allergen must be labelled since April 2026?
++ Kacang mete ¦ Cashew
+x Beras ¦ Rice
+x Wortel ¦ Carrot
+= カシューナッツ masuk daftar wajib pada April 2026. ¦ カシューナッツ joined the required list in April 2026.
+? 480 bento, 4 orang, 40 per jam per orang. Butuh berapa jam? ¦ 480 bento, 4 people, 40 an hour each. How many hours?
++ 3 jam ¦ 3 hours
+x 4 jam ¦ 4 hours
+x 12 jam ¦ 12 hours
+= 480 ÷ (4 × 40) = 3.
+? Kari sisa sebaiknya? ¦ What should you do with leftover curry?
++ Didinginkan cepat lalu masuk kulkas ¦ Cool it quickly and refrigerate it
+x Didiamkan di panci semalaman ¦ Leave it in the pot overnight
+x Ditutup rapat di suhu ruang ¦ Cover it tightly at room temperature
+= Spora yang tahan panas bisa tumbuh lagi saat dingin perlahan. ¦ Heat-resistant spores can grow again during slow cooling.
+? Alat masih kotor. Yang benar? ¦ A tool is still dirty. What is right?
++ Cuci dulu, baru disinfeksi ¦ Wash first, then disinfect
+x Langsung disinfeksi ¦ Disinfect straight away
+x Lap saja ¦ Just wipe it
+= Kotoran membuat disinfektan tidak bekerja. ¦ Dirt stops the disinfectant working.
+? 250 porsi, 80 g daging per porsi. Total daging? ¦ 250 portions with 80 g of meat each. How much meat in total?
++ 20 kg
+x 2 kg
+x 200 kg
+= 250 × 80 = 20.000 g = 20 kg. ¦ 250 × 80 = 20,000 g = 20 kg.
+
+@+pertanian
+e Soal ¦ Questions = Sekitar 70 ¦ About 70
+e Waktu ¦ Time = 60 menit ¦ 60 minutes
+e Pilihan ¦ Options = Tanaman atau ternak ¦ Crops or livestock
+e Batas lulus ¦ Pass mark = Ditentukan penyelenggara ¦ Set by the organiser
+note Pilih salah satu: budidaya tanaman umum (耕種農業全般) atau peternakan umum (畜産農業全般). Ujiannya terdiri dari teori, praktik dengan gambar atau foto, dan mendengarkan perintah kerja dalam bahasa Jepang. ¦ Choose one: general crop farming (耕種農業全般) or general livestock farming (畜産農業全般). The exam has theory, a practical part with pictures or photos, and listening to work instructions in Japanese.
+# Mengamati tanaman ¦ Reading your crops
+Daun bawah menguning: sering karena kurang nitrogen. ¦ Lower leaves turning yellow: often a lack of nitrogen.
+Ujung tomat busuk hitam (<b>尻腐れ</b>): kurang kalsium, sering karena tanah terlalu kering. ¦ Black rot at the end of a tomato (<b>尻腐れ</b>): a lack of calcium, often because the soil is too dry.
+Batang panjang dan lemah (<b>徒長</b>): cahaya kurang, atau air dan suhu berlebihan. ¦ Long, weak stems (<b>徒長</b>): too little light, or too much water and heat.
+Bercak putih seperti tepung di daun: <b>うどんこ病</b>, penyakit jamur. ¦ White, flour-like spots on leaves: <b>うどんこ病</b> (powdery mildew), a fungal disease.
+Layu siang tapi segar lagi pagi hari: cek akar dan penyakit tanah. ¦ Wilting by day and fresh in the morning: check the roots and for soil disease.
+# Hama, gulma, dan pencegahan ¦ Pests, weeds, and prevention
+*アブラムシ/aburamushi: kutu daun, mengisap cairan tanaman dan menularkan virus. ¦ aphids, which suck sap and spread viruses.
+*ハダニ/hadani: tungau, muncul saat panas dan kering di balik daun. ¦ spider mites, found under leaves in hot, dry weather.
+*防虫ネット/bōchū netto: jaring penahan serangga, mencegah tanpa pestisida. ¦ insect netting, which protects without pesticide.
+Jangan memakai pestisida yang sama terus-menerus, karena hama menjadi kebal. ¦ Do not keep using the same pesticide, because pests become resistant.
+Tanaman sakit dicabut dan dibawa keluar ladang, jangan ditinggal. ¦ Pull up diseased plants and take them out of the field.
+# Padi dan rumah tanam ¦ Rice and greenhouses
+Urutan padi: siapkan bibit, bajak dan ratakan sawah (<b>代かき</b>), tanam (<b>田植え</b>), atur air, keringkan sementara (<b>中干し</b>), lalu panen (<b>稲刈り</b>). ¦ Rice: raise seedlings, puddle the paddy (<b>代かき</b>), transplant (<b>田植え</b>), manage the water, dry the field for a while (<b>中干し</b>), then harvest (<b>稲刈り</b>).
+中干し menguatkan akar dan mencegah anakan terlalu banyak. ¦ 中干し strengthens the roots and stops too many side shoots.
+Rumah tanam: buka ventilasi saat siang panas, dan tutup sebelum malam dingin. ¦ Greenhouse: open the vents when it is hot by day, and close them before a cold night.
+Kelembapan tinggi menimbulkan penyakit jamur. ¦ High humidity causes fungal disease.
+# Panen dan pengiriman ¦ Harvest and shipping
+Sayuran daun dipanen pagi saat masih sejuk, lalu didinginkan cepat (<b>予冷</b>). ¦ Harvest leafy vegetables in the cool morning, then chill them quickly (<b>予冷</b>).
+Pilah menurut ukuran (S, M, L) dan mutu, lalu buang yang rusak. ¦ Sort by size (S, M, L) and quality, and remove damaged ones.
+Pegang buah dengan lembut; memar kecil cepat busuk. ¦ Handle fruit gently; small bruises rot quickly.
+Asal, jenis, dan berat ditulis di kemasan. ¦ Write the origin, type, and weight on the package.
+# Merawat ternak ¦ Caring for livestock
+Amati setiap hari: nafsu makan, kotoran, cara berjalan, napas, dan mata. Kalau tidak mau makan, lapor. ¦ Check every day: appetite, droppings, walking, breathing, and eyes. Report any animal that will not eat.
+*初乳/shonyū: susu pertama setelah melahirkan, mengandung kekebalan. Diberikan ke anak sapi secepatnya. ¦ colostrum, the first milk after birth, which carries immunity. Give it to the calf as soon as possible.
+Memerah susu: bersihkan puting, buang perahan pertama untuk diperiksa, pasang alat, lalu celupkan disinfektan. ¦ Milking: clean the teats, check the first squirts, fit the machine, then dip in disinfectant.
+*乳房炎/nyūbōen: radang ambing. Tandanya gumpalan di susu dan ambing yang panas. Susunya tidak boleh dikirim. ¦ mastitis, an inflamed udder. Signs are lumps in the milk and a hot udder. The milk must not be shipped.
+Penyakit seperti flu burung dan demam babi klasik harus dilaporkan segera. Jangan membawa produk daging dari luar negeri. ¦ Diseases such as bird flu and classical swine fever must be reported at once. Do not bring meat products from abroad.
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://www.moj.go.jp/isa/content/930005135.pdf | Panduan ujian resmi (PDF, Jepang) ¦ Official exam guidelines (PDF, Japanese)
+L https://www.moj.go.jp/isa/applications/ssw/nyuukokukanri01_00135.html | Daftar semua ujian SSW di situs Imigrasi (Jepang) ¦ List of all SSW exams on the Immigration site (Japanese)
+v 稲|いね|ine|padi ¦ rice plant
+v 野菜|やさい|yasai|sayuran ¦ vegetables
+v 果物|くだもの|kudamono|buah ¦ fruit
+v 根|ね|ne|akar ¦ root
+v 葉|は|ha|daun ¦ leaf
+v 茎|くき|kuki|batang ¦ stem
+v 花|はな|hana|bunga ¦ flower
+v 耕す|たがやす|tagayasu|membajak, mengolah tanah ¦ to till
+v 草取り|くさとり|kusatori|mencabut rumput ¦ weeding
+v 出荷|しゅっか|shukka|pengiriman ¦ shipping
+v 牛舎|ぎゅうしゃ|gyūsha|kandang sapi ¦ cowshed
+v 子牛|こうし|koushi|anak sapi ¦ calf
+? Bagian bawah tomat busuk hitam. Penyebab umumnya? ¦ The bottom of a tomato turns black. What is the usual cause?
++ Kurang kalsium ¦ Lack of calcium
+x Terlalu banyak cahaya ¦ Too much light
+x Benih terlalu tua ¦ Old seed
+= Disebut 尻腐れ, sering muncul saat tanah kering. ¦ It is called 尻腐れ and is common in dry soil.
+? Kenapa pestisida perlu diganti-ganti jenisnya? ¦ Why do you change the type of pesticide?
++ Supaya hama tidak kebal ¦ So pests do not become resistant
+x Supaya lebih wangi ¦ So it smells better
+x Supaya daun lebih besar ¦ So leaves grow larger
+= Hama yang selamat berkembang biak dan makin tahan. ¦ Survivors breed and become harder to kill.
+? Tujuan 中干し pada padi? ¦ What is 中干し for in rice growing?
++ Menguatkan akar ¦ To strengthen the roots
+x Membunuh padi tua ¦ To kill old rice
+x Menghemat pupuk ¦ To save fertiliser
+= Sawah dikeringkan sementara supaya akar mendapat udara. ¦ The paddy is dried for a while so the roots get air.
+? Sapi tidak mau makan pagi ini. Kamu? ¦ A cow will not eat this morning. What do you do?
++ Lapor ke atasan ¦ Report it to your supervisor
+x Menunggu seminggu ¦ Wait a week
+x Memberi obat sendiri ¦ Give it medicine yourself
+= Hilang nafsu makan adalah tanda sakit yang paling awal. ¦ Losing appetite is the earliest sign of illness.
+? Susu pertama setelah sapi melahirkan disebut? ¦ What is a cow's first milk after birth called?
++ 初乳
+x 予冷
+x 元肥
+= Mengandung kekebalan untuk anak sapi. ¦ It carries immunity for the calf.
+? Bercak putih seperti tepung pada daun adalah? ¦ White, flour-like spots on leaves are?
++ Penyakit jamur ¦ A fungal disease
+x Sisa pupuk ¦ Leftover fertiliser
+x Tanda panen ¦ A sign it is ready to harvest
+= うどんこ病 disebabkan jamur. ¦ うどんこ病 is caused by a fungus.
+
+@+kebersihan
+e Teori ¦ Theory = 20 soal, 20 menit ¦ 20 questions, 20 minutes
+e Praktik ¦ Practical = 30 soal, 30 menit ¦ 30 questions, 30 minutes
+e Lulus ¦ Pass mark = 60% per bagian ¦ 60% in each part
+e Bahasa ¦ Language = JFT-Basic atau N4 ¦ JFT-Basic or N4
+note Teori dan praktik harus lulus dua-duanya. Lingkup resminya: persiapan kerja, alat, bahan, mesin, bagian dan tempat yang dibersihkan, sampah, dan perawatan alat. ¦ You must pass both theory and practical. The official scope covers preparation, tools, supplies, machines, the parts and places you clean, waste, and equipment care.
+# Alat yang disebut di lingkup ujian ¦ Tools named in the exam scope
+*モップ/moppu: pel, ada yang kering, basah, dan datar (フラット). ¦ mops: dry, wet, and flat (フラット).
+*スクイジー/sukuijī: karet penarik air untuk kaca. Ada juga yang untuk lantai. ¦ a squeegee for glass. There is also a floor type.
+*シャンパー/shanpā: alat pembasah kaca, dipakai sebelum squeegee. ¦ a window washer, used before the squeegee.
+*スクレーパー/sukurēpā: pengikis untuk permen karet dan stiker. ¦ a scraper for chewing gum and stickers.
+*文化ちり取り/bunka chiritori: pengki bertangkai panjang yang bisa menutup. ¦ a long-handled dustpan that closes.
+*プランジャー/puranjā: alat sedot untuk toilet mampet. ¦ a plunger for blocked toilets.
+# Mesin pembersih ¦ Cleaning machines
+*ポリッシャー/porisshā: mesin poles lantai dengan sikat berputar. Pegangan dinaikkan geser ke kanan, diturunkan geser ke kiri. ¦ a floor polisher with a rotating brush. Raise the handle and it moves right; lower it and it moves left.
+*自動床洗浄機/jidō yuka senjōki: menggosok dan menyedot air kotor sekaligus, untuk lantai luas. ¦ scrubs and sucks up dirty water at once, for large floors.
+*吸水バキューム/kyūsui bakyūmu: penyedot air. Penyedot debu biasa tidak boleh menyedot air. ¦ a wet vacuum. Never use an ordinary vacuum on water.
+*エクストラクター/ekusutorakutā: mesin cuci karpet; menyemprot lalu menyedot kembali. ¦ a carpet extractor that sprays and sucks back.
+*高圧洗浄機/kōatsu senjōki: semprotan bertekanan untuk area luar. Jangan diarahkan ke orang. ¦ a pressure washer for outdoor areas. Never point it at people.
+# Jenis lantai ¦ Types of floor
+*弾性床/dansei yuka: lantai lentur seperti PVC. Dilapisi wax, dan tidak tahan terlalu banyak air. ¦ resilient floors such as PVC. They are waxed and do not like too much water.
+*硬性床/kōsei yuka: lantai keras seperti marmer, granit, dan keramik. Marmer rusak oleh asam. ¦ hard floors such as marble, granite, and tile. Acid damages marble.
+*繊維床/sen'i yuka: karpet. Sedot debu setiap hari, dan bersihkan noda secepatnya dengan menepuk, bukan menggosok. ¦ carpet. Vacuum daily, and treat stains quickly by dabbing, not rubbing.
+*木質床/mokushitsu yuka: lantai kayu. Pakai kain yang diperas kuat, karena air membuatnya rusak. ¦ wooden floors. Use a well-wrung cloth, because water damages wood.
+# Pembersihan harian dan berkala ¦ Daily and periodic cleaning
+*日常清掃/nichijō seisō: setiap hari: menyapu, mengepel, sampah, dan toilet. ¦ daily work: sweeping, mopping, rubbish, and toilets.
+*定期清掃/teiki seisō: berkala, misalnya sebulan sekali: mencuci lantai dan melapisi wax. ¦ periodic work, for example monthly: washing and waxing floors.
+Urutan wax: pindahkan perabot, sapu, cuci dengan mesin, sedot air kotor, bilas, keringkan, oles wax tipis, keringkan, kembalikan perabot. ¦ Waxing: move furniture, sweep, machine-wash, suck up dirty water, rinse, dry, apply a thin coat of wax, dry, put furniture back.
+Foto atau catat letak perabot sebelum dipindah, supaya kembali persis. ¦ Photograph or note where furniture was, so you can put it back exactly.
+# Kamar hotel dan rumah sakit ¦ Hotel and hospital rooms
+Lingkup ujian termasuk merapikan tempat tidur dan mengganti perlengkapan tamu (アメニティ). ¦ The exam scope includes making beds and replacing guest amenities (アメニティ).
+Seprai dipasang kencang tanpa kerutan, dan sudutnya dilipat rapi. ¦ Sheets go on tight without creases, with neatly folded corners.
+Rumah sakit: bersihkan dari area bersih ke area kotor, dan ganti kain untuk setiap kamar. ¦ Hospitals: work from clean areas to dirty ones, and change the cloth for each room.
+Permukaan yang sering disentuh, seperti gagang pintu dan sakelar, dilap dengan disinfektan. ¦ Wipe surfaces people touch often, such as door handles and switches, with disinfectant.
+# Mengencerkan dan merawat alat ¦ Diluting and equipment care
+Untuk 10 L larutan 50 kali: 10.000 ÷ 50 = <b>200 ml</b> deterjen, sisanya air. ¦ For 10 L at 50 times dilution: 10,000 ÷ 50 = <b>200 ml</b> of detergent, and the rest water.
+Isi air dulu, baru deterjen, supaya tidak banyak busa dan tidak memercik. ¦ Water first, then detergent, to avoid foam and splashes.
+Pel dan kain dicuci, diperas, dan dikeringkan setelah dipakai, supaya tidak bau dan berjamur. ¦ Wash, wring, and dry mops and cloths after use, so they do not smell or go mouldy.
+Cek kabel dan steker mesin sebelum dipakai. Pakai alat pemutus arus bocor (漏電遮断器) di tempat basah. ¦ Check cables and plugs before use. In wet places use an earth-leakage breaker (漏電遮断器).
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://www.moj.go.jp/isa/content/001430867.pdf | Panduan ujian resmi (PDF, Jepang) ¦ Official exam guidelines (PDF, Japanese)
+L https://www.moj.go.jp/isa/applications/ssw/nyuukokukanri01_00135.html | Daftar semua ujian SSW di situs Imigrasi (Jepang) ¦ List of all SSW exams on the Immigration site (Japanese)
+v 便器|べんき|benki|kloset ¦ toilet bowl
+v 洗面台|せんめんだい|senmendai|wastafel ¦ washbasin
+v 階段|かいだん|kaidan|tangga ¦ stairs
+v 天井|てんじょう|tenjō|langit-langit ¦ ceiling
+v 壁|かべ|kabe|dinding ¦ wall
+v 換気扇|かんきせん|kankisen|kipas ventilasi ¦ extractor fan
+v 照明|しょうめい|shōmei|lampu ¦ lighting
+v 廃棄物|はいきぶつ|haikibutsu|limbah ¦ waste
+v 希釈|きしゃく|kishaku|pengenceran ¦ dilution
+v 補充|ほじゅう|hojū|isi ulang ¦ refilling
+v 拭く|ふく|fuku|mengelap ¦ to wipe
+v 掃く|はく|haku|menyapu ¦ to sweep
+v 磨く|みがく|migaku|menggosok sampai bersih ¦ to polish, scrub
+? Deterjen 100 kali untuk 5 L larutan. Deterjennya? ¦ You need 5 L at 100 times dilution. How much detergent?
++ 50 ml
+x 5 ml
+x 500 ml
+= 5.000 ÷ 100 = 50 ml. ¦ 5,000 ÷ 100 = 50 ml.
+? Air tumpah di lantai. Alat yang tepat? ¦ Water is spilled on the floor. Which machine is right?
++ 吸水バキューム
+x Penyedot debu biasa ¦ An ordinary vacuum
+x ポリッシャー
+= Penyedot debu biasa bisa korslet kalau menyedot air. ¦ An ordinary vacuum can short-circuit if it sucks up water.
+? Noda kopi di karpet. Cara yang benar? ¦ Coffee is spilled on a carpet. What is right?
++ Ditepuk dengan kain ¦ Dab it with a cloth
+x Digosok keras ¦ Rub it hard
+x Disiram pemutih ¦ Pour bleach on it
+= Menggosok membuat noda melebar dan seratnya rusak. ¦ Rubbing spreads the stain and damages the fibres.
+? Mengoles wax yang benar? ¦ What is the right way to apply wax?
++ Tipis dan kering dulu sebelum lapis berikutnya ¦ Thin, and dry before the next coat
+x Tebal sekali jadi ¦ One thick coat
+x Saat lantai masih basah ¦ While the floor is still wet
+= Lapisan tebal tidak kering rata dan mudah mengelupas. ¦ A thick coat dries unevenly and peels.
+? Permen karet menempel di lantai. Alatnya? ¦ Chewing gum is stuck to the floor. Which tool?
++ スクレーパー
+x シャンパー
+x プランジャー
+= Dikikis pelan supaya lantai tidak tergores. ¦ Scrape gently so you do not scratch the floor.
+
+@+restoran
+e Teori ¦ Theory = 30 soal, 100 poin ¦ 30 questions, 100 points
+e Praktik ¦ Practical = 15 soal, 100 poin ¦ 15 questions, 100 points
+e Lulus ¦ Pass mark = 65% gabungan ¦ 65% combined
+e Isi ujian ¦ Content = Higiene, masak, layanan ¦ Hygiene, cooking, service
+note Teorinya 10 soal higiene masing-masing 4 poin, 10 soal memasak masing-masing 3 poin, dan 10 soal layanan masing-masing 3 poin. Buku teks resminya tersedia di situs OTAFF. ¦ The theory has 10 hygiene questions worth 4 points each, 10 cooking questions worth 3 points each, and 10 service questions worth 3 points each. The official textbooks are on the OTAFF site.
+# Alur melayani tamu ¦ Serving guests step by step
+Sambut, tanya jumlah orang, antar ke meja, beri air atau teh serta menu, catat dan ulangi pesanan, antar makanan, bereskan, lalu terima pembayaran. ¦ Greet, ask how many, seat them, bring water or tea and the menu, take and repeat the order, serve, clear, then take payment.
+Antar makanan sambil menyebut namanya: <b>お待たせしました。〜でございます</b>. ¦ Say the dish as you serve it: <b>お待たせしました。〜でございます</b>.
+Piring panas: ingatkan dengan <b>お熱いのでお気をつけください</b>. ¦ Hot plates: warn them with <b>お熱いのでお気をつけください</b>.
+Sebelum mengangkat piring: <b>お下げしてもよろしいですか</b> (boleh saya angkat?). ¦ Before clearing: <b>お下げしてもよろしいですか</b> (may I take this?).
+Uang: sebut jumlah yang diterima dan kembaliannya, misalnya “<b>一万円お預かりします</b>”. ¦ Cash: say the amount received and the change, for example “<b>一万円お預かりします</b>”.
+# Tamu yang butuh perhatian ¦ Guests who need extra care
+Kursi roda: siapkan jalan dan geser kursi. Tanya dulu sebelum membantu mendorong. ¦ Wheelchair users: clear the way and move a chair. Ask before you push.
+Anak kecil: tawarkan kursi anak dan peralatan makan plastik, dan jauhkan yang panas. ¦ Small children: offer a child seat and plastic cutlery, and keep hot things away.
+Muslim: selain babi, alkohol dalam mirin dan sake masak juga perlu dijelaskan. ¦ Muslim guests: besides pork, explain the alcohol in mirin and cooking sake too.
+Tamu di bawah 20 tahun dan yang mengemudi tidak boleh diberi alkohol. ¦ Do not serve alcohol to anyone under 20 or anyone who is driving.
+# Menyiapkan bahan ¦ Preparing ingredients
+Sayuran dicuci dengan air mengalir. Yang dimakan mentah juga didisinfeksi sesuai aturan toko. ¦ Wash vegetables under running water. Those eaten raw are also disinfected under the shop's rules.
+Daging mentah tidak dicuci di bak cuci, karena percikannya menyebarkan bakteri. ¦ Do not wash raw meat in the sink, because splashes spread bacteria.
+Kentang: buang tunas dan bagian hijau, karena mengandung racun solanin. ¦ Potatoes: cut out sprouts and green parts, which contain the poison solanine.
+Tulis tanggal buka dan batas pakai pada wadah. ¦ Write the opening date and use-by date on containers.
+# Memasak dan menyimpan dengan aman ¦ Cooking and holding safely
+Daging cincang seperti hamburg harus matang sampai tengah: 75°C selama 1 menit. ¦ Minced meat such as hamburg steak must be cooked through: 75°C for 1 minute.
+Makanan panas ditahan di atas 65°C, dan makanan dingin di bawah 10°C. ¦ Hold hot food above 65°C and cold food below 10°C.
+Minyak goreng yang gelap, berbusa, atau berasap pada suhu rendah harus diganti. ¦ Change frying oil that is dark, foamy, or smoking at a low temperature.
+Bahan basah dikeringkan dulu sebelum digoreng, supaya minyak tidak memercik. ¦ Dry wet ingredients before frying so the oil does not spit.
+# Membersihkan toko ¦ Cleaning the shop
+Talenan dan pisau: cuci dengan deterjen, bilas, disinfeksi, lalu keringkan. ¦ Boards and knives: wash with detergent, rinse, disinfect, then dry.
+Kain lap meja dan kain dapur dipisah. ¦ Keep table cloths and kitchen cloths apart.
+Saringan lemak (<b>グリストラップ</b>) dibersihkan rutin, supaya saluran tidak mampet dan bau. ¦ Clean the grease trap (<b>グリストラップ</b>) regularly so the drain does not block or smell.
+Sampah dibuang setiap hari dan ditutup rapat, supaya tikus dan kecoak tidak datang. ¦ Take out rubbish every day and keep it covered, so rats and cockroaches stay away.
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://otaff.or.jp/tokutei/gaisyoku-1/materials/ | Buku teks resmi OTAFF (Jepang dan bahasa lain) ¦ Official OTAFF textbooks (Japanese and other languages)
+L https://www.moj.go.jp/isa/content/001464644.pdf | Panduan ujian resmi (PDF, Jepang) ¦ Official exam guidelines (PDF, Japanese)
+v 席|せき|seki|tempat duduk ¦ seat
+v 水|みず|mizu|air ¦ water
+v お皿|おさら|osara|piring ¦ plate
+v 箸|はし|hashi|sumpit ¦ chopsticks
+v 飲み物|のみもの|nomimono|minuman ¦ drink
+v 持ち帰り|もちかえり|mochikaeri|dibawa pulang ¦ takeaway
+v おすすめ|おすすめ|osusume|rekomendasi ¦ recommendation
+v 辛い|からい|karai|pedas ¦ spicy
+v 冷蔵庫|れいぞうこ|reizōko|kulkas ¦ fridge
+v 油|あぶら|abura|minyak ¦ oil
+v 仕込み|しこみ|shikomi|persiapan bahan ¦ prep work
+v 盛り付け|もりつけ|moritsuke|penataan makanan ¦ plating
+v お釣り|おつり|otsuri|uang kembalian ¦ change
+? Kentang bertunas. Yang benar? ¦ The potatoes have sprouted. What is right?
++ Buang tunas dan bagian hijaunya ¦ Cut out the sprouts and green parts
+x Dimasak bersama tunasnya ¦ Cook them with the sprouts
+x Dicuci saja ¦ Just wash them
+= Tunas mengandung solanin yang beracun. ¦ Sprouts contain poisonous solanine.
+? Kenapa daging mentah tidak dicuci di bak cuci? ¦ Why should raw meat not be washed in the sink?
++ Percikannya menyebarkan bakteri ¦ Splashes spread bacteria
+x Dagingnya menjadi keras ¦ The meat gets tough
+x Airnya menjadi mahal ¦ The water costs more
+= Bakteri mati oleh pemanasan, bukan oleh bilasan. ¦ Heat kills bacteria; rinsing does not.
+? Tamu yang datang dengan mobil memesan bir. Kamu? ¦ A guest who came by car orders beer. What do you do?
++ Menolak dengan sopan dan menawarkan minuman lain ¦ Politely refuse and offer another drink
+x Memberikan satu gelas saja ¦ Serve just one glass
+x Memberikan kalau ia memaksa ¦ Serve it if they insist
+= Memberi alkohol kepada pengemudi juga melanggar hukum. ¦ Serving alcohol to a driver is also against the law.
+? Makanan panas ditahan pada suhu? ¦ At what temperature is hot food held?
++ Di atas 65°C ¦ Above 65°C
+x Sekitar 40°C ¦ About 40°C
+x Suhu ruang ¦ Room temperature
+= Suhu 20 sampai 50°C paling disukai bakteri. ¦ Bacteria like 20 to 50°C best.
+? Mau mengangkat piring dari meja. Ucapannya? ¦ You want to clear a plate. What do you say?
++ お下げしてもよろしいですか
+x いらっしゃいませ
+x 何名様ですか
+= Minta izin dulu, karena tamu mungkin belum selesai. ¦ Ask first, because the guest may not be finished.

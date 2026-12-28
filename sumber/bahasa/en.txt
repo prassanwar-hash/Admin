@@ -1016,3 +1016,5 @@
 1094|Choose your language
 1095|Sign up or sign in with Google
 1096|Your account has not been deleted.
+2660|On this page
+2661|Some of the new lessons on this page are still in English. Translations will follow.

@@ -1,0 +1,697 @@
+@konstruksi #f2b632 #0c2a3e
+n Konstruksi ¦ Construction
+j 建設
+d Alat, bagian bangunan, urutan pekerjaan, dan keselamatan di lapangan. ¦ Tools, parts of a building, the order of work, and site safety.
+e Teori ¦ Theory = 30 soal, 60 menit ¦ 30 questions, 60 minutes
+e Praktik ¦ Practical = 20 soal, 40 menit ¦ 20 questions, 40 minutes
+e Lulus ¦ Pass mark = 65% per bagian ¦ 65% in each part
+e Pilihan ¦ Options = Sipil, gedung, instalasi ¦ Civil, building, lifelines
+note Pilih satu dari tiga kelompok: teknik sipil (土木), gedung (建築), atau instalasi dan utilitas (ライフライン・設備). Pelajaran di bawah meringkas buku teks resmi JAC, yang juga tersedia gratis dalam bahasa Indonesia. ¦ Choose one of three groups: civil engineering (土木), building (建築), or lifelines and equipment (ライフライン・設備). The lessons below summarise the official JAC textbook, which is also free to download in English.
+# Tiga kelompok pekerjaan ¦ The three groups of work
+*土木/doboku: jalan, jembatan, terowongan, bendungan, dan sungai. ¦ roads, bridges, tunnels, dams, and rivers.
+*建築/kenchiku: membangun rumah dan gedung, dari rangka sampai pekerjaan akhir. ¦ houses and buildings, from the frame to the finishing work.
+*ライフライン・設備/raifurain setsubi: listrik, air, gas, telepon, dan pendingin ruangan. ¦ electricity, water, gas, telecoms, and air conditioning.
+*元請/motouke: kontraktor utama. <b>下請</b> (shitauke) adalah subkontraktor yang bekerja di bawahnya. ¦ the main contractor. <b>下請</b> (shitauke) is a subcontractor working under it.
+*職長/shokuchō: mandor regumu. Semua masalah dilaporkan ke orang ini dulu. ¦ your crew's foreman. Report every problem to this person first.
+# Bagian bangunan dan urutan kerja ¦ Parts of a building and the order of work
+*基礎/kiso: fondasi, bagian yang menyalurkan beban bangunan ke tanah. ¦ the foundation, which passes the building's load to the ground.
+*柱/hashira: kolom tegak. <b>梁</b> (hari) adalah balok mendatar yang menghubungkan kolom. ¦ a vertical column. <b>梁</b> (hari) is a horizontal beam that joins the columns.
+*鉄筋コンクリート/tekkin konkurīto: beton bertulang (RC). Beton kuat ditekan, baja tulangan kuat ditarik, jadi keduanya saling menutupi. ¦ reinforced concrete (RC). Concrete is strong in compression and steel bars are strong in tension, so they make up for each other.
+Urutan umum beton: pasang tulangan (鉄筋), pasang bekisting (型枠), cor beton (打設), rawat (養生), lalu lepas bekisting. ¦ Usual order for concrete: place the bars (鉄筋), set the formwork (型枠), pour (打設), cure (養生), then strip the formwork.
+*養生/yōjō: menjaga beton tetap lembap dan suhunya sesuai sampai cukup kuat. Kata yang sama juga dipakai untuk menutupi barang supaya tidak rusak atau kotor. ¦ keeping concrete moist and at a suitable temperature until it is strong enough. The same word also means covering things to protect them from damage or dirt.
+Sambungan cor: kalau suhu luar di bawah 25°C, lapisan berikutnya dituang dalam 150 menit. Kalau 25°C atau lebih, dalam 120 menit. ¦ Pouring one layer on another: within 150 minutes if the outside temperature is below 25°C, and within 120 minutes at 25°C or above.
+# Alat ukur dan alat tangan ¦ Measuring and hand tools
+*水平器/suiheiki: waterpas, untuk memastikan mendatar atau tegak. ¦ a spirit level, used to check that something is level or upright.
+*下げ振り/sagefuri: bandul, untuk memeriksa garis tegak lurus. ¦ a plumb bob, used to check a vertical line.
+*墨出し/sumidashi: menandai garis dan ukuran di lokasi sebelum mulai mengerjakan. ¦ marking lines and dimensions on site before the work starts.
+*巻尺/makijaku: meteran gulung. <b>スパナ</b> (supana) adalah kunci pas untuk mur dan baut. ¦ a tape measure. A <b>スパナ</b> (supana) is a spanner for nuts and bolts.
+*グラインダー/guraindā: gerinda. Pakai kacamata pelindung, dan jangan melepas pelindung batunya. ¦ a grinder. Wear eye protection and never remove the wheel guard.
+# Bekerja di ketinggian ¦ Working at height
+Jatuh dari ketinggian adalah penyebab kematian terbesar di konstruksi Jepang: 110 dari 288 kematian pada 2021. ¦ Falls from height are the biggest cause of death in Japanese construction: 110 of 288 deaths in 2021.
+Pekerjaan setinggi 2 meter atau lebih wajib punya pencegahan jatuh, seperti lantai kerja dan pagar. Lantai kerja perancah lebarnya minimal 40 cm. ¦ Work at 2 metres or higher needs fall protection such as a working platform and guard rails. A scaffold platform must be at least 40 cm wide.
+*墜落制止用器具/tsuiraku seishi-yō kigu: alat penahan jatuh. Jenis full harness wajib kalau lantai kerja lebih tinggi dari 6,75 meter, dan di konstruksi dianjurkan mulai di atas 5 meter. ¦ fall-arrest equipment. The full-harness type is required above 6.75 metres, and in construction it is advised above 5 metres.
+Kaitkan pengait ke tempat yang kuat dan setinggi mungkin. Dipakai tapi tidak dikaitkan sama saja tidak memakai. ¦ Hook on to something strong, as high as you can. Wearing a harness without hooking it on is the same as not wearing one.
+Tangga sandar dipasang sekitar 75 derajat. Terlalu tegak bisa jatuh ke belakang, terlalu landai bisa tergelincir. ¦ Lean a ladder at about 75 degrees. Too steep and you can fall backwards; too shallow and it can slip.
+# Alat berat dan sertifikat ¦ Heavy equipment and certificates
+*玉掛け/tamakake: mengikat muatan ke kait crane. Crane berkapasitas 1 ton atau lebih butuh <b>技能講習</b>, di bawah 1 ton butuh <b>特別教育</b>. ¦ slinging a load on a crane hook. Cranes rated at 1 tonne or more need the <b>技能講習</b> skills course; below 1 tonne needs <b>特別教育</b> special training.
+Mengoperasikan alat berat penggali atau perata berbobot 3 ton atau lebih butuh 技能講習. Di bawah 3 ton cukup 特別教育. ¦ Running an excavator or grader of 3 tonnes or more needs 技能講習. Under 3 tonnes, 特別教育 is enough.
+Merakit dan membongkar perancah butuh 特別教育. ¦ Putting up or taking down scaffolding needs 特別教育.
+Jangan pernah berdiri di bawah muatan yang tergantung atau di dalam radius putar ekskavator. ¦ Never stand under a hanging load or inside an excavator's turning circle.
+# Kegiatan keselamatan harian ¦ Daily safety activities
+*朝礼/chōrei: apel pagi. Isinya rencana hari itu, bahaya, dan kondisi badan. ¦ the morning meeting: the day's plan, its hazards, and how everyone is feeling.
+*KY活動/KY katsudō: membahas bahaya yang mungkin muncul hari itu dan cara mencegahnya, sebelum mulai bekerja. ¦ talking through the day's possible hazards and how to prevent them, before starting work.
+*新規入場者教育/shinki nyūjōsha kyōiku: penjelasan keselamatan untuk pekerja yang baru masuk ke suatu lokasi. Hampir separuh korban jiwa terjadi dalam minggu pertama. ¦ safety training for workers new to a site. Almost half of fatal accidents happen in the first week.
+*5S/go-esu: pilah, tata, bersihkan, jaga bersih, dan disiplin. Lokasi yang rapi mengurangi tersandung. ¦ sort, set in order, clean, keep clean, and discipline. A tidy site means fewer trips.
+Musim panas: berteduh, minum air dan garam, dan lapor kalau pusing, supaya tidak terkena <b>熱中症</b>. ¦ In summer, rest in the shade, take water and salt, and say so if you feel dizzy, to avoid <b>熱中症</b> (heatstroke).
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://jac-skill.or.jp/exam.html | Buku teks dan jadwal ujian JAC (ada bahasa Indonesia) ¦ JAC textbooks and exam dates (in several languages)
+L https://www.moj.go.jp/isa/content/930005134.pdf | Panduan ujian resmi (PDF, Jepang) ¦ Official exam guidelines (PDF, Japanese)
+v 足場|あしば|ashiba|perancah ¦ scaffolding
+v 型枠|かたわく|katawaku|bekisting, cetakan beton ¦ formwork
+v 鉄筋|てっきん|tekkin|baja tulangan ¦ reinforcing bar
+v 掘削|くっさく|kussaku|penggalian ¦ excavation
+v 溶接|ようせつ|yōsetsu|pengelasan ¦ welding
+v 塗装|とそう|tosō|pengecatan ¦ painting
+v 防水|ぼうすい|bōsui|kedap air ¦ waterproofing
+v 配管|はいかん|haikan|pemasangan pipa ¦ piping
+v 図面|ずめん|zumen|gambar kerja ¦ drawing, plan
+v 現場|げんば|genba|lokasi kerja ¦ work site
+v 立入禁止|たちいりきんし|tachiiri kinshi|dilarang masuk ¦ no entry
+v 墜落|ついらく|tsuiraku|jatuh dari ketinggian ¦ fall from height
+v 感電|かんでん|kanden|tersengat listrik ¦ electric shock
+v 重機|じゅうき|jūki|alat berat ¦ heavy machinery
+v 親方|おやかた|oyakata|kepala regu ¦ crew boss
+? Penyebab kematian terbanyak di konstruksi? ¦ What causes the most deaths in construction?
++ Jatuh dari ketinggian ¦ Falls from height
+x Sengatan panas ¦ Heatstroke
+x Tersengat listrik ¦ Electric shock
+= Pada 2021, 110 dari 288 kematian terjadi karena jatuh. ¦ In 2021, 110 of 288 deaths were caused by falls.
+? Pencegahan jatuh wajib mulai ketinggian berapa? ¦ From what height is fall protection required?
++ 2 meter ¦ 2 metres
+x 5 meter ¦ 5 metres
+x 10 meter ¦ 10 metres
+= Mulai 2 meter harus ada lantai kerja, pagar, atau alat penahan jatuh. ¦ From 2 metres there must be a platform, guard rails, or fall-arrest equipment.
+? Kenapa beton diberi baja tulangan? ¦ Why are steel bars put in concrete?
++ Beton lemah terhadap tarikan ¦ Concrete is weak in tension
+x Supaya beton lebih ringan ¦ To make the concrete lighter
+x Supaya beton cepat kering ¦ To make the concrete dry faster
+= Beton kuat ditekan tapi lemah ditarik; baja menutupi kelemahan itu. ¦ Concrete is strong in compression but weak in tension; steel covers that weakness.
+? Alat untuk memeriksa permukaan mendatar? ¦ Which tool checks that a surface is level?
++ 水平器
+x 巻尺
+x スパナ
+= 水平器 adalah waterpas. ¦ 水平器 is a spirit level.
+? Mengikat muatan pada crane 2,9 ton butuh apa? ¦ What do you need to sling loads on a 2.9-tonne crane?
++ 技能講習
+x 特別教育
+x Tidak perlu apa-apa ¦ Nothing
+= Untuk crane 1 ton atau lebih, tamakake butuh 技能講習. ¦ For cranes of 1 tonne or more, slinging needs 技能講習.
+? Sudut aman tangga sandar? ¦ What is the safe angle for a leaning ladder?
++ Sekitar 75 derajat ¦ About 75 degrees
+x Sekitar 45 derajat ¦ About 45 degrees
+x Sekitar 90 derajat ¦ About 90 degrees
+= Sekitar 75 derajat: tidak terlalu tegak, tidak terlalu landai. ¦ About 75 degrees: not too steep and not too shallow.
+? Kegiatan membahas bahaya sebelum mulai kerja disebut? ¦ What is the talk about hazards before work called?
++ KY活動
+x 墨出し
+x 養生
+= KY singkatan dari 危険予知, memperkirakan bahaya. ¦ KY stands for 危険予知, predicting danger.
+? Urutan yang benar? ¦ Which order is correct?
++ Bekisting, cor beton, perawatan ¦ Formwork, pouring, curing
+x Cor beton, bekisting, perawatan ¦ Pouring, formwork, curing
+x Perawatan, bekisting, cor beton ¦ Curing, formwork, pouring
+= Cetakan harus siap dulu, dan beton dirawat setelah dituang. ¦ The mould must be ready first, and concrete is cured after pouring.
+
+@manufaktur #9aa7f5 #0c2a3e
+n Manufaktur produk industri ¦ Industrial product manufacturing
+j 工業製品製造業
+d Mesin, pengukuran, kendali mutu, listrik dasar, dan keselamatan pabrik. ¦ Machines, measuring, quality control, basic electrics, and factory safety.
+e Teori ¦ Theory = 30 soal benar/salah, 40 menit ¦ 30 true/false, 40 minutes
+e Lulus teori ¦ Theory pass = 65 dari 100 ¦ 65 out of 100
+e Praktik ¦ Practical = 10 soal, 40 menit ¦ 10 questions, 40 minutes
+e Lulus praktik ¦ Practical pass = 60 dari 100 ¦ 60 out of 100
+note Ujiannya dibagi menurut jenis pekerjaan, misalnya pengolahan logam, perakitan elektronik, pelapisan logam, kardus, beton, percetakan, tekstil, dan jahit. Pelajaran ini membahas dasar yang muncul di banyak jenis. Kami susun sendiri mengikuti lingkup resminya. ¦ The exam is split by type of work, such as metal processing, electronics assembly, metal surface treatment, cardboard, concrete, printing, textiles, and sewing. These lessons cover the basics shared by many types. We wrote them ourselves, following the official scope.
+# Pengolahan logam ¦ Metal processing
+*鋳造/chūzō: menuang logam cair ke cetakan. <b>ダイカスト</b> (daikasuto) menyuntikkannya dengan tekanan ke cetakan logam. ¦ pouring molten metal into a mould. <b>ダイカスト</b> (die casting) injects it under pressure into a metal mould.
+*鍛造/tanzō: membentuk logam dengan pukulan atau tekanan. ¦ shaping metal by hammering or pressing.
+*旋盤/senban: mesin bubut. Benda kerjanya berputar. ¦ a lathe. The workpiece turns.
+*フライス盤/furaisuban: mesin frais. Pisaunya yang berputar. ¦ a milling machine. The cutter turns.
+*溶接/yōsetsu: menyambung logam dengan melelehkannya. Pakai topeng las, karena cahayanya merusak mata. ¦ joining metal by melting it. Wear a welding mask, because the light damages your eyes.
+*熱処理/netsushori: memanaskan dan mendinginkan logam untuk mengubah kekerasannya. 焼入れ (yakiire) membuat baja lebih keras. ¦ heating and cooling metal to change its hardness. 焼入れ (quenching) makes steel harder.
+# Mengukur dan memeriksa ¦ Measuring and inspecting
+*ノギス/nogisu: jangka sorong, untuk ukuran luar, dalam, dan kedalaman. Umumnya terbaca sampai 0,05 mm. ¦ vernier calipers, for outside, inside, and depth measurements. They usually read to 0.05 mm.
+*マイクロメータ/maikuromēta: mikrometer, lebih teliti. Umumnya terbaca sampai 0,01 mm. ¦ a micrometer, which is more precise. It usually reads to 0.01 mm.
+*公差/kōsa: selisih yang masih diterima. Untuk 20 ± 0,1 mm, yang lolos adalah 19,9 sampai 20,1 mm. ¦ tolerance, the difference that is still accepted. For 20 ± 0.1 mm, parts from 19.9 to 20.1 mm pass.
+Cek titik nol alat ukur sebelum dipakai, dan bersihkan benda dari serpihan dan minyak. ¦ Check the zero point before you measure, and wipe chips and oil off the part.
+*抜取検査/nukitori kensa: memeriksa sebagian sampel. <b>全数検査</b> (zensū kensa) memeriksa semuanya. ¦ checking only samples. <b>全数検査</b> (zensū kensa) checks every piece.
+# Kendali mutu ¦ Quality control
+*QC七つ道具/QC nanatsu dōgu: tujuh alat kendali mutu, misalnya diagram Pareto, diagram sebab-akibat, histogram, dan peta kendali. ¦ the seven QC tools, such as the Pareto chart, cause-and-effect diagram, histogram, and control chart.
+*PDCA/pī dī shī ē: rencanakan, kerjakan, periksa, perbaiki, lalu ulangi. ¦ plan, do, check, act, then repeat.
+*4M/yon emu: orang, mesin, bahan, dan cara kerja. Kalau mutu berubah, cari perubahan di empat hal ini. ¦ man, machine, material, and method. When quality changes, look for a change in one of these four.
+*不良品/furyōhin: produk cacat. Pisahkan, beri tanda, dan lapor. Jangan dicampur dengan yang baik. ¦ a defective product. Set it apart, mark it, and report it. Never mix it with good ones.
+*標準作業/hyōjun sagyō: cara kerja standar. Jangan mengubah urutan sendiri; usulkan dulu. ¦ the standard way of working. Do not change the order on your own; suggest it first.
+# Membaca gambar teknik ¦ Reading technical drawings
+Gambar Jepang memakai proyeksi sudut ketiga (<b>第三角法</b>): tampak atas digambar di atas tampak depan. ¦ Japanese drawings use third-angle projection (<b>第三角法</b>): the top view is drawn above the front view.
+Garis tebal penuh: tepi yang terlihat. Garis putus-putus: tepi yang tersembunyi. Garis titik-garis tipis: sumbu tengah. ¦ Thick solid line: visible edge. Dashed line: hidden edge. Thin chain line: centre line.
+φ berarti diameter, R berarti jari-jari, dan C berarti potongan sudut 45 derajat. ¦ φ means diameter, R means radius, and C means a 45-degree chamfer.
+Ukuran di gambar dalam milimeter kalau satuannya tidak ditulis. ¦ Dimensions are in millimetres when no unit is written.
+# Listrik dan perakitan ¦ Electrics and assembly
+Hukum Ohm: tegangan = arus × hambatan. 100 V pada 50 Ω menghasilkan 2 A. ¦ Ohm's law: voltage = current × resistance. 100 V across 50 Ω gives 2 A.
+Daya = tegangan × arus. 100 V × 2 A = 200 W. ¦ Power = voltage × current. 100 V × 2 A = 200 W.
+*はんだ付け/handazuke: menyolder. Panaskan kaki komponen dan papannya, baru beri timah. ¦ soldering. Heat the lead and the pad first, then add the solder.
+*静電気/seidenki: listrik statis bisa merusak komponen. Pakai gelang antistatis. ¦ static electricity can ruin components. Wear an anti-static wrist strap.
+# Keselamatan di pabrik ¦ Factory safety
+Jangan memakai sarung tangan kain saat mengoperasikan bor atau mesin berputar; bisa tertarik masuk. ¦ Do not wear cloth gloves when using a drill or other rotating machine; they can pull your hand in.
+Sebelum membersihkan atau memperbaiki: matikan mesin, putus sumber listrik, dan pasang tanda <b>点検中</b> (sedang diperiksa). ¦ Before cleaning or repairing: stop the machine, cut the power, and hang up a <b>点検中</b> (under inspection) sign.
+Pelindung mesin dan sensor pengaman tidak boleh dilepas atau diakali. ¦ Never remove or bypass machine guards or safety sensors.
+Kalau ada yang aneh: <b>止める・呼ぶ・待つ</b> (tomeru, yobu, matsu), hentikan, panggil, tunggu. ¦ If something is wrong: <b>止める・呼ぶ・待つ</b> (tomeru, yobu, matsu), stop, call, wait.
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://www.moj.go.jp/isa/content/001470567.pdf | Panduan ujian resmi (PDF, Jepang) ¦ Official exam guidelines (PDF, Japanese)
+L https://www.moj.go.jp/isa/applications/ssw/nyuukokukanri01_00135.html | Daftar semua ujian SSW di situs Imigrasi (Jepang) ¦ List of all SSW exams on the Immigration site (Japanese)
+v 機械|きかい|kikai|mesin ¦ machine
+v 部品|ぶひん|buhin|komponen ¦ part, component
+v 組立|くみたて|kumitate|perakitan ¦ assembly
+v 検査|けんさ|kensa|pemeriksaan ¦ inspection
+v 測定|そくてい|sokutei|pengukuran ¦ measurement
+v 不良品|ふりょうひん|furyōhin|produk cacat ¦ defective product
+v 品質|ひんしつ|hinshitsu|mutu ¦ quality
+v 寸法|すんぽう|sunpō|ukuran ¦ dimensions
+v 金型|かながた|kanagata|cetakan logam ¦ metal mould, die
+v 切削|せっさく|sessaku|pemotongan logam ¦ cutting
+v 研磨|けんま|kenma|penghalusan ¦ grinding, polishing
+v めっき|めっき|mekki|pelapisan logam ¦ plating
+v 非常停止|ひじょうていし|hijō teishi|berhenti darurat ¦ emergency stop
+v 点検|てんけん|tenken|pengecekan ¦ check, inspection
+v 納期|のうき|nōki|batas waktu pengiriman ¦ delivery deadline
+? Ukuran 20 ± 0,1 mm. Mana yang ditolak? ¦ The size is 20 ± 0.1 mm. Which part is rejected?
++ 20,2 mm ¦ 20.2 mm
+x 19,9 mm ¦ 19.9 mm
+x 20,1 mm ¦ 20.1 mm
+= Yang diterima 19,9 sampai 20,1 mm. ¦ Accepted parts are 19.9 to 20.1 mm.
+? Di gambar teknik, garis putus-putus artinya? ¦ What does a dashed line mean on a drawing?
++ Tepi yang tersembunyi ¦ A hidden edge
+x Tepi yang terlihat ¦ A visible edge
+x Sumbu tengah ¦ A centre line
+= Tepi yang tidak terlihat digambar putus-putus. ¦ Edges you cannot see are drawn as dashed lines.
+? Pada mesin bubut (旋盤), apa yang berputar? ¦ On a lathe (旋盤), what turns?
++ Benda kerja ¦ The workpiece
+x Pisau potong ¦ The cutting tool
+x Meja mesin ¦ The machine table
+= Di mesin bubut benda kerjanya berputar; di mesin frais pisaunya. ¦ On a lathe the workpiece turns; on a milling machine the cutter does.
+? Tegangan 100 V, hambatan 50 Ω. Arusnya? ¦ Voltage is 100 V and resistance is 50 Ω. What is the current?
++ 2 A
+x 0,5 A ¦ 0.5 A
+x 150 A
+= Arus = tegangan ÷ hambatan = 100 ÷ 50. ¦ Current = voltage ÷ resistance = 100 ÷ 50.
+? Kamu menemukan produk cacat. Apa yang dilakukan? ¦ You find a defective product. What do you do?
++ Pisahkan, beri tanda, dan lapor ¦ Set it apart, mark it, and report it
+x Perbaiki diam-diam ¦ Fix it without telling anyone
+x Campur dengan yang baik ¦ Mix it in with the good ones
+= Produk cacat harus dipisah supaya tidak terkirim. ¦ Defects must be kept apart so they are not shipped.
+? Saat memakai mesin bor, sarung tangan kain? ¦ Cloth gloves when using a drill?
++ Jangan dipakai ¦ Do not wear them
+x Wajib dipakai ¦ You must wear them
+x Dipakai dua lapis ¦ Wear two pairs
+= Kain bisa tersangkut dan menarik tanganmu. ¦ The cloth can catch and pull your hand in.
+? 4M dalam kendali mutu adalah? ¦ What are the 4Ms in quality control?
++ Orang, mesin, bahan, cara kerja ¦ Man, machine, material, method
+x Uang, mesin, pasar, cara kerja ¦ Money, machine, market, method
+x Pagi, siang, sore, malam ¦ Morning, noon, evening, night
+= Empat hal ini diperiksa saat mutu berubah. ¦ Check these four when quality changes.
+
+@galangan #2f6a9e #fff
+n Galangan kapal ¦ Shipbuilding
+j 造船・舶用工業
+d Pengelasan, pengecatan, bagian kapal, dan bahaya ruang tertutup. ¦ Welding, painting, parts of a ship, and confined-space hazards.
+e Teori ¦ Theory = 30 soal benar/salah, 60 menit ¦ 30 true/false, 60 minutes
+e Lulus teori ¦ Theory pass = 60%
+e Praktik ¦ Practical = Praktik langsung ¦ Hands-on
+e Pilihan ¦ Options = 6 jenis pekerjaan ¦ 6 types of work
+note Pilih satu: las (溶接), cat (塗装), pelat dan rangka besi (鉄工), finishing mesin (仕上げ), permesinan (機械加工), atau perakitan listrik (電気機器組立て). Praktiknya mengerjakan benda sungguhan. Pelajaran di bawah kami susun sendiri mengikuti lingkup resminya. ¦ Choose one: welding (溶接), painting (塗装), ironwork (鉄工), finishing (仕上げ), machining (機械加工), or electrical assembly (電気機器組立て). The practical test uses a real workpiece. We wrote the lessons below ourselves, following the official scope.
+# Bagian kapal dan urutan membangun ¦ Parts of a ship and how it is built
+*船首/senshu: haluan, bagian depan. <b>船尾</b> (senbi) adalah buritan, bagian belakang. ¦ the bow, at the front. <b>船尾</b> (senbi) is the stern, at the back.
+*右舷/ugen: sisi kanan. <b>左舷</b> (sagen) sisi kiri, dilihat menghadap ke depan. ¦ starboard, the right side. <b>左舷</b> (sagen) is port, the left side, facing forward.
+*ブロック建造/burokku kenzō: kapal dibuat per blok besar, lalu blok disambung di dok. ¦ block construction: the ship is built in large blocks that are joined in the dock.
+Urutan umum: potong pelat, bentuk, rakit blok, pasang di dok, sambung dengan las, cat, turunkan ke air (進水), lalu uji pelayaran. ¦ Usual order: cut the plates, bend them, assemble blocks, set them in the dock, weld them together, paint, launch (進水), then sea trials.
+# Pengelasan ¦ Welding
+*手溶接/te-yōsetsu: las busur manual dengan elektroda berlapis. ¦ manual arc welding with a coated electrode.
+*半自動溶接/hanjidō yōsetsu: kawatnya keluar otomatis dan dilindungi gas, seperti CO₂. ¦ semi-automatic welding: the wire feeds itself and gas such as CO₂ protects the weld.
+*ティグ溶接/tigu yōsetsu: las TIG dengan elektroda tungsten dan gas argon. Hasilnya halus, cocok untuk stainless dan aluminium. ¦ TIG welding with a tungsten electrode and argon gas. It gives a clean finish and suits stainless steel and aluminium.
+Cacat yang sering: <b>ブローホール</b> (lubang gas), <b>アンダーカット</b> (tepi tergerus), <b>溶込み不良</b> (kurang tembus), dan <b>割れ</b> (retak). ¦ Common defects: <b>ブローホール</b> (gas holes), <b>アンダーカット</b> (undercut), <b>溶込み不良</b> (poor penetration), and <b>割れ</b> (cracks).
+Bersihkan karat, minyak, dan air sebelum mengelas, karena bisa menimbulkan lubang gas. Angin kencang juga mengganggu gas pelindung. ¦ Clean off rust, oil, and water first, because they cause gas holes. Strong wind also disturbs the shielding gas.
+Las busur butuh <b>特別教育</b>. ¦ Arc welding needs <b>特別教育</b> (special training).
+# Pengecatan ¦ Painting
+*下地処理/shitaji shori: membersihkan karat dan minyak sebelum mengecat. Ini paling menentukan ketahanan cat. ¦ removing rust and oil before painting. This matters most for how long the paint lasts.
+Lapisannya: cat dasar (下塗り), tengah (中塗り), dan akhir (上塗り). Tunggu kering sebelum lapisan berikutnya. ¦ Layers: primer (下塗り), middle coat (中塗り), and top coat (上塗り). Let each dry before the next.
+Bagian bawah kapal memakai cat antifouling supaya teritip dan alga tidak menempel. ¦ The bottom of the hull gets anti-fouling paint so that barnacles and algae do not stick.
+Pelarut cat mudah terbakar dan berbahaya kalau terhirup. Beri ventilasi, pakai masker gas organik, dan jauhkan dari api. ¦ Paint solvents burn easily and are harmful to breathe. Ventilate, wear an organic-vapour mask, and keep fire away.
+# Ruang tertutup dan ketinggian ¦ Confined spaces and heights
+*酸欠/sanketsu: kekurangan oksigen. Udara normal mengandung sekitar 21% oksigen; di bawah 18% berbahaya. ¦ lack of oxygen. Normal air is about 21% oxygen; below 18% is dangerous.
+Sebelum masuk tangki: ukur oksigen dan gas beracun, nyalakan ventilasi, dan pastikan ada pengawas di luar. ¦ Before entering a tank: measure oxygen and toxic gas, run the ventilation, and make sure someone is watching outside.
+Kalau temanmu pingsan di dalam tangki, jangan langsung masuk menolong tanpa alat napas. Panggil bantuan. ¦ If a workmate collapses in a tank, do not rush in without breathing gear. Call for help.
+Di perancah, pakai harness dan kaitkan. Jangan meninggalkan alat di pinggir, bisa jatuh mengenai orang di bawah. ¦ On scaffolding, wear a harness and hook it on. Do not leave tools near the edge; they can fall on people below.
+# Mencegah kebakaran dan sengatan listrik ¦ Preventing fire and electric shock
+Percikan las bisa terbang beberapa meter. Singkirkan bahan mudah terbakar dan siapkan alat pemadam. ¦ Welding sparks can fly several metres. Move flammable things away and keep an extinguisher ready.
+Jangan mengelas di dekat pekerjaan cat. ¦ Do not weld near painting work.
+Badan basah oleh keringat mudah tersengat. Pakai sarung tangan kulit yang kering dan periksa kabel yang terkelupas. ¦ A sweaty body gets a shock easily. Use dry leather gloves and check for damaged cables.
+Tutup katup tabung gas setelah dipakai, dan simpan tabung dalam posisi berdiri dan terikat. ¦ Close the gas cylinder valve after use, and store cylinders upright and tied.
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://www.moj.go.jp/isa/content/930005147.pdf | Panduan ujian resmi (PDF, Jepang) ¦ Official exam guidelines (PDF, Japanese)
+L https://www.moj.go.jp/isa/applications/ssw/nyuukokukanri01_00135.html | Daftar semua ujian SSW di situs Imigrasi (Jepang) ¦ List of all SSW exams on the Immigration site (Japanese)
+v 船|ふね|fune|kapal ¦ ship
+v 造船所|ぞうせんじょ|zōsenjo|galangan kapal ¦ shipyard
+v 溶接|ようせつ|yōsetsu|pengelasan ¦ welding
+v 鋼板|こうはん|kōhan|pelat baja ¦ steel plate
+v 甲板|かんぱん|kanpan|geladak ¦ deck
+v 船体|せんたい|sentai|badan kapal ¦ hull
+v 錆|さび|sabi|karat ¦ rust
+v 火花|ひばな|hibana|percikan api ¦ sparks
+v 換気|かんき|kanki|ventilasi ¦ ventilation
+v 酸欠|さんけつ|sanketsu|kekurangan oksigen ¦ lack of oxygen
+v 遮光面|しゃこうめん|shakōmen|topeng las ¦ welding mask
+v 切断|せつだん|setsudan|pemotongan ¦ cutting
+v 吊り荷|つりに|tsurini|muatan yang digantung ¦ hanging load
+v 命綱|いのちづな|inochizuna|tali pengaman ¦ lifeline
+? Kadar oksigen yang mulai berbahaya? ¦ Below what oxygen level is it dangerous?
++ Di bawah 18% ¦ Below 18%
+x Di bawah 21% ¦ Below 21%
+x Di bawah 10% saja ¦ Only below 10%
+= Udara normal sekitar 21%. Di bawah 18% termasuk kekurangan oksigen. ¦ Normal air is about 21%. Below 18% counts as oxygen deficiency.
+? Temanmu pingsan di dalam tangki. Tindakan pertama? ¦ A workmate collapses inside a tank. What do you do first?
++ Panggil bantuan, jangan masuk tanpa alat napas ¦ Call for help and do not go in without breathing gear
+x Langsung masuk menariknya ¦ Go straight in and pull them out
+x Menunggu sampai ia bangun ¦ Wait until they wake up
+= Banyak penolong ikut menjadi korban karena langsung masuk. ¦ Many rescuers die because they go straight in.
+? 右舷 adalah sisi mana? ¦ Which side is 右舷?
++ Kanan ¦ Right
+x Kiri ¦ Left
+x Belakang ¦ Back
+= 右 berarti kanan, dilihat menghadap ke depan kapal. ¦ 右 means right, facing the front of the ship.
+? Cacat las berupa lubang gas disebut? ¦ What is a gas hole in a weld called?
++ ブローホール
+x アンダーカット
+x 割れ
+= Sering disebabkan karat, minyak, air, atau gas pelindung yang terganggu. ¦ Often caused by rust, oil, water, or disturbed shielding gas.
+? Yang paling menentukan ketahanan cat? ¦ What matters most for how long paint lasts?
++ Persiapan permukaan ¦ Surface preparation
+x Warna cat ¦ The colour
+x Ukuran kaleng ¦ The size of the tin
+= Cat tidak menempel di atas karat dan minyak. ¦ Paint does not stick to rust or oil.
+? Las yang memakai elektroda tungsten dan argon? ¦ Which welding uses a tungsten electrode and argon?
++ ティグ溶接
+x 手溶接
+x 半自動溶接
+= TIG memakai tungsten yang tidak ikut meleleh. ¦ TIG uses a tungsten electrode that does not melt away.
+? Kenapa tidak boleh mengelas di dekat pengecatan? ¦ Why must you not weld near painting work?
++ Uap pelarut bisa terbakar ¦ Solvent vapour can catch fire
+x Cat menjadi pudar ¦ The paint fades
+x Las menjadi lambat ¦ Welding gets slower
+= Uap pelarut mudah menyala terkena percikan. ¦ Solvent vapour ignites easily from sparks.
+
+@mobil #c8402f #fff
+n Perawatan mobil ¦ Car maintenance
+j 自動車整備
+d Mesin, rem, kelistrikan, dan cara memeriksa mobil dengan aman. ¦ Engine, brakes, electrics, and how to check a car safely.
+e Teori ¦ Theory = 30 soal benar/salah, 60 menit ¦ 30 true/false, 60 minutes
+e Lulus teori ¦ Theory pass = 65%
+e Praktik ¦ Practical = 3 tugas, 20 menit ¦ 3 tasks, 20 minutes
+e Lulus praktik ¦ Practical pass = 60%
+note Tingkatnya setara ujian mekanik kelas 3 di Jepang (自動車整備士3級). Bahannya sasis dan mesin: susunan, pemeriksaan, perbaikan, alat ukur, serta oli dan bahan. Pelajaran di bawah kami susun sendiri mengikuti lingkup resminya. ¦ The level matches Japan's grade 3 mechanic exam (自動車整備士3級). It covers chassis and engine: structure, checks, repair, measuring tools, and oils and materials. We wrote the lessons below ourselves, following the official scope.
+# Tiga jenis pemeriksaan ¦ Three kinds of inspection
+*日常点検/nichijō tenken: pemeriksaan harian, seperti ban, lampu, rem, oli, dan air pendingin. ¦ the everyday check: tyres, lights, brakes, oil, and coolant.
+*定期点検/teiki tenken: pemeriksaan berkala. Mobil pribadi umumnya tiap 12 bulan dan 24 bulan. ¦ the regular inspection. For private cars this is usually every 12 and 24 months.
+*特定整備/tokutei seibi: membongkar bagian penting seperti mesin, rem, dan kemudi. Bengkelnya harus bersertifikat. ¦ work that takes apart key systems such as the engine, brakes, and steering. The garage must be certified.
+*車検/shaken: uji kelayakan resmi. Mobil pribadi baru: 3 tahun pertama, lalu tiap 2 tahun. ¦ the official roadworthiness inspection. For a new private car: after 3 years, then every 2 years.
+# Cara kerja mesin ¦ How an engine works
+Empat langkah mesin bensin: <b>吸入</b> (hisap), <b>圧縮</b> (kompresi), <b>燃焼</b> (pembakaran), <b>排気</b> (buang). ¦ The four strokes of a petrol engine: <b>吸入</b> (intake), <b>圧縮</b> (compression), <b>燃焼</b> (combustion), <b>排気</b> (exhaust).
+Dalam satu siklus empat langkah, poros engkol berputar 2 kali dan poros nok 1 kali. ¦ In one four-stroke cycle the crankshaft turns twice and the camshaft once.
+Mesin bensin menyala dengan busi. Mesin diesel menyala sendiri karena udara yang dimampatkan menjadi sangat panas. ¦ A petrol engine is lit by a spark plug. A diesel ignites by itself because compressed air gets very hot.
+Fungsi oli mesin: melumasi, mendinginkan, membersihkan, merapatkan, dan mencegah karat. ¦ Engine oil lubricates, cools, cleans, seals, and prevents rust.
+Jangan membuka tutup radiator saat mesin panas; airnya bisa menyembur. ¦ Do not open the radiator cap while the engine is hot; hot water can spray out.
+# Rem dan ban ¦ Brakes and tyres
+*ディスクブレーキ/disuku burēki: bantalan menjepit piringan. <b>ドラムブレーキ</b> (doramu burēki) menekan sepatu rem ke dinding tromol. ¦ pads squeeze a disc. In a <b>ドラムブレーキ</b> (drum brake), shoes press against the inside of a drum.
+Udara di saluran minyak rem membuat pedal terasa empuk. Keluarkan dengan <b>エア抜き</b> (ea-nuki). ¦ Air in the brake line makes the pedal feel soft. Remove it by <b>エア抜き</b> (bleeding).
+Minyak rem merusak cat. Kalau tumpah, segera bilas dengan air. ¦ Brake fluid damages paint. If you spill it, rinse with water at once.
+Batas kedalaman alur ban mobil penumpang 1,6 mm. Kalau tanda <b>スリップサイン</b> muncul, ganti ban. ¦ The tread limit for passenger cars is 1.6 mm. When the <b>スリップサイン</b> (wear mark) shows, replace the tyre.
+Tekanan ban terlalu rendah membuat pinggir ban cepat aus; terlalu tinggi membuat bagian tengah cepat aus. ¦ Tyre pressure that is too low wears the edges; too high wears the centre.
+# Kelistrikan ¦ Electrics
+Melepas aki: lepas kabel <b>negatif (−)</b> dulu. Memasang: kabel <b>positif (+)</b> dulu. Ini mencegah korsleting. ¦ To remove the battery, take off the <b>negative (−)</b> cable first. To fit it, connect the <b>positive (+)</b> first. This prevents a short circuit.
+Mengisi aki menghasilkan gas hidrogen. Jauhkan dari api dan beri ventilasi. ¦ Charging a battery gives off hydrogen gas. Keep fire away and ventilate.
+*オルタネーター/orutanētā: pembangkit listrik saat mesin hidup. <b>スターター</b> (sutātā) memutar mesin saat dihidupkan. ¦ the alternator, which makes electricity while the engine runs. The <b>スターター</b> (sutātā) turns the engine over to start it.
+Sekring putus: cari penyebabnya dulu, lalu ganti dengan ampere yang sama. Jangan memakai yang lebih besar. ¦ If a fuse blows, find the cause first, then replace it with the same amperage. Never fit a larger one.
+Mobil hybrid dan listrik memakai tegangan tinggi, dengan kabel oranye. Tanpa pelatihan khusus, jangan disentuh. ¦ Hybrid and electric cars use high voltage with orange cables. Do not touch them without special training.
+# Alat dan ukuran ¦ Tools and measuring
+*トルクレンチ/toruku renchi: kunci momen, untuk mengencangkan sesuai angka yang ditentukan. Bukan untuk melonggarkan baut. ¦ a torque wrench, for tightening to a set value. Do not use it to loosen bolts.
+Kencangkan mur roda bertahap secara menyilang, bukan berurutan melingkar. ¦ Tighten wheel nuts step by step in a cross pattern, not around in a circle.
+*シックネスゲージ/shikkunesu gēji: bilah tipis untuk mengukur celah sempit. ¦ a feeler gauge, thin blades for measuring narrow gaps.
+*サーキットテスター/sākitto tesutā: mengukur tegangan, arus, dan hambatan. ¦ a multimeter, for voltage, current, and resistance.
+# Keselamatan di bengkel ¦ Workshop safety
+Setelah didongkrak, pasang <b>リジッドラック</b> (penyangga) sebelum masuk ke bawah mobil. Dongkrak saja tidak cukup. ¦ After jacking up a car, put <b>リジッドラック</b> (axle stands) under it before you go underneath. A jack alone is not enough.
+Pasang ganjal roda (輪止め) dan rem parkir. ¦ Use wheel chocks (輪止め) and the parking brake.
+Menyalakan mesin di ruang tertutup berbahaya karena gas karbon monoksida tidak berbau. ¦ Running an engine indoors is dangerous, because carbon monoxide has no smell.
+Kain berminyak bisa terbakar sendiri. Simpan di tempat logam bertutup. ¦ Oily rags can catch fire by themselves. Keep them in a metal bin with a lid.
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://www.moj.go.jp/isa/content/001421441.pdf | Panduan ujian resmi (PDF, Jepang) ¦ Official exam guidelines (PDF, Japanese)
+L https://www.moj.go.jp/isa/applications/ssw/nyuukokukanri01_00135.html | Daftar semua ujian SSW di situs Imigrasi (Jepang) ¦ List of all SSW exams on the Immigration site (Japanese)
+v 整備|せいび|seibi|perawatan, servis ¦ maintenance, servicing
+v 点検|てんけん|tenken|pengecekan ¦ check, inspection
+v 交換|こうかん|kōkan|penggantian ¦ replacement
+v 分解|ぶんかい|bunkai|pembongkaran ¦ taking apart
+v 調整|ちょうせい|chōsei|penyetelan ¦ adjustment
+v 締める|しめる|shimeru|mengencangkan ¦ to tighten
+v 緩める|ゆるめる|yurumeru|melonggarkan ¦ to loosen
+v 摩耗|まもう|mamō|keausan ¦ wear
+v 漏れ|もれ|more|kebocoran ¦ leak
+v 冷却水|れいきゃくすい|reikyakusui|air pendingin ¦ coolant
+v 潤滑|じゅんかつ|junkatsu|pelumasan ¦ lubrication
+v 排気ガス|はいきガス|haiki gasu|gas buang ¦ exhaust gas
+v 灯火|とうか|tōka|lampu kendaraan ¦ vehicle lights
+v 異音|いおん|ion|bunyi aneh ¦ strange noise
+? Urutan empat langkah mesin? ¦ What is the order of the four strokes?
++ Hisap, kompresi, pembakaran, buang ¦ Intake, compression, combustion, exhaust
+x Kompresi, hisap, buang, pembakaran ¦ Compression, intake, exhaust, combustion
+x Hisap, pembakaran, kompresi, buang ¦ Intake, combustion, compression, exhaust
+= 吸入、圧縮、燃焼、排気。
+? Kabel aki yang dilepas lebih dulu? ¦ Which battery cable comes off first?
++ Negatif (−) ¦ Negative (−)
+x Positif (+) ¦ Positive (+)
+x Mana saja ¦ Either one
+= Kalau positif dulu, kunci yang menyentuh bodi bisa korsleting. ¦ If you start with positive, a spanner touching the body can cause a short circuit.
+? Pedal rem terasa empuk. Penyebab yang mungkin? ¦ The brake pedal feels soft. What is a likely cause?
++ Udara di saluran minyak rem ¦ Air in the brake line
+x Ban terlalu baru ¦ The tyres are too new
+x Aki penuh ¦ The battery is full
+= Udara bisa dimampatkan, jadi tekanannya tidak sampai ke rem. ¦ Air can be compressed, so the pressure does not reach the brakes.
+? Batas kedalaman alur ban mobil penumpang? ¦ What is the tread limit for passenger cars?
++ 1,6 mm ¦ 1.6 mm
+x 0,6 mm ¦ 0.6 mm
+x 6 mm
+= Di bawah 1,6 mm ban tidak boleh dipakai. ¦ Tyres below 1.6 mm may not be used.
+? Bagian tengah ban lebih cepat aus. Artinya tekanan angin? ¦ The centre of the tyre wears faster. What does it say about the pressure?
++ Terlalu tinggi ¦ Too high
+x Terlalu rendah ¦ Too low
+x Pas ¦ Just right
+= Ban yang terlalu keras menapak di bagian tengah saja. ¦ An over-inflated tyre touches the road mostly at its centre.
+? Sebelum masuk ke bawah mobil yang didongkrak? ¦ Before you go under a jacked-up car?
++ Pasang penyangga ¦ Fit axle stands
+x Nyalakan mesin ¦ Start the engine
+x Lepas rem parkir ¦ Release the parking brake
+= Dongkrak bisa turun tiba-tiba. ¦ A jack can drop suddenly.
+? Cara mengencangkan mur roda? ¦ How do you tighten wheel nuts?
++ Menyilang dan bertahap ¦ In a cross pattern, step by step
+x Melingkar sekali jadi ¦ Around the circle in one go
+x Satu mur saja yang kencang ¦ Only one nut tight
+= Supaya roda menempel rata. ¦ So the wheel sits evenly.
+? Sekring 15 A putus. Ganti dengan? ¦ A 15 A fuse blows. What do you replace it with?
++ 15 A
+x 30 A
+x Kawat ¦ A piece of wire
+= Sekring lebih besar membuat kabel bisa terbakar. ¦ A larger fuse can let the wiring burn.
+
+@bandara #4fb8c9 #0c2a3e
+n Penerbangan ¦ Aviation
+j 航空
+d Penanganan pesawat di darat, bagasi, area berbahaya, dan perawatan pesawat. ¦ Ground handling, baggage, danger zones, and aircraft maintenance.
+e Teori (darat) ¦ Theory (ground) = 30 soal, 45 menit ¦ 30 questions, 45 minutes
+e Praktik (darat) ¦ Practical (ground) = 15 soal, 30 menit ¦ 15 questions, 30 minutes
+e Lulus ¦ Pass mark = 65% per bagian ¦ 65% in each part
+e Pilihan ¦ Options = Darat atau perawatan ¦ Ground or maintenance
+note Ada dua ujian: penanganan di darat (空港グランドハンドリング) dan perawatan pesawat (航空機整備). Angka di atas untuk penanganan di darat. Ujian perawatan sekitar 30 soal teori, ditambah praktik mengencangkan baut dan mengukur listrik. Pelajaran di bawah kami susun sendiri mengikuti lingkup resminya. ¦ There are two exams: ground handling (空港グランドハンドリング) and aircraft maintenance (航空機整備). The numbers above are for ground handling. The maintenance exam has about 30 theory questions plus a practical on fastening and electrical measurement. We wrote the lessons below ourselves, following the official scope.
+# Pekerjaan di darat ¦ Ground handling jobs
+*地上走行支援/chijō sōkō shien: memandu pesawat masuk (マーシャリング) dan mendorongnya keluar (プッシュバック). ¦ guiding aircraft in (marshalling, マーシャリング) and pushing them back (プッシュバック).
+*手荷物・貨物/tenimotsu, kamotsu: menerima, memilah, memuat, dan menurunkan bagasi serta kargo. ¦ receiving, sorting, loading, and unloading baggage and cargo.
+*機内清掃/kinai seisō: membersihkan kabin dalam waktu singkat, sambil mencari barang tertinggal dan benda mencurigakan. ¦ cleaning the cabin quickly while checking for lost property and suspicious items.
+Masih ada pelayanan penumpang, pengangkutan makanan pesawat, dan pengisian bahan bakar. ¦ There is also passenger service, moving in-flight meals, and refuelling.
+# Area berbahaya di sekitar pesawat ¦ Danger zones around aircraft
+*航空機優先/kōkūki yūsen: pesawat selalu didahulukan. Kendaraan berhenti dan memberi jalan. ¦ aircraft always come first. Vehicles stop and give way.
+Di depan mesin jet, orang dan benda bisa tersedot. Di belakangnya, semburan bisa menerbangkan orang dan kendaraan. ¦ In front of a jet engine, people and objects can be sucked in. Behind it, the blast can throw people and vehicles.
+Lampu merah berkedip di badan pesawat (<b>衝突防止灯</b>) berarti mesin menyala atau akan dinyalakan. Jangan mendekat. ¦ A flashing red light on the aircraft (<b>衝突防止灯</b>, anti-collision light) means the engines are running or about to start. Keep away.
+*FOD/efu ō dī: benda asing di landasan, seperti baut, plastik, atau batu. Selalu pungut, karena bisa merusak mesin. ¦ foreign object debris such as bolts, plastic, or stones. Always pick it up, because it can wreck an engine.
+# Berat, keseimbangan, dan barang berbahaya ¦ Weight, balance, and dangerous goods
+*ウエイト・アンド・バランス/ueito ando baransu: berat total dan titik beratnya harus dalam batas. Muat sesuai rencana; jangan memindahkan sendiri. ¦ total weight and centre of gravity must stay within limits. Load to the plan and never move items on your own.
+*危険物/kikenbutsu: barang seperti bahan mudah terbakar, baterai litium, dan gas bertekanan. Ada label khusus dan aturan khusus. ¦ items such as flammables, lithium batteries, and compressed gas. They have special labels and rules.
+Kunci kontainer (ULD) dan jaring dengan benar supaya muatan tidak bergeser saat terbang. ¦ Lock containers (ULDs) and nets properly so the load does not shift in flight.
+Kalau kemasan barang berbahaya bocor, menjauh dan lapor. Jangan disentuh. ¦ If a dangerous-goods package leaks, move away and report it. Do not touch it.
+# Keamanan bandara ¦ Airport security
+*航空保安/kōkū hoan: mencegah pembajakan dan sabotase. Kartu akses selalu dipakai dan terlihat. ¦ preventing hijacking and sabotage. Wear your access pass where it can be seen.
+Jangan meminjamkan kartu dan jangan membiarkan orang lain ikut masuk di belakangmu. ¦ Do not lend your pass, and do not let anyone follow you through a door.
+Benda mencurigakan: jangan disentuh, jangan digerakkan, segera lapor. ¦ Suspicious object: do not touch it, do not move it, and report it at once.
+# Kendaraan, cuaca, dan pakaian ¦ Vehicles, weather, and clothing
+Patuhi batas kecepatan di apron, dan gunakan pemandu saat mendekatkan kendaraan ke pesawat. ¦ Keep to the apron speed limit, and use a guide when moving a vehicle close to an aircraft.
+Begitu berhenti, pasang rem parkir dan ganjal roda. ¦ As soon as you stop, set the parking brake and chock the wheels.
+Petir: pekerjaan di luar dihentikan sesuai aturan bandara. Angin kencang: ikat peralatan dan kontainer kosong. ¦ Lightning: outdoor work stops under the airport's rules. Strong wind: tie down equipment and empty containers.
+Pakai rompi pemantul cahaya, sepatu pengaman, dan pelindung telinga. ¦ Wear a high-visibility vest, safety shoes, and ear protection.
+# Mencegah kesalahan ¦ Preventing mistakes
+*指差呼称/shisa koshō: tunjuk dan sebutkan dengan suara, untuk memastikan. ¦ point and call out loud to confirm.
+*ヒヤリ・ハット/hiyari hatto: kejadian nyaris celaka. Laporkan supaya tidak terulang pada orang lain. ¦ a near miss. Report it so it does not happen to someone else.
+Jangan melompati langkah walaupun pesawat terlambat. Keselamatan lebih penting dari ketepatan waktu. ¦ Do not skip steps even if the flight is late. Safety comes before punctuality.
+Kalau badan pesawat tersenggol sedikit saja, wajib lapor. Goresan kecil bisa berbahaya di udara. ¦ If you bump the aircraft even lightly, you must report it. A small scratch can be dangerous in flight.
+# Dasar perawatan pesawat ¦ Aircraft maintenance basics
+*締結/teiketsu: pekerjaan mengencangkan baut, sekrup, dan mur dengan alat yang sesuai dan momen yang ditentukan. ¦ fastening bolts, screws, and nuts with the right tool and the specified torque.
+*回り止め/mawaridome: pengaman supaya mur tidak lepas, misalnya kawat pengaman (セーフティワイヤ) dan pin belah. ¦ locking so that nuts do not come loose, such as safety wire (セーフティワイヤ) or split pins.
+*工具管理/kōgu kanri: hitung alat sebelum dan sesudah bekerja. Kalau satu hilang, pesawat tidak boleh terbang sampai ditemukan. ¦ tool control: count tools before and after the job. If one is missing, the aircraft does not fly until it is found.
+Kerjakan sesuai buku manual, lalu catat dan tanda tangani. Jangan mengandalkan ingatan. ¦ Work from the manual, then record and sign. Do not rely on memory.
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://www.moj.go.jp/isa/content/001468028.pdf | Panduan ujian penanganan di darat (PDF, Jepang) ¦ Ground handling exam guidelines (PDF, Japanese)
+L https://www.moj.go.jp/isa/content/930005142.pdf | Panduan ujian perawatan pesawat (PDF, Jepang) ¦ Aircraft maintenance exam guidelines (PDF, Japanese)
+v 航空機|こうくうき|kōkūki|pesawat ¦ aircraft
+v 空港|くうこう|kūkō|bandara ¦ airport
+v 滑走路|かっそうろ|kassōro|landasan pacu ¦ runway
+v 駐機場|ちゅうきじょう|chūkijō|tempat parkir pesawat, apron ¦ apron
+v 手荷物|てにもつ|tenimotsu|bagasi ¦ baggage
+v 貨物|かもつ|kamotsu|kargo ¦ cargo
+v 搭載|とうさい|tōsai|pemuatan ke pesawat ¦ loading
+v 取り降ろし|とりおろし|torioroshi|penurunan muatan ¦ unloading
+v 牽引車|けんいんしゃ|ken'insha|kendaraan penarik ¦ tow tractor
+v 給油|きゅうゆ|kyūyu|pengisian bahan bakar ¦ refuelling
+v 危険区域|きけんくいき|kiken kuiki|area berbahaya ¦ danger zone
+v 保安検査|ほあんけんさ|hoan kensa|pemeriksaan keamanan ¦ security check
+v 出発|しゅっぱつ|shuppatsu|keberangkatan ¦ departure
+v 到着|とうちゃく|tōchaku|kedatangan ¦ arrival
+v 遅延|ちえん|chien|keterlambatan ¦ delay
+? Lampu merah di badan pesawat berkedip. Artinya? ¦ The red light on the aircraft is flashing. What does it mean?
++ Mesin menyala atau akan menyala ¦ The engines are running or about to start
+x Pesawat sedang dibersihkan ¦ The aircraft is being cleaned
+x Bagasi sudah boleh dimuat ¦ Baggage can be loaded now
+= Jangan mendekati pesawat saat lampu itu berkedip. ¦ Keep away from the aircraft while it flashes.
+? Kamu melihat baut di apron. Kamu? ¦ You see a bolt on the apron. What do you do?
++ Memungut dan melaporkannya ¦ Pick it up and report it
+x Membiarkannya ¦ Leave it
+x Menendangnya ke pinggir ¦ Kick it to the side
+= Itu FOD, bisa tersedot ke mesin. ¦ It is FOD and can be sucked into an engine.
+? Truk bagasimu berpapasan dengan pesawat. Siapa yang didahulukan? ¦ Your baggage truck meets an aircraft. Who goes first?
++ Pesawat ¦ The aircraft
+x Truk bagasi ¦ The baggage truck
+x Yang lebih cepat ¦ Whoever is faster
+= 航空機優先: pesawat selalu didahulukan. ¦ 航空機優先: aircraft always come first.
+? Tanganmu menyenggol badan pesawat dengan troli, tidak terlihat rusak. Kamu? ¦ Your trolley bumps the aircraft, but you see no damage. What do you do?
++ Tetap lapor ¦ Report it anyway
+x Diam saja ¦ Say nothing
+x Lapor besok ¦ Report it tomorrow
+= Kerusakan kecil bisa tidak terlihat tapi berbahaya. ¦ Small damage may be invisible but dangerous.
+? Tas tanpa pemilik di koridor. Yang benar? ¦ There is an unattended bag in the corridor. What is right?
++ Jangan disentuh, segera lapor ¦ Do not touch it; report it at once
+x Membukanya untuk mencari nama ¦ Open it to look for a name
+x Memindahkannya ke pinggir ¦ Move it to the side
+= Benda mencurigakan tidak boleh digerakkan. ¦ Suspicious items must not be moved.
+? Kenapa muatan tidak boleh dipindah sendiri? ¦ Why must you not move cargo on your own?
++ Mengubah keseimbangan pesawat ¦ It changes the aircraft's balance
+x Membuat kabin dingin ¦ It makes the cabin cold
+x Membuat bagasi kotor ¦ It makes the bags dirty
+= Titik berat harus sesuai rencana muat. ¦ The centre of gravity must match the loading plan.
+? Satu alat hilang setelah perawatan pesawat. Tindakannya? ¦ One tool is missing after maintenance. What happens?
++ Pesawat ditahan sampai alat ditemukan ¦ The aircraft is held until it is found
+x Beli alat baru saja ¦ Just buy a new tool
+x Dicatat bulan depan ¦ Note it next month
+= Alat yang tertinggal bisa merusak kendali atau mesin. ¦ A tool left inside can jam controls or damage an engine.
+
+@hotel #b98ad6 #0c2a3e
+n Perhotelan ¦ Accommodation
+j 宿泊
+d Meja depan, melayani tamu, kamar, restoran, dan bahasa sopan. ¦ Front desk, guest service, rooms, restaurant, and polite Japanese.
+e Teori ¦ Theory = Sekitar 30 soal pilihan ¦ About 30 multiple choice
+e Praktik ¦ Practical = Meja depan, tamu, restoran ¦ Front desk, guests, restaurant
+e Lulus ¦ Pass mark = 65% per bagian ¦ 65% in each part
+e Bahasa ¦ Language = JFT-Basic atau N4 ¦ JFT-Basic or N4
+note Ujiannya mencakup empat pekerjaan: meja depan, promosi, melayani tamu, dan pelayanan restoran, ditambah sikap dan keselamatan. Pelajaran di bawah kami susun sendiri mengikuti lingkup resminya. ¦ The exam covers four jobs: front desk, promotion, guest service, and restaurant service, plus manners and safety. We wrote the lessons below ourselves, following the official scope.
+# Sikap dan penampilan ¦ Manners and appearance
+*身だしなみ/midashinami: rambut rapi, kuku pendek, seragam bersih, papan nama terpasang, dan parfum tidak menyengat. ¦ tidy hair, short nails, a clean uniform, a name badge, and no strong perfume.
+Tiga jenis membungkuk: <b>会釈</b> (eshaku) sekitar 15 derajat, <b>敬礼</b> (keirei) sekitar 30 derajat, dan <b>最敬礼</b> (saikeirei) sekitar 45 derajat. ¦ Three bows: <b>会釈</b> (eshaku) about 15 degrees, <b>敬礼</b> (keirei) about 30 degrees, and <b>最敬礼</b> (saikeirei) about 45 degrees.
+Tamu lewat: berhenti, minggir, dan beri salam. Jangan berjalan di antara tamu. ¦ When a guest passes, stop, step aside, and greet them. Do not walk between guests.
+Tunjukkan arah dengan telapak tangan terbuka, bukan satu jari. ¦ Show directions with an open hand, not one finger.
+Informasi tamu, termasuk nomor kamar, tidak boleh diberikan kepada orang lain. ¦ Never give guest information, including the room number, to anyone else.
+# Bahasa sopan ke tamu ¦ Polite language for guests
+*いらっしゃいませ/irasshaimase: selamat datang. ¦ welcome.
+*かしこまりました/kashikomarimashita: baik, saya mengerti. Dipakai saat menerima permintaan, bukan わかった. ¦ certainly. Use it when you accept a request, not わかった.
+*少々お待ちください/shōshō omachi kudasai: mohon tunggu sebentar. ¦ please wait a moment.
+*申し訳ございません/mōshiwake gozaimasen: mohon maaf sebesar-besarnya. ¦ we are very sorry.
+*恐れ入りますが/osoreirimasu ga: maaf merepotkan, dipakai sebelum meminta sesuatu. ¦ I am sorry to trouble you, but… Used before asking for something.
+*ごゆっくりどうぞ/goyukkuri dōzo: silakan menikmati waktu Anda. ¦ please take your time and enjoy.
+# Meja depan ¦ The front desk
+Check-in: beri salam, cocokkan pesanan, minta mengisi kartu tamu (<b>宿泊者名簿</b>), jelaskan fasilitas dan sarapan, lalu berikan kunci. ¦ Check-in: greet, confirm the booking, ask the guest to fill in the register (<b>宿泊者名簿</b>), explain facilities and breakfast, then hand over the key.
+Tamu asing yang tidak tinggal di Jepang harus menunjukkan paspor, dan hotel menyimpan salinannya. ¦ Foreign guests who do not live in Japan must show a passport, and the hotel keeps a copy.
+Check-out: terima kunci, cek tagihan tambahan, bayar, dan ucapkan terima kasih. ¦ Check-out: take the key, check extra charges, take payment, and thank the guest.
+Sebut nomor kamar dengan suara pelan atau tunjuk di kertas, supaya orang lain tidak mendengar. ¦ Say the room number quietly or point to it on paper, so others do not hear it.
+Telepon: angkat sebelum tiga dering, sebutkan nama hotel, dan ulangi pesan yang diterima. ¦ Phone: answer within three rings, give the hotel's name, and repeat the message back.
+# Kamar tamu ¦ Guest rooms
+Ketuk pintu dan sebutkan diri sebelum masuk, walaupun kamar terlihat kosong. ¦ Knock and say who you are before you enter, even if the room looks empty.
+Urutan umum: buka jendela, ambil sampah dan linen kotor, bersihkan kamar mandi, rapikan tempat tidur, lap debu, sedot lantai, lalu cek perlengkapan. ¦ Usual order: open the window, remove rubbish and used linen, clean the bathroom, make the bed, dust, vacuum, then check the amenities.
+Barang tamu tidak dipindah sembarangan. Barang tertinggal dicatat: tempat, waktu, dan nomor kamar. ¦ Do not move guests' belongings. Record lost property with place, time, and room number.
+Tanda <b>起こさないでください</b> berarti jangan ganggu, jadi jangan masuk. ¦ The sign <b>起こさないでください</b> means do not disturb, so do not go in.
+# Penginapan Jepang dan pemandian ¦ Japanese inns and baths
+*旅館/ryokan: penginapan bergaya Jepang dengan tatami, futon, dan biasanya makan malam. ¦ a Japanese-style inn with tatami, futon, and usually dinner.
+Alas kaki dan sandal dilepas sebelum menginjak tatami. ¦ Take off shoes and slippers before stepping on tatami.
+*温泉/onsen: pemandian air panas. Jelaskan ke tamu: bilas badan dulu, handuk tidak masuk ke bak, dan tanpa pakaian renang. ¦ a hot spring. Tell guests to wash first, keep towels out of the water, and not to wear swimwear.
+*浴衣/yukata: dipakai dengan sisi kiri di atas sisi kanan. Sebaliknya untuk orang meninggal. ¦ worn with the left side over the right. The other way round is for the dead.
+# Pelayanan restoran ¦ Restaurant service
+Antar tamu ke meja, tarik kursi, lalu berikan menu. Tanyakan alergi dan pantangan makanan. ¦ Take guests to the table, pull out the chair, and hand over the menu. Ask about allergies and food they cannot eat.
+Jangan memegang bibir gelas atau bagian sendok yang masuk mulut. ¦ Do not touch the rim of a glass or the end of a spoon that goes in the mouth.
+Tamu halal atau vegetarian: jangan menebak. Tanyakan ke dapur, termasuk kaldu dan mirin. ¦ Halal or vegetarian guests: do not guess. Ask the kitchen, including about stock and mirin.
+Susunan makanan Jepang: nasi di kiri depan, sup di kanan depan. ¦ Japanese table setting: rice at the front left, soup at the front right.
+# Promosi, keluhan, dan darurat ¦ Promotion, complaints, and emergencies
+*企画・広報/kikaku, kōhō: membuat paket menginap dan mempromosikannya lewat situs, media sosial, dan agen perjalanan. ¦ creating stay plans and promoting them through websites, social media, and travel agents.
+Keluhan: minta maaf, dengarkan sampai habis, catat, lapor ke atasan, dan sampaikan tindak lanjutnya. Jangan membantah. ¦ Complaints: apologise, listen to the end, take notes, report to your supervisor, and tell the guest what will happen. Do not argue.
+Kebakaran: beri tahu dengan suara keras, telepon 119, dan arahkan tamu lewat tangga darurat. Jangan memakai lift. ¦ Fire: shout a warning, call 119, and lead guests down the emergency stairs. Do not use the lift.
+Tamu sakit mendadak: jangan ditinggal sendiri, panggil atasan, dan telepon 119 kalau parah. ¦ Guest suddenly ill: do not leave them alone, call your supervisor, and dial 119 if it is serious.
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://www.moj.go.jp/isa/content/930005145.pdf | Panduan ujian resmi (PDF, Jepang) ¦ Official exam guidelines (PDF, Japanese)
+L https://www.moj.go.jp/isa/applications/ssw/nyuukokukanri01_00135.html | Daftar semua ujian SSW di situs Imigrasi (Jepang) ¦ List of all SSW exams on the Immigration site (Japanese)
+v 予約|よやく|yoyaku|reservasi ¦ reservation
+v 宿泊|しゅくはく|shukuhaku|menginap ¦ stay
+v 客室|きゃくしつ|kyakushitsu|kamar tamu ¦ guest room
+v 満室|まんしつ|manshitsu|kamar penuh ¦ fully booked
+v 空室|くうしつ|kūshitsu|kamar kosong ¦ vacant room
+v 鍵|かぎ|kagi|kunci ¦ key
+v 朝食付き|ちょうしょくつき|chōshoku-tsuki|termasuk sarapan ¦ breakfast included
+v 素泊まり|すどまり|sudomari|menginap tanpa makan ¦ room only
+v 布団|ふとん|futon|kasur lipat Jepang ¦ futon
+v 案内|あんない|annai|mengantar, memandu ¦ guidance
+v 領収書|りょうしゅうしょ|ryōshūsho|kuitansi ¦ receipt
+v 荷物預かり|にもつあずかり|nimotsu azukari|penitipan barang ¦ luggage storage
+v 非常口|ひじょうぐち|hijōguchi|pintu darurat ¦ emergency exit
+v 苦情|くじょう|kujō|keluhan ¦ complaint
+v 忘れ物|わすれもの|wasuremono|barang tertinggal ¦ lost property
+? Seseorang menelepon dan menanyakan nomor kamar seorang tamu. Kamu? ¦ Someone phones and asks for a guest's room number. What do you do?
++ Tidak memberitahukannya ¦ Do not tell them
+x Memberitahukannya ¦ Tell them
+x Memberitahukan kalau suaranya sopan ¦ Tell them if they sound polite
+= Informasi tamu wajib dijaga. ¦ Guest information must be protected.
+? Tamu meminta handuk tambahan. Jawaban yang sopan? ¦ A guest asks for an extra towel. What is the polite reply?
++ かしこまりました
+x わかった
+x ちょっと待って
+= かしこまりました adalah bentuk sopan untuk menerima permintaan. ¦ かしこまりました is the polite way to accept a request.
+? Kebakaran di hotel. Tamu diarahkan lewat mana? ¦ There is a fire in the hotel. Which way do you send guests?
++ Tangga darurat ¦ Emergency stairs
+x Lift ¦ The lift
+x Tunggu di kamar masing-masing ¦ They wait in their rooms
+= Lift bisa berhenti atau terisi asap. ¦ A lift can stop or fill with smoke.
+? Cara memakai yukata yang benar? ¦ How is a yukata worn correctly?
++ Sisi kiri di atas ¦ Left side on top
+x Sisi kanan di atas ¦ Right side on top
+x Bebas ¦ Either way
+= Sisi kanan di atas dipakai untuk orang meninggal. ¦ Right over left is for the dead.
+? Membungkuk paling dalam, untuk minta maaf, disebut? ¦ What is the deepest bow, used for apologies?
++ 最敬礼
+x 会釈
+x 敬礼
+= 最敬礼 sekitar 45 derajat. ¦ 最敬礼 is about 45 degrees.
+? 「素泊まり」 artinya? ¦ What does 「素泊まり」 mean?
++ Menginap tanpa makan ¦ Room only, no meals
+x Menginap dengan sarapan ¦ Bed and breakfast
+x Kamar penuh ¦ Fully booked
+= 素泊まり hanya kamar, tidak termasuk makanan. ¦ 素泊まり is the room only, without meals.
+? Kamar terlihat kosong dan kamu mau membersihkannya. Langkah pertama? ¦ A room looks empty and you want to clean it. What comes first?
++ Ketuk dan sebutkan diri ¦ Knock and say who you are
+x Langsung masuk ¦ Walk straight in
+x Menelepon polisi ¦ Call the police
+= Tamu mungkin masih di dalam. ¦ The guest may still be inside.
+? Letak nasi dan sup pada susunan makanan Jepang? ¦ Where do rice and soup go in a Japanese setting?
++ Nasi kiri, sup kanan ¦ Rice left, soup right
+x Nasi kanan, sup kiri ¦ Rice right, soup left
+x Keduanya di tengah ¦ Both in the middle
+= Dilihat dari sisi tamu. ¦ Seen from the guest's side.
+
+@sopir #1f7d70 #fff
+n Angkutan mobil (sopir) ¦ Road transport (drivers)
+j 自動車運送業
+d Truk, taksi, dan bus: aturan jalan, bongkar muat, dan melayani penumpang. ¦ Truck, taxi, and bus: road rules, loading, and passenger service.
+e Teori ¦ Theory = 30 soal benar/salah ¦ 30 true/false
+e Praktik ¦ Practical = 20 soal pilihan ¦ 20 multiple choice
+e Waktu total ¦ Total time = 80 menit ¦ 80 minutes
+e Lulus ¦ Pass mark = 60% per bagian ¦ 60% in each part
+note Pilih truk, taksi, atau bus. Kamu juga butuh SIM Jepang yang sesuai: truk memakai SIM kelas 1, taksi dan bus memakai SIM kelas 2 (第二種免許). Taksi dan bus mensyaratkan bahasa Jepang lebih tinggi dari truk; cek syarat terbarunya. Pelajaran di bawah kami susun sendiri mengikuti lingkup resminya. ¦ Choose truck, taxi, or bus. You also need the right Japanese licence: class 1 for trucks, class 2 (第二種免許) for taxis and buses. Taxis and buses ask for a higher level of Japanese than trucks; check the latest rules. We wrote the lessons below ourselves, following the official scope.
+# Sebelum dan sesudah jalan ¦ Before and after driving
+*点呼/tenko: laporan tatap muka sebelum dan sesudah bertugas: kondisi badan, alkohol, kendaraan, dan rute. ¦ a roll call before and after duty: your health, alcohol, the vehicle, and the route.
+Pemeriksaan alkohol dengan alat wajib. Alkohol sedikit pun berarti tidak boleh mengemudi. ¦ An alcohol check with a device is required. Any trace of alcohol means you may not drive.
+*日常点検/nichijō tenken: cek ban, mur roda, rem, lampu, oli, dan kaca sebelum berangkat. ¦ check tyres, wheel nuts, brakes, lights, oil, and mirrors before you leave.
+*運転日報/unten nippō: catatan harian: jam, jarak, tempat istirahat, dan kejadian. ¦ the daily log: times, distance, rest stops, and anything that happened.
+Kurang tidur atau sakit: katakan saat 点呼. Jangan memaksakan diri. ¦ If you slept badly or feel ill, say so at the 点呼. Do not push yourself.
+# Aturan jalan di Jepang ¦ Japanese road rules
+Kendaraan berjalan di <b>kiri</b>, sama seperti di Indonesia. ¦ Traffic drives on the <b>left</b>.
+*一時停止/ichiji teishi: tanda segitiga terbalik merah bertuliskan 止まれ. Berhenti penuh di garis, bukan hanya pelan. ¦ the red upside-down triangle reading 止まれ. Stop completely at the line, not just slow down.
+Batas umum tanpa rambu di jalan biasa 60 km/jam. Mulai September 2026, jalan sempit tanpa garis tengah dibatasi 30 km/jam. ¦ The general limit on ordinary roads without signs is 60 km/h. Since September 2026, narrow roads with no centre line are limited to 30 km/h.
+Pejalan kaki di zebra cross selalu didahulukan. Kalau ada yang mau menyeberang, berhenti. ¦ Pedestrians at a crossing always come first. If someone is about to cross, stop.
+Memegang ponsel saat mengemudi dilarang dan dendanya berat. ¦ Holding a phone while driving is banned and heavily fined.
+Belok kiri: awas sepeda dan motor di titik buta (<b>巻き込み</b>). ¦ Turning left: watch for bikes in your blind spot (<b>巻き込み</b>).
+# Jarak berhenti dan jam kerja ¦ Stopping distance and working hours
+Jarak berhenti = jarak reaksi (空走距離) + jarak pengereman (制動距離). ¦ Stopping distance = reaction distance (空走距離) + braking distance (制動距離).
+Kecepatan dua kali lipat membuat jarak pengereman sekitar empat kali lipat. ¦ Doubling your speed makes the braking distance about four times longer.
+Jalan basah, muatan berat, dan ban aus membuat jarak berhenti lebih panjang. ¦ Wet roads, heavy loads, and worn tyres all make it longer.
+Sopir truk: setelah mengemudi 4 jam, istirahat minimal 30 menit. ¦ Truck drivers: after 4 hours of driving, rest for at least 30 minutes.
+Turunan panjang: pakai rem mesin. Kalau rem kaki terus dipakai, rem bisa kepanasan dan tidak menggigit. ¦ Long downhill: use engine braking. If you keep using the foot brake it can overheat and stop working.
+# Truk: bongkar muat ¦ Trucks: loading
+*最大積載量/saidai sekisairyō: muatan maksimum yang tertulis di kendaraan. Melebihi berarti <b>過積載</b>, melanggar hukum. ¦ the maximum load shown on the vehicle. Going over it is <b>過積載</b> (overloading) and against the law.
+Letakkan muatan rata di tengah, yang berat di bawah, lalu ikat. Muatan miring membuat truk mudah terguling. ¦ Spread the load evenly around the centre, heavy items at the bottom, then tie it down. A lopsided load makes the truck tip over easily.
+Periksa ikatan lagi setelah jalan beberapa saat dan di setiap tempat istirahat. ¦ Check the ropes again after driving for a while and at each rest stop.
+Pakai helm saat naik ke bak, dan jangan melompat turun. ¦ Wear a helmet when you climb on the truck bed, and do not jump down.
+Pasang rem parkir dan ganjal roda sebelum bongkar muat. ¦ Set the parking brake and chock the wheels before loading or unloading.
+# Taksi dan bus: melayani penumpang ¦ Taxi and bus: serving passengers
+Taksi: ulangi tujuan dan pastikan rute, “<b>〜までですね</b>”. Pintu kiri belakang dibuka dan ditutup sopir. ¦ Taxi: repeat the destination and confirm the route, “<b>〜までですね</b>”. The driver opens and closes the rear left door.
+Pastikan penumpang memakai sabuk pengaman: <b>シートベルトをお締めください</b>. ¦ Make sure passengers wear seat belts: <b>シートベルトをお締めください</b>.
+Bus: jangan jalan sebelum penumpang duduk atau berpegangan. Umumkan “<b>発車します</b>” (berangkat). ¦ Bus: do not move until passengers are seated or holding on. Announce “<b>発車します</b>” (we are leaving).
+Kursi roda: turunkan ramp, kunci rem, ikat, lalu beri tahu sebelum bergerak. ¦ Wheelchair: lower the ramp, lock its brakes, strap it in, and say so before you move.
+Sebelum pulang, cek tempat duduk untuk barang tertinggal dan orang yang tertidur. ¦ Before finishing, check the seats for lost property and anyone asleep.
+# Kalau terjadi kecelakaan ¦ If there is an accident
+Urutan: berhenti, tolong korban, telepon <b>119</b>, cegah kecelakaan susulan, lapor polisi <b>110</b>, lalu hubungi perusahaan. ¦ Order: stop, help the injured, call <b>119</b>, prevent a second accident, report to the police on <b>110</b>, then contact the company.
+Pergi dari lokasi adalah tabrak lari (<b>ひき逃げ</b>), pelanggaran berat. ¦ Leaving the scene is a hit and run (<b>ひき逃げ</b>), a serious crime.
+Mogok di jalan tol: nyalakan lampu hazard, pasang segitiga, lalu tunggu di balik pagar pembatas, bukan di dalam mobil. ¦ Breakdown on an expressway: put on hazard lights, set out the triangle, and wait behind the guard rail, not in the car.
+Kecelakaan kecil pun wajib dilaporkan ke polisi. ¦ Even small accidents must be reported to the police.
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://www.moj.go.jp/isa/content/001428721.pdf | Panduan ujian resmi (PDF, Jepang) ¦ Official exam guidelines (PDF, Japanese)
+L https://www.moj.go.jp/isa/applications/ssw/nyuukokukanri01_00135.html | Daftar semua ujian SSW di situs Imigrasi (Jepang) ¦ List of all SSW exams on the Immigration site (Japanese)
+v 運転手|うんてんしゅ|untenshu|sopir ¦ driver
+v 免許|めんきょ|menkyo|SIM, izin ¦ licence
+v 乗客|じょうきゃく|jōkyaku|penumpang ¦ passenger
+v 荷台|にだい|nidai|bak truk ¦ truck bed
+v 過積載|かせきさい|kasekisai|kelebihan muatan ¦ overloading
+v 休憩|きゅうけい|kyūkei|istirahat ¦ rest, break
+v 交差点|こうさてん|kōsaten|persimpangan ¦ junction
+v 信号|しんごう|shingō|lampu lalu lintas ¦ traffic light
+v 渋滞|じゅうたい|jūtai|macet ¦ traffic jam
+v 高速道路|こうそくどうろ|kōsoku dōro|jalan tol ¦ expressway
+v 徐行|じょこう|jokō|jalan pelan ¦ go slowly
+v 追越し|おいこし|oikoshi|menyalip ¦ overtaking
+v 車間距離|しゃかんきょり|shakan kyori|jarak antar kendaraan ¦ distance between vehicles
+v 配達|はいたつ|haitatsu|pengantaran ¦ delivery
+v 運賃|うんちん|unchin|ongkos ¦ fare
+? Tanda 止まれ. Apa yang dilakukan? ¦ You see a 止まれ sign. What do you do?
++ Berhenti penuh ¦ Stop completely
+x Pelan saja ¦ Just slow down
+x Membunyikan klakson dan jalan ¦ Sound the horn and drive on
+= Roda harus benar-benar berhenti di garis. ¦ The wheels must stop fully at the line.
+? Kecepatan naik dari 30 ke 60 km/jam. Jarak pengereman menjadi? ¦ Speed goes from 30 to 60 km/h. The braking distance becomes?
++ Sekitar 4 kali ¦ About 4 times longer
+x Sekitar 2 kali ¦ About twice as long
+x Tetap sama ¦ The same
+= Jarak pengereman sebanding dengan kuadrat kecepatan. ¦ Braking distance grows with the square of the speed.
+? Saat 点呼 terdeteksi sedikit alkohol. Kamu? ¦ A little alcohol shows up at the 点呼. What happens?
++ Tidak boleh mengemudi ¦ You may not drive
+x Boleh mengemudi pelan ¦ You may drive slowly
+x Boleh setelah minum kopi ¦ You may after a coffee
+= Kopi tidak menghilangkan alkohol. ¦ Coffee does not remove alcohol.
+? Truk dengan muatan maksimum 4.000 kg memuat 80 dus @ 55 kg. Hasilnya? ¦ A truck with a 4,000 kg limit carries 80 boxes of 55 kg. What is the result?
++ Kelebihan muatan ¦ It is overloaded
+x Masih aman ¦ It is within the limit
+x Tepat batas ¦ It is exactly at the limit
+= 80 × 55 = 4.400 kg, lebih 400 kg. ¦ 80 × 55 = 4,400 kg, which is 400 kg over.
+? Setelah mengemudi truk 4 jam, istirahat minimal? ¦ After driving a truck for 4 hours, you rest for at least?
++ 30 menit ¦ 30 minutes
+x 5 menit ¦ 5 minutes
+x Tidak perlu ¦ No rest needed
+= Aturan sopir truk: 30 menit setelah 4 jam mengemudi. ¦ The rule for truck drivers: 30 minutes after 4 hours of driving.
+? Kamu menabrak sepeda. Yang pertama dilakukan? ¦ You hit a cyclist. What do you do first?
++ Berhenti dan menolong korban ¦ Stop and help the injured person
+x Menelepon bos lalu jalan lagi ¦ Call your boss and drive on
+x Memotret mobilmu ¦ Take photos of your car
+= Menolong korban adalah kewajiban pertama. ¦ Helping the injured is your first duty.
+? Mogok di jalan tol. Tempat menunggu yang aman? ¦ You break down on an expressway. Where is it safe to wait?
++ Di balik pagar pembatas ¦ Behind the guard rail
+x Di dalam mobil ¦ Inside the car
+x Di belakang mobil ¦ Behind the car
+= Mobil yang berhenti sering ditabrak dari belakang. ¦ Stopped cars are often hit from behind.
+? Taksi dan bus butuh SIM apa? ¦ What licence do taxis and buses need?
++ 第二種免許
+x 第一種免許
+x SIM internasional saja ¦ Only an international permit
+= Mengangkut penumpang berbayar butuh SIM kelas 2. ¦ Carrying paying passengers needs a class 2 licence.

@@ -1012,3 +1012,24 @@
 1094|Choisissez votre langue
 1095|S'inscrire ou se connecter avec Google
 1096|Le compte n'a pas encore été supprimé.
+1097|Outils, parties du bâtiment, ordre des travaux et sécurité sur le chantier.
+1187|Machines, mesures, contrôle qualité, bases d’électricité et sécurité en usine.
+1273|Soudage, peinture, parties du navire et dangers des espaces confinés.
+1347|Moteur, freins, électricité et contrôle d’une voiture en toute sécurité.
+1431|Assistance au sol, bagages, zones de danger et maintenance des avions.
+1523|Réception, service aux clients, chambres, restaurant et japonais poli.
+1613|Camion, taxi et bus : code de la route, chargement et service aux passagers.
+1708|Voie, électricité, trains et personnel de gare, avec la sécurité avant tout.
+1787|Pêche, élevage de poissons, conservation de la fraîcheur et sécurité en mer.
+1874|Plantation, entretien, abattage et utilisation sûre de la tronçonneuse.
+1947|Types de bois, séchage, machines de scierie et sécurité.
+2020|Tri, lavage, repassage et contrôle du linge d’hôtels et d’hôpitaux.
+2091|Tri des déchets, machines, objets dangereux et prévention des incendies.
+1138|Manuels et sources officiels
+2460|Note minimale
+1616|Durée totale
+2023|Format de l’examen
+2024|Pas encore trouvé
+2022|Nouveau domaine, janvier 2026
+2660|Sur cette page
+2661|Certaines nouvelles leçons de cette page sont encore en anglais. La traduction suivra.

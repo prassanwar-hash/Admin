@@ -1011,3 +1011,24 @@
 1094|Chọn ngôn ngữ của bạn
 1095|Đăng ký hoặc đăng nhập bằng Google
 1096|Tài khoản chưa được xóa.
+1097|Dụng cụ, các bộ phận công trình, trình tự thi công và an toàn tại công trường.
+1187|Máy móc, đo lường, kiểm soát chất lượng, điện cơ bản và an toàn nhà máy.
+1273|Hàn, sơn, các bộ phận của tàu và nguy hiểm trong không gian kín.
+1347|Động cơ, phanh, hệ thống điện và cách kiểm tra xe an toàn.
+1431|Phục vụ mặt đất, hành lý, khu vực nguy hiểm và bảo dưỡng máy bay.
+1523|Lễ tân, phục vụ khách, phòng, nhà hàng và tiếng Nhật lịch sự.
+1613|Xe tải, taxi và xe buýt: luật giao thông, xếp dỡ và phục vụ hành khách.
+1708|Đường ray, điện, toa tàu và nhân viên ga, với an toàn là trọng tâm.
+1787|Đánh bắt cá, nuôi trồng, giữ độ tươi và an toàn trên biển.
+1874|Trồng, chăm sóc, chặt cây và dùng cưa xích an toàn.
+1947|Các loại gỗ, sấy khô, máy cưa và an toàn trong xưởng gỗ.
+2020|Phân loại, giặt, ủi và kiểm tra đồ vải của khách sạn và bệnh viện.
+2091|Phân loại rác, máy xử lý, vật nguy hiểm và phòng cháy.
+1138|Sách và nguồn chính thức
+2460|Điểm đỗ
+1616|Tổng thời gian
+2023|Hình thức thi
+2024|Chưa tìm thấy
+2022|Ngành mới, tháng 1 năm 2026
+2660|Nội dung trang này
+2661|Một số bài mới trên trang này vẫn bằng tiếng Anh. Bản dịch sẽ được bổ sung sau.

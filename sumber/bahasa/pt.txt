@@ -1011,3 +1011,24 @@
 1094|Escolha seu idioma
 1095|Cadastrar ou entrar com Google
 1096|A conta ainda não foi excluída.
+1097|Ferramentas, partes da construção, ordem do trabalho e segurança na obra.
+1187|Máquinas, medição, controle de qualidade, elétrica básica e segurança na fábrica.
+1273|Soldagem, pintura, partes do navio e perigos em espaços confinados.
+1347|Motor, freios, parte elétrica e como inspecionar o carro com segurança.
+1431|Serviços de solo, bagagem, áreas de perigo e manutenção de aeronaves.
+1523|Recepção, atendimento, quartos, restaurante e japonês formal.
+1613|Caminhão, táxi e ônibus: regras de trânsito, carga e atendimento a passageiros.
+1708|Trilhos, elétrica, trens e equipe da estação, com a segurança em primeiro lugar.
+1787|Pesca, criação de peixes, conservação do frescor e segurança no mar.
+1874|Plantio, cuidado, corte de árvores e uso seguro da motosserra.
+1947|Tipos de madeira, secagem, máquinas de serraria e segurança.
+2020|Separar, lavar, passar e conferir roupas de hotéis e hospitais.
+2091|Separação de resíduos, máquinas, itens perigosos e prevenção de incêndios.
+1138|Livros e fontes oficiais
+2460|Nota mínima
+1616|Tempo total
+2023|Formato da prova
+2024|Ainda não encontrado
+2022|Área nova, janeiro de 2026
+2660|Nesta página
+2661|Algumas lições novas desta página ainda estão em inglês. A tradução virá depois.

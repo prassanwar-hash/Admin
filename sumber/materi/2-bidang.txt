@@ -1,0 +1,526 @@
+@kereta #5b6fc0 #fff
+n Kereta api ¦ Railway
+j 鉄道
+d Rel, listrik, kereta, dan petugas stasiun, dengan keselamatan sebagai inti. ¦ Track, electrics, rolling stock, and station staff, with safety at the centre.
+e Teori ¦ Theory = 30 soal ¦ 30 questions
+e Praktik ¦ Practical = 20 soal ¦ 20 questions
+e Waktu total ¦ Total time = 80 menit ¦ 80 minutes
+e Lulus ¦ Pass mark = 65% per bagian ¦ 65% in each part
+note Pilih satu dari lima: perawatan rel (軌道整備), perawatan listrik (電気設備整備), perawatan kereta (車両整備), pembuatan kereta (車両製造), atau petugas operasi dan stasiun (運輸係員). Untuk petugas operasi, syarat bahasa Jepangnya lebih tinggi; cek syarat terbarunya. Pelajaran di bawah kami susun sendiri mengikuti jenis pekerjaannya. ¦ Choose one of five: track maintenance (軌道整備), electrical maintenance (電気設備整備), rolling stock maintenance (車両整備), rolling stock manufacturing (車両製造), or transport staff (運輸係員). Transport staff need a higher level of Japanese; check the latest rules. We wrote the lessons below ourselves, based on each type of work.
+# Rel dan jalur ¦ Rails and track
+*レール/rēru: rel. <b>まくらぎ</b> (makuragi) adalah bantalan di bawahnya, dan <b>バラスト</b> (barasuto) batu kerikil penyangganya. ¦ rail. <b>まくらぎ</b> (makuragi) are the sleepers beneath it, and <b>バラスト</b> (barasuto) is the crushed stone that supports them.
+*軌間/kikan: jarak antara dua rel. Banyak jalur biasa 1.067 mm, sedangkan Shinkansen 1.435 mm. ¦ gauge, the distance between the rails. Many ordinary lines use 1,067 mm; the Shinkansen uses 1,435 mm.
+*分岐器/bunkiki: wesel, untuk memindahkan kereta ke jalur lain. Jangan menginjaknya, karena bisa bergerak tiba-tiba. ¦ points, which move a train to another track. Never step on them; they can move suddenly.
+Rel memuai saat panas dan bisa melengkung, jadi celah sambungan (遊間) diperiksa. ¦ Rails expand in the heat and can buckle, so joint gaps (遊間) are checked.
+Kerikil dipadatkan supaya ketinggian rel kembali rata (つき固め). ¦ The stone is tamped to bring the track back to level (つき固め).
+# Bekerja di dekat jalur ¦ Working near the track
+*列車見張員/ressha miharin: pengawas yang khusus memperhatikan kereta datang dan memberi tanda. Ia tidak mengerjakan hal lain. ¦ the lookout, who only watches for trains and gives the signal. They do no other work.
+Saat tanda bahaya diberikan: hentikan kerja, bawa semua alat, dan pindah ke tempat aman (<b>待避</b>, taihi). ¦ When the warning comes: stop work, take all tools, and move to a safe place (<b>待避</b>, taihi).
+Jangan masuk jalur tanpa izin walaupun terlihat tidak ada kereta. ¦ Never enter the track without permission, even if you see no train.
+Sebelum menyeberang jalur: berhenti, tunjuk kiri dan kanan, lalu ucapkan “<b>右よし、左よし</b>”. ¦ Before crossing a track: stop, point right and left, and say “<b>右よし、左よし</b>”.
+Setelah selesai, hitung alat. Satu kunci yang tertinggal di rel bisa membuat kereta anjlok. ¦ When finished, count your tools. One spanner left on the rail can derail a train.
+# Listrik kereta ¦ Railway electrics
+*架線/kasen: kabel listrik di atas rel. Tegangannya bisa 1.500 V DC atau 20.000 V AC; Shinkansen 25.000 V AC. ¦ the overhead wire. It can carry 1,500 V DC or 20,000 V AC; the Shinkansen uses 25,000 V AC.
+Tegangan tinggi bisa menyetrum tanpa disentuh, cukup dengan mendekat. Benda panjang seperti tangga berbahaya. ¦ High voltage can shock you without contact, just by coming close. Long objects such as ladders are dangerous.
+Urutan aman: putuskan listrik, periksa dengan alat bahwa sudah mati (検電), pasang pembumian (接地), baru bekerja. ¦ Safe order: cut the power, test that it is off (検電), fit the earth (接地), and only then work.
+*信号/shingō: sinyal. Merah berhenti, kuning hati-hati, hijau jalan. Kalau sinyal rusak, anggap berhenti. ¦ signals. Red is stop, yellow is caution, green is go. If a signal fails, treat it as stop.
+# Kereta dan pemeriksaannya ¦ Rolling stock and its checks
+*台車/daisha: di kereta api berarti bogie, rangka roda dan gandar. Di gudang kata yang sama berarti troli. ¦ on a railway this is the bogie, the frame with wheels and axles. In a warehouse the same word means a trolley.
+*パンタグラフ/pantagurafu: alat di atap yang mengambil listrik dari kabel. ¦ the roof device that takes power from the overhead wire.
+*制輪子/seirinshi: kampas rem yang menekan roda. Diperiksa ketebalannya. ¦ the brake block that presses on the wheel. Its thickness is checked.
+Roda diperiksa keausan, retak, dan bagian yang rata (フラット) akibat roda terkunci. ¦ Wheels are checked for wear, cracks, and flat spots (フラット) caused by locked wheels.
+Baut diberi garis tanda (<b>合いマーク</b>). Kalau garisnya bergeser, bautnya longgar. ¦ Bolts get an alignment mark (<b>合いマーク</b>). If the line has shifted, the bolt is loose.
+# Petugas stasiun dan kereta ¦ Station and train staff
+Umumkan kedatangan: <b>電車がまいります。黄色い線の内側へお下がりください</b> (kereta akan tiba, mohon mundur ke belakang garis kuning). ¦ Announce arrivals: <b>電車がまいります。黄色い線の内側へお下がりください</b> (a train is coming; please stand behind the yellow line).
+Orang jatuh ke jalur: tekan tombol <b>非常停止ボタン</b> dulu. Jangan ikut turun. ¦ Someone falls on the track: press the <b>非常停止ボタン</b> (emergency stop button) first. Do not go down after them.
+Barang jatuh ke jalur: petugas mengambil dengan alat penjepit, setelah memastikan aman. ¦ Item dropped on the track: staff pick it up with a grabber once it is safe.
+Penumpang kursi roda: siapkan papan ramp dan beri tahu stasiun tujuan. ¦ Wheelchair users: bring the ramp and tell the destination station.
+Kereta terlambat: jelaskan alasan, perkiraan waktu, dan jalur pengganti. ¦ When trains are late: explain why, for how long, and which other line to use.
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://www.moj.go.jp/isa/content/001435333.pdf | Panduan ujian perawatan rel (PDF, Jepang) ¦ Track maintenance exam guidelines (PDF, Japanese)
+L https://www.moj.go.jp/isa/content/001435330.pdf | Panduan ujian perawatan listrik (PDF, Jepang) ¦ Electrical maintenance exam guidelines (PDF, Japanese)
+L https://www.moj.go.jp/isa/content/001435331.pdf | Panduan ujian perawatan kereta (PDF, Jepang) ¦ Rolling stock maintenance exam guidelines (PDF, Japanese)
+L https://www.moj.go.jp/isa/content/001435332.pdf | Panduan ujian pembuatan kereta (PDF, Jepang) ¦ Rolling stock manufacturing exam guidelines (PDF, Japanese)
+L https://www.moj.go.jp/isa/content/001435334.pdf | Panduan ujian petugas operasi (PDF, Jepang) ¦ Transport staff exam guidelines (PDF, Japanese)
+v 線路|せんろ|senro|jalur kereta ¦ railway track
+v 駅|えき|eki|stasiun ¦ station
+v 電車|でんしゃ|densha|kereta listrik ¦ electric train
+v 踏切|ふみきり|fumikiri|perlintasan kereta ¦ level crossing
+v 車両|しゃりょう|sharyō|gerbong, kendaraan rel ¦ carriage, rolling stock
+v 車輪|しゃりん|sharin|roda ¦ wheel
+v 架線|かせん|kasen|kabel listrik atas ¦ overhead wire
+v 停電|ていでん|teiden|listrik mati ¦ power cut
+v 待避|たいひ|taihi|menyingkir ke tempat aman ¦ moving clear to safety
+v 終電|しゅうでん|shūden|kereta terakhir ¦ last train
+v 乗り換え|のりかえ|norikae|pindah kereta ¦ change of trains
+v 運休|うんきゅう|unkyū|tidak beroperasi ¦ service cancelled
+v 脱線|だっせん|dassen|anjlok ¦ derailment
+v 車掌|しゃしょう|shashō|kondektur ¦ conductor
+? Orang jatuh ke jalur. Tindakan pertama petugas? ¦ Someone falls on the track. What do staff do first?
++ Tekan tombol berhenti darurat ¦ Press the emergency stop button
+x Turun menolong ¦ Climb down to help
+x Mengumumkan keterlambatan ¦ Announce a delay
+= Kereta harus dihentikan dulu sebelum siapa pun turun. ¦ Trains must be stopped before anyone goes down.
+? Tugas 列車見張員? ¦ What does a 列車見張員 do?
++ Hanya mengawasi kereta datang ¦ Only watch for trains
+x Mengawasi sambil ikut bekerja ¦ Watch while also working
+x Menjual tiket ¦ Sell tickets
+= Kalau ikut bekerja, perhatiannya terbagi. ¦ Doing other work would divide their attention.
+? Setelah listrik diputus, langkah berikutnya? ¦ After the power is cut, what comes next?
++ Periksa dengan alat bahwa sudah mati ¦ Test that it is off
+x Langsung pegang kabel ¦ Touch the wire
+x Panggil kereta ¦ Call the train
+= Urutannya putus, cek (検電), bumikan (接地), baru kerja. ¦ The order is cut, test (検電), earth (接地), then work.
+? Garis tanda pada baut bergeser. Artinya? ¦ The alignment mark on a bolt has shifted. What does it mean?
++ Baut longgar ¦ The bolt is loose
+x Baut terlalu kuat ¦ The bolt is too tight
+x Baut baru ¦ The bolt is new
+= 合いマーク dipakai untuk melihat baut yang bergerak. ¦ 合いマーク shows when a bolt has moved.
+? Lebar rel Shinkansen? ¦ What is the Shinkansen's track gauge?
++ 1.435 mm ¦ 1,435 mm
+x 1.067 mm ¦ 1,067 mm
+x 2.000 mm ¦ 2,000 mm
+= Banyak jalur biasa memakai 1.067 mm. ¦ Many ordinary lines use 1,067 mm.
+? Kenapa wesel tidak boleh diinjak? ¦ Why must you not step on points?
++ Bisa bergerak dan menjepit kaki ¦ They can move and trap your foot
+x Bisa kotor ¦ They can get dirty
+x Berbunyi keras ¦ They make a loud noise
+= Wesel digerakkan dari jauh tanpa peringatan. ¦ Points are moved remotely without warning.
+
+@perikanan #2b6cb0 #fff
+n Perikanan ¦ Fishery
+j 漁業
+d Menangkap ikan, budidaya, menjaga kesegaran, dan keselamatan di laut. ¦ Catching fish, fish farming, keeping fish fresh, and safety at sea.
+e Teori ¦ Theory = Benar atau salah ¦ True or false
+e Praktik ¦ Practical = Pilihan, dengan gambar ¦ Multiple choice with pictures
+e Lulus tangkap ¦ Fishing pass = 65% gabungan ¦ 65% combined
+e Lulus budidaya ¦ Farming pass = 74% gabungan ¦ 74% combined
+note Pilih penangkapan (漁業) atau budidaya (養殖業). Contoh soal resminya ditulis dengan hiragana, dan bagian praktiknya meminta kamu mengenali ikan dari foto. Jadi hafalkan nama ikan bersama gambarnya. Pelajaran di bawah kami susun sendiri mengikuti lingkup resminya. ¦ Choose fishing (漁業) or aquaculture (養殖業). The official sample questions are written in hiragana, and the practical part asks you to recognise fish from photos, so learn fish names together with pictures. We wrote the lessons below ourselves, following the official scope.
+# Jenis penangkapan ¦ Types of fishing
+*沿岸漁業/engan gyogyō: di dekat pantai dengan perahu kecil, biasanya pulang hari itu juga. ¦ coastal fishing from small boats, usually returning the same day.
+*沖合漁業/okiai gyogyō: lebih jauh ke tengah, beberapa hari. <b>遠洋漁業</b> (en'yō gyogyō) di laut jauh, bisa berbulan-bulan. ¦ offshore fishing, for a few days. <b>遠洋漁業</b> (en'yō gyogyō) is distant-water fishing that can last months.
+*底びき網/sokobikiami: pukat dasar, menarik jaring di dasar laut. ¦ a bottom trawl, dragged along the sea floor.
+*まき網/makiami: pukat cincin, melingkari kawanan ikan. ¦ a purse seine, set in a circle around a school of fish.
+*はえ縄/haenawa: rawai, tali panjang dengan banyak mata kail, misalnya untuk tuna. ¦ a longline with many hooks, for example for tuna.
+*定置網/teichiami: jaring tetap yang dipasang di satu tempat dan menunggu ikan masuk. ¦ a set net fixed in one place that waits for fish to swim in.
+*刺し網/sashiami: jaring insang; ikan tersangkut di mata jaringnya. ¦ a gill net; fish get caught in the mesh.
+# Nama ikan yang perlu dikenali ¦ Fish you should recognise
+*まぐろ/maguro: tuna. <b>かつお</b> (katsuo): cakalang, ada garis di perut. ¦ tuna. <b>かつお</b> (katsuo): skipjack, with stripes on its belly.
+*さば/saba: makerel, punggung bermotif garis bergelombang. <b>あじ</b> (aji): ikan kembung/selar dengan sisik keras di samping. ¦ mackerel, with wavy lines on its back. <b>あじ</b> (aji): horse mackerel, with hard scales along its side.
+*いわし/iwashi: sarden, ada titik-titik di samping. <b>さんま</b> (sanma): panjang dan ramping seperti pedang. ¦ sardine, with dots on its side. <b>さんま</b> (sanma): saury, long and thin like a sword.
+*たい/tai: kakap merah Jepang. <b>ぶり</b> (buri): yellowtail, garis kuning di samping. ¦ sea bream, red. <b>ぶり</b> (buri): yellowtail, with a yellow stripe on its side.
+*ひらめ・かれい/hirame, karei: ikan pipih. Dengan perut di bawah, mata hirame umumnya di kiri dan karei di kanan. ¦ flatfish. With the belly down, hirame usually has its eyes on the left and karei on the right.
+*いか・たこ/ika, tako: cumi dan gurita. <b>かに・えび</b> (kani, ebi): kepiting dan udang. ¦ squid and octopus. <b>かに・えび</b> (kani, ebi): crab and prawn.
+# Menjaga kesegaran ¦ Keeping fish fresh
+*鮮度/sendo: kesegaran. Dinginkan secepat mungkin setelah ditangkap. ¦ freshness. Chill the catch as soon as possible.
+*活け締め/ikejime: mematikan ikan dengan cepat, lalu mengeluarkan darahnya (血抜き), supaya tetap segar lebih lama. ¦ killing the fish quickly and bleeding it (血抜き), so it stays fresh longer.
+Ikan segar: mata bening, insang merah cerah, badan kencang, dan tidak bau busuk. ¦ Fresh fish: clear eyes, bright red gills, a firm body, and no bad smell.
+Air es (氷水) mendinginkan lebih cepat dan lebih rata daripada es saja. ¦ Iced water (氷水) chills faster and more evenly than ice alone.
+*選別/senbetsu: memilah menurut jenis, ukuran, dan mutu. Jangan melempar ikan. ¦ sorting by type, size, and quality. Do not throw the fish.
+# Budidaya ¦ Aquaculture
+*海面養殖/kaimen yōshoku: di laut, dengan keramba, tali, atau rakit. <b>陸上養殖</b> (rikujō yōshoku) di kolam buatan di darat. ¦ sea farming with cages, ropes, or rafts. <b>陸上養殖</b> (rikujō yōshoku) uses man-made tanks on land.
+*給餌/kyūji: memberi pakan. Terlalu banyak mengotori air; terlalu sedikit membuat pertumbuhan lambat. ¦ feeding. Too much dirties the water; too little slows growth.
+Periksa setiap hari: suhu air, oksigen, nafsu makan, cara berenang, dan ikan mati. Ikan mati segera diangkat. ¦ Check daily: water temperature, oxygen, appetite, how the fish swim, and any dead fish. Remove dead fish at once.
+*赤潮/akashio: ledakan plankton yang membuat laut kemerahan dan ikan bisa mati. Segera lapor. ¦ red tide, a plankton bloom that turns the sea reddish and can kill fish. Report it at once.
+Tiram (かき), kerang hotate, dan rumput laut nori tidak diberi pakan; mereka tumbuh dari yang ada di laut. ¦ Oysters (かき), scallops, and nori seaweed are not fed; they live on what is in the sea.
+# Keselamatan di kapal ¦ Safety on board
+*救命胴衣/kyūmei dōi: jaket pelampung. Selalu dipakai di geladak. ¦ a life jacket. Always wear it on deck.
+Jangan berdiri di dalam lingkaran tali atau jaring yang sedang turun; kaki bisa terseret ke laut. ¦ Never stand inside a loop of rope or a net going out; it can drag you into the sea.
+Jangan berdiri segaris dengan tali yang tegang. Kalau putus, tali melecut dengan keras. ¦ Do not stand in line with a tight rope. If it breaks it whips back hard.
+Orang jatuh ke laut: berteriak “<b>人が落ちた</b>”, lempar pelampung, dan terus tunjuk posisinya. ¦ Man overboard: shout “<b>人が落ちた</b>”, throw a lifebuoy, and keep pointing at the person.
+Pasang tali dagu helm dengan kencang, dan pakai sepatu bot antilicin. ¦ Fasten your helmet's chin strap tightly and wear non-slip boots.
+Darurat di laut: telepon Penjaga Pantai di <b>118</b>. ¦ Emergency at sea: call the Coast Guard on <b>118</b>.
+# Aturan menangkap ikan ¦ Fishing rules
+*禁漁期/kinryōki: masa dilarang menangkap. <b>禁漁区</b> (kinryōku): tempat dilarang menangkap. ¦ closed season. <b>禁漁区</b> (kinryōku): closed area.
+Ikan yang terlalu kecil dikembalikan ke laut supaya jumlahnya tidak habis. ¦ Fish that are too small go back in the sea so stocks do not run out.
+Jangan membuang sampah, jaring rusak, atau minyak ke laut. Bawa pulang. ¦ Never throw rubbish, old nets, or oil in the sea. Bring them back.
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://suisankai.or.jp/skill | Contoh soal dan bahan belajar resmi (大日本水産会) ¦ Official sample questions and study materials (大日本水産会)
+L https://www.moj.go.jp/isa/content/930005139.pdf | Panduan ujian penangkapan (PDF, Jepang) ¦ Fishing exam guidelines (PDF, Japanese)
+L https://www.moj.go.jp/isa/content/930005140.pdf | Panduan ujian budidaya (PDF, Jepang) ¦ Aquaculture exam guidelines (PDF, Japanese)
+v 魚|さかな|sakana|ikan ¦ fish
+v 漁船|ぎょせん|gyosen|kapal ikan ¦ fishing boat
+v 網|あみ|ami|jaring ¦ net
+v 釣り|つり|tsuri|memancing ¦ line fishing
+v 餌|えさ|esa|umpan, pakan ¦ bait, feed
+v 港|みなと|minato|pelabuhan ¦ harbour
+v 波|なみ|nami|ombak ¦ waves
+v 潮|しお|shio|arus pasang ¦ tide, current
+v 水揚げ|みずあげ|mizuage|pendaratan hasil tangkapan ¦ landing the catch
+v 養殖|ようしょく|yōshoku|budidaya ¦ fish farming
+v 稚魚|ちぎょ|chigyo|benih ikan ¦ young fish
+v 貝|かい|kai|kerang ¦ shellfish
+v 海藻|かいそう|kaisō|rumput laut ¦ seaweed
+v 船長|せんちょう|senchō|kapten kapal ¦ captain
+v 嵐|あらし|arashi|badai ¦ storm
+? Nomor darurat Penjaga Pantai Jepang? ¦ What is the Japan Coast Guard's emergency number?
++ 118
+x 110
+x 119
+= 118 untuk laut, 110 polisi, 119 ambulans dan kebakaran. ¦ 118 is for the sea, 110 police, 119 ambulance and fire.
+? Jaring yang melingkari kawanan ikan? ¦ Which net is set around a school of fish?
++ まき網
+x 刺し網
+x 定置網
+= 巻く (maku) berarti melingkari. ¦ 巻く (maku) means to wrap around.
+? Ciri ikan segar? ¦ What does fresh fish look like?
++ Mata bening dan insang merah ¦ Clear eyes and red gills
+x Mata keruh dan insang cokelat ¦ Cloudy eyes and brown gills
+x Badan lembek ¦ A soft body
+= Mata, insang, dan kekencangan badan paling mudah dilihat. ¦ Eyes, gills, and firmness are the easiest signs.
+? Tali jaring sedang turun ke laut. Tempat berdiri yang salah? ¦ The net rope is running out. Where must you not stand?
++ Di dalam lingkaran tali ¦ Inside a loop of the rope
+x Di dekat kabin ¦ Near the cabin
+x Di belakang pagar ¦ Behind the rail
+= Kaki bisa terjerat dan terseret. ¦ Your foot can be caught and dragged.
+? Laut memerah dan ikan di keramba mati. Itu disebut? ¦ The sea turns red and farmed fish die. What is it called?
++ 赤潮
+x 禁漁期
+x 血抜き
+= 赤潮 disebabkan plankton yang tumbuh berlebihan. ¦ 赤潮 is caused by too much plankton.
+? Penangkapan dekat pantai dengan perahu kecil disebut? ¦ What is fishing near the coast in small boats called?
++ 沿岸漁業
+x 遠洋漁業
+x 陸上養殖
+= 沿岸 berarti sepanjang pantai. ¦ 沿岸 means along the coast.
+? Pakan ikan terlalu banyak. Akibatnya? ¦ What happens if you feed too much?
++ Air menjadi kotor ¦ The water gets dirty
+x Ikan menjadi kecil ¦ The fish get smaller
+x Laut menjadi dingin ¦ The sea gets colder
+= Sisa pakan membusuk dan mengurangi oksigen. ¦ Leftover feed rots and uses up oxygen.
+
+@kehutanan #2f7a3e #fff
+n Kehutanan ¦ Forestry
+j 林業
+d Menanam, merawat, menebang, dan memakai gergaji mesin dengan aman. ¦ Planting, tending, felling, and using a chainsaw safely.
+e Teori ¦ Theory = 30 soal benar/salah, 30 menit ¦ 30 true/false, 30 minutes
+e Lulus teori ¦ Theory pass = 65%
+e Praktik ¦ Practical = Praktik gergaji mesin ¦ Hands-on chainsaw test
+e Lulus praktik ¦ Practical pass = 60%
+note Praktiknya memakai gergaji mesin sungguhan, setara ujian keterampilan kehutanan kelas 3. Jadi latihan langsung dengan pembimbing sangat perlu, dan teks saja tidak cukup. Pelajaran di bawah kami susun sendiri mengikuti lingkup resminya. ¦ The practical test uses a real chainsaw, at the level of the national grade 3 forestry skills test. You need hands-on practice with an instructor; reading is not enough. We wrote the lessons below ourselves, following the official scope.
+# Urutan merawat hutan ¦ The forest cycle
+*地ごしらえ/jigoshirae: membersihkan lahan dari ranting sebelum menanam. ¦ clearing branches from the ground before planting.
+*植付け/uetsuke: menanam bibit. Jenis utama: <b>スギ</b> (sugi), <b>ヒノキ</b> (hinoki), dan <b>カラマツ</b> (karamatsu). ¦ planting seedlings. Main species: <b>スギ</b> (cedar), <b>ヒノキ</b> (cypress), and <b>カラマツ</b> (larch).
+*下刈り/shitagari: memotong rumput dan semak di musim panas supaya bibit mendapat cahaya. ¦ cutting grass and brush in summer so the seedlings get light.
+*枝打ち/edauchi: memotong cabang bawah supaya kayunya tanpa mata kayu. ¦ pruning lower branches so the timber has no knots.
+*間伐/kanbatsu: menjarangkan pohon supaya yang tersisa tumbuh besar dan cahaya masuk ke lantai hutan. ¦ thinning so the remaining trees grow large and light reaches the forest floor.
+*主伐/shubatsu: penebangan akhir untuk dijual, lalu ditanami lagi. ¦ the final harvest for sale, followed by replanting.
+# Menebang pohon ¦ Felling a tree
+*受け口/ukeguchi: takik di sisi arah rebah. Dalamnya minimal seperempat diameter pangkal; untuk pohon besar (70 cm ke atas) minimal sepertiga. ¦ the notch on the side where the tree will fall. It is at least a quarter of the stump diameter deep; for large trees (70 cm and over), at least a third.
+*追い口/oiguchi: potongan dari sisi berlawanan, sedikit di atas dasar takik. ¦ the back cut from the opposite side, a little above the bottom of the notch.
+*つる/tsuru: bagian yang disisakan di antara keduanya, sekitar sepersepuluh diameter. Ia bekerja seperti engsel dan jangan dipotong habis. ¦ the hinge left between the two cuts, about a tenth of the diameter. It guides the fall and must never be cut through.
+*くさび/kusabi: baji, dipukul ke potongan belakang supaya gergaji tidak terjepit dan pohon rebah ke arah yang benar. ¦ a wedge driven into the back cut so the saw does not jam and the tree falls the right way.
+Sebelum menebang: tentukan arah rebah, bersihkan sekitar kaki, dan siapkan jalur mundur ke belakang menyamping. ¦ Before felling: choose the direction, clear around your feet, and prepare an escape path diagonally behind you.
+Tidak boleh ada orang lain dalam jarak <b>2 kali tinggi pohon</b>. Beri tanda dengan peluit dan suara. ¦ No one else may be within <b>twice the height of the tree</b>. Give a signal with a whistle and your voice.
+# Pohon tersangkut ¦ Hung-up trees
+*かかり木/kakarigi: pohon tebangan yang tersangkut di pohon lain. Ini penyebab banyak kecelakaan fatal. ¦ a felled tree caught in another tree. It causes many fatal accidents.
+Dilarang menebang pohon yang menahannya, dan dilarang masuk atau bekerja di bawahnya. ¦ Never cut the tree that is holding it up, and never go or work under it.
+Turunkan dengan alat yang tepat, seperti pemutar batang atau winch. Kalau tidak bisa, pasang tanda larangan masuk dan lapor. ¦ Bring it down with the right tool, such as a turning hook or winch. If you cannot, mark the area off and report it.
+# Gergaji mesin ¦ The chainsaw
+Menebang dengan gergaji mesin sebagai pekerjaan butuh <b>特別教育</b>. ¦ Felling with a chainsaw at work needs <b>特別教育</b> (special training).
+*キックバック/kikkubakku: gergaji terlempar ke arahmu saat ujung atas bilah menyentuh sesuatu. Jangan memotong dengan ujung bilah. ¦ kickback: the saw jumps towards you when the upper tip of the bar touches something. Do not cut with the tip.
+Pegang dengan dua tangan, ibu jari melingkari gagang, dan jangan mengangkatnya lebih tinggi dari bahu. ¦ Hold it with both hands, thumbs around the handles, and never lift it above your shoulders.
+Hidupkan di tanah dengan rem rantai terpasang, dan matikan saat berpindah tempat. ¦ Start it on the ground with the chain brake on, and switch it off when you move.
+Isi bahan bakar setelah mesin mati dan dingin, jauh dari api. ¦ Refuel only when the engine is off and cool, away from fire.
+Rantai tumpul berbahaya: serbuk halus seperti tepung berarti rantai perlu diasah. ¦ A blunt chain is dangerous: fine, flour-like dust means it needs sharpening.
+# Pakaian dan bahaya di hutan ¦ Clothing and hazards in the forest
+Pakai helm dengan pelindung wajah dan telinga, sarung tangan, sepatu pengaman, dan <b>防護ズボン</b> (celana pelindung gergaji). ¦ Wear a helmet with face and ear protection, gloves, safety boots, and <b>防護ズボン</b> (chainsaw trousers).
+Getaran gergaji terlalu lama merusak saraf dan peredaran darah jari (<b>振動障害</b>). Umumnya dibatasi 2 jam sehari. ¦ Too much vibration damages nerves and blood flow in the fingers (<b>振動障害</b>). Use is usually limited to 2 hours a day.
+Tawon (ハチ): jangan dikibas, menjauh pelan. Kalau sesak napas setelah disengat, telepon 119. ¦ Hornets (ハチ): do not swat; move away slowly. If you have trouble breathing after a sting, call 119.
+Beruang, ular mamushi, dan kutu juga ada. Bekerja minimal berdua dan tetap bisa saling menghubungi. ¦ There are also bears, mamushi snakes, and ticks. Work in pairs at least and stay in contact.
+Di lereng, jangan bekerja tepat di atas atau di bawah orang lain. ¦ On a slope, never work directly above or below someone else.
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://www.moj.go.jp/isa/content/001425951.pdf | Panduan ujian resmi (PDF, Jepang) ¦ Official exam guidelines (PDF, Japanese)
+L https://www.moj.go.jp/isa/applications/ssw/nyuukokukanri01_00135.html | Daftar semua ujian SSW di situs Imigrasi (Jepang) ¦ List of all SSW exams on the Immigration site (Japanese)
+v 森林|しんりん|shinrin|hutan ¦ forest
+v 山|やま|yama|gunung ¦ mountain
+v 木|き|ki|pohon, kayu ¦ tree, wood
+v 苗木|なえぎ|naegi|bibit pohon ¦ seedling
+v 伐採|ばっさい|bassai|penebangan ¦ felling
+v 丸太|まるた|maruta|kayu gelondongan ¦ log
+v 枝|えだ|eda|cabang ¦ branch
+v 根|ね|ne|akar ¦ root
+v 斜面|しゃめん|shamen|lereng ¦ slope
+v 刈払機|かりはらいき|karibaraiki|mesin pemotong rumput ¦ brush cutter
+v 搬出|はんしゅつ|hanshutsu|pengangkutan keluar ¦ hauling out
+v 笛|ふえ|fue|peluit ¦ whistle
+v 蜂|はち|hachi|lebah, tawon ¦ bee, hornet
+v 熊|くま|kuma|beruang ¦ bear
+? Pohon setinggi 20 m akan ditebang. Orang lain minimal sejauh? ¦ You are felling a 20 m tree. How far away must others be?
++ 40 m
+x 20 m
+x 10 m
+= Jaraknya 2 kali tinggi pohon. ¦ The distance is twice the height of the tree.
+? Takik di sisi arah rebah disebut? ¦ What is the notch on the falling side called?
++ 受け口
+x 追い口
+x つる
+= 追い口 dipotong dari sisi berlawanan. ¦ 追い口 is cut from the opposite side.
+? Fungsi つる? ¦ What is the つる for?
++ Engsel yang mengarahkan rebahnya pohon ¦ A hinge that guides the fall
+x Tempat duduk ¦ A seat
+x Tempat mengikat tali ¦ A place to tie a rope
+= Kalau dipotong habis, arah rebah tidak terkendali. ¦ If you cut through it, you lose control of the fall.
+? Pohon tebangan tersangkut di pohon lain. Yang dilarang? ¦ A felled tree is caught in another. What is forbidden?
++ Menebang pohon yang menahannya ¦ Cutting the tree that holds it
+x Memasang tanda larangan masuk ¦ Marking the area off
+x Lapor ke penanggung jawab ¦ Reporting it to the person in charge
+= Kedua pohon bisa jatuh ke arahmu. ¦ Both trees can fall on you.
+? Kickback terjadi saat? ¦ When does kickback happen?
++ Ujung atas bilah menyentuh sesuatu ¦ The upper tip of the bar touches something
+x Bahan bakar habis ¦ The fuel runs out
+x Rantai terlalu tajam ¦ The chain is too sharp
+= Karena itu jangan memotong dengan ujung bilah. ¦ That is why you do not cut with the tip.
+? Tujuan 間伐? ¦ What is 間伐 for?
++ Memberi ruang dan cahaya ¦ To give space and light
+x Mengeringkan tanah ¦ To dry the soil
+x Mengusir beruang ¦ To drive away bears
+= Penjarangan membuat pohon yang tersisa tumbuh besar. ¦ Thinning lets the remaining trees grow large.
+
+@kayu #a5652f #fff
+n Industri kayu ¦ Wood industry
+j 木材産業
+d Jenis kayu, pengeringan, mesin gergaji, dan keselamatan pabrik kayu. ¦ Types of wood, drying, sawmill machines, and safety.
+e Teori ¦ Theory = 32 soal ¦ 32 questions
+e Praktik ¦ Practical = 3 soal ¦ 3 questions
+e Waktu total ¦ Total time = 60 menit ¦ 60 minutes
+e Lulus ¦ Pass mark = 65%
+note Praktiknya berupa menilai gambar dan menghitung rencana kerja, misalnya jumlah papan atau volume kayu. Pelajaran di bawah kami susun sendiri mengikuti lingkup resminya. ¦ The practical part asks you to judge pictures and calculate a work plan, such as the number of boards or volume of timber. We wrote the lessons below ourselves, following the official scope.
+# Mengenal kayu ¦ Knowing wood
+*針葉樹/shin'yōju: kayu berdaun jarum, seperti sugi dan hinoki. Ringan, lurus, dan mudah diolah. ¦ softwood such as cedar and cypress. Light, straight, and easy to work.
+*広葉樹/kōyōju: kayu berdaun lebar, seperti ek dan keyaki. Umumnya lebih berat dan keras. ¦ hardwood such as oak and zelkova. Usually heavier and harder.
+*心材/shinzai: bagian tengah yang lebih gelap dan tahan busuk. <b>辺材</b> (henzai): bagian luar yang lebih muda dan mudah diserang serangga. ¦ heartwood, the darker centre that resists rot. <b>辺材</b> (henzai): sapwood, the paler outer part that insects attack more easily.
+*年輪/nenrin: lingkaran tahun. <b>節</b> (fushi): mata kayu, bekas cabang. ¦ growth rings. <b>節</b> (fushi): a knot, where a branch was.
+*柾目/masame: serat lurus sejajar, lebih stabil. <b>板目</b> (itame): serat bergelombang, lebih mudah melengkung. ¦ straight grain, more stable. <b>板目</b> (itame): flat, wavy grain that warps more easily.
+# Kadar air dan pengeringan ¦ Moisture and drying
+*含水率/gansuiritsu: berat air dibagi berat kayu kering, kali 100. ¦ moisture content: weight of water divided by weight of dry wood, times 100.
+Contoh: kayu basah 150 kg, setelah kering total 100 kg. Kadar airnya (150 − 100) ÷ 100 × 100 = <b>50%</b>. ¦ Example: wet wood weighs 150 kg and 100 kg when fully dry. Moisture is (150 − 100) ÷ 100 × 100 = <b>50%</b>.
+Kayu menyusut saat kering, terutama di bawah sekitar 30%. Kalau dipasang sebelum kering, bisa retak dan melengkung. ¦ Wood shrinks as it dries, mostly below about 30%. If it is used before it is dry, it can crack and warp.
+*天然乾燥/tennen kansō: dikeringkan di udara terbuka, lama. <b>人工乾燥</b> (jinkō kansō): dengan oven pengering, cepat dan terkendali. ¦ air drying, which is slow. <b>人工乾燥</b> (jinkō kansō): kiln drying, which is fast and controlled.
+Beri ganjal kayu kecil (桟木) di antara papan supaya udara lewat. ¦ Put small strips (桟木) between boards so air can pass.
+# Produk kayu ¦ Wood products
+*製材/seizai: kayu gelondongan digergaji menjadi balok dan papan. ¦ logs sawn into beams and boards.
+*合板/gōhan: kayu lapis. Lembaran tipis (単板) direkatkan dengan arah serat saling silang, jadi kuat ke semua arah. ¦ plywood. Thin sheets (単板) are glued with the grain crossing, so it is strong in every direction.
+*集成材/shūseizai: papan direkatkan dengan arah serat sejajar, untuk balok besar. ¦ glued laminated timber, with the grain running the same way, for large beams.
+*プレカット/purekatto: kayu dipotong dan dibuat sambungannya di pabrik sebelum dikirim ke lokasi bangunan. ¦ timber cut and jointed at the factory before it goes to the building site.
+# Menghitung kayu ¦ Calculating timber
+Volume balok: tebal × lebar × panjang dalam meter. Balok 10,5 cm × 10,5 cm × 3 m = 0,105 × 0,105 × 3 = sekitar <b>0,033 m³</b>. ¦ Volume of a beam: thickness × width × length in metres. 10.5 cm × 10.5 cm × 3 m = 0.105 × 0.105 × 3 = about <b>0.033 m³</b>.
+Seratus balok seperti itu sekitar 3,3 m³. ¦ One hundred of them are about 3.3 m³.
+*歩留まり/budomari: hasil jadi dibagi bahan baku. Kayu gelondongan 10 m³ menjadi 6 m³ papan = 60%. ¦ yield: product divided by raw material. 10 m³ of logs making 6 m³ of boards is 60%.
+Jumlah hari = total pekerjaan ÷ hasil per hari. 1.200 papan dengan 300 papan per hari = 4 hari. ¦ Days needed = total work ÷ output per day. 1,200 boards at 300 a day take 4 days.
+# Mesin dan keselamatan ¦ Machines and safety
+*帯のこ盤/obinokoban: gergaji pita untuk membelah kayu besar. <b>丸のこ盤</b> (marunokoban): gergaji piringan. ¦ a band saw for splitting large timber. <b>丸のこ盤</b> (marunokoban): a circular saw.
+*かんな盤/kannaban: mesin ketam untuk meratakan permukaan. ¦ a planer that smooths the surface.
+Jangan memakai sarung tangan di dekat pisau yang berputar. Dorong kayu kecil dengan tongkat pendorong, bukan jari. ¦ Do not wear gloves near a turning blade. Push small pieces with a push stick, not your fingers.
+*反発/hanpatsu: kayu terlempar balik dari gergaji. Jangan berdiri tepat di belakang garis potong. ¦ kickback, when wood is thrown back from the saw. Do not stand directly behind the cutting line.
+Matikan mesin dan tunggu pisau benar-benar berhenti sebelum mengambil potongan atau membersihkan. ¦ Switch off and wait until the blade has fully stopped before removing offcuts or cleaning.
+Serbuk kayu bisa terbakar dan meledak. Nyalakan penyedot debu, pakai masker, dan jauhkan api. ¦ Wood dust can burn and explode. Run the dust extractor, wear a mask, and keep fire away.
+Tumpukan kayu bisa menggelinding. Pasang ganjal, dan ambil dari atas. ¦ Stacked timber can roll. Use chocks and take pieces from the top.
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://www.moj.go.jp/isa/content/001426155.pdf | Panduan ujian resmi (PDF, Jepang) ¦ Official exam guidelines (PDF, Japanese)
+L https://www.moj.go.jp/isa/applications/ssw/nyuukokukanri01_00135.html | Daftar semua ujian SSW di situs Imigrasi (Jepang) ¦ List of all SSW exams on the Immigration site (Japanese)
+v 木材|もくざい|mokuzai|kayu olahan ¦ timber
+v 製材所|せいざいしょ|seizaisho|pabrik penggergajian ¦ sawmill
+v 板|いた|ita|papan ¦ board
+v 柱|はしら|hashira|tiang ¦ post
+v 乾燥|かんそう|kansō|pengeringan ¦ drying
+v 接着剤|せっちゃくざい|secchakuzai|lem ¦ glue
+v 刃|は|ha|mata pisau ¦ blade
+v 厚さ|あつさ|atsusa|ketebalan ¦ thickness
+v 幅|はば|haba|lebar ¦ width
+v 長さ|ながさ|nagasa|panjang ¦ length
+v 割れ|われ|ware|retak ¦ crack
+v 反り|そり|sori|lengkung ¦ warp
+v 木くず|きくず|kikuzu|serbuk dan potongan kayu ¦ wood waste
+v 集じん機|しゅうじんき|shūjinki|mesin penyedot debu ¦ dust extractor
+? Kayu basah 130 kg, kering total 100 kg. Kadar airnya? ¦ Wet wood weighs 130 kg, fully dry 100 kg. What is the moisture content?
++ 30%
+x 23%
+x 130%
+= (130 − 100) ÷ 100 × 100 = 30%.
+? Kenapa kayu lapis kuat ke semua arah? ¦ Why is plywood strong in every direction?
++ Arah serat tiap lapis saling silang ¦ The grain of each layer crosses the next
+x Dibuat dari besi ¦ It is made of iron
+x Dicat tebal ¦ It has thick paint
+= Lembaran direkatkan bersilangan 90 derajat. ¦ The sheets are glued at 90 degrees to each other.
+? Mengerjakan kayu kecil di gergaji piringan. Yang aman? ¦ You are cutting a small piece on a circular saw. What is safe?
++ Memakai tongkat pendorong ¦ Use a push stick
+x Mendorong dengan ujung jari ¦ Push it with your fingertips
+x Memakai sarung tangan tebal ¦ Wear thick gloves
+= Jari harus jauh dari pisau, dan sarung tangan bisa tersangkut. ¦ Keep fingers away from the blade; gloves can catch.
+? 900 papan, 150 papan per hari. Butuh berapa hari? ¦ 900 boards at 150 a day. How many days?
++ 6 hari ¦ 6 days
+x 5 hari ¦ 5 days
+x 9 hari ¦ 9 days
+= 900 ÷ 150 = 6.
+? Contoh 針葉樹? ¦ Which is a 針葉樹?
++ Sugi ¦ Sugi (cedar)
+x Ek ¦ Oak
+x Keyaki
+= Sugi berdaun jarum; ek dan keyaki berdaun lebar. ¦ Sugi has needles; oak and keyaki have broad leaves.
+? Bahaya serbuk kayu yang beterbangan? ¦ What is the danger of wood dust in the air?
++ Bisa terbakar dan meledak ¦ It can burn and explode
+x Membuat kayu basah ¦ It makes the wood wet
+x Tidak ada bahaya ¦ There is none
+= Karena itu penyedot debu harus menyala. ¦ That is why the dust extractor must be on.
+
+@linen #7bd0c0 #0c2a3e
+n Linen supply ¦ Linen supply
+j リネンサプライ
+d Memilah, mencuci, menyetrika, dan memeriksa linen hotel serta rumah sakit. ¦ Sorting, washing, ironing, and checking hotel and hospital linen.
+e Status ¦ Status = Bidang baru, Januari 2026 ¦ New field, January 2026
+e Format ujian ¦ Exam format = Belum kami temukan ¦ Not found yet
+e Tempat kerja ¦ Workplace = Pabrik pencucian ¦ Industrial laundry
+e Bahasa ¦ Language = JFT-Basic atau N4 ¦ JFT-Basic or N4
+note Kami belum menemukan panduan ujian resmi bidang ini, jadi jumlah soal dan batas lulusnya tidak kami tulis. Pelajaran di bawah berisi dasar pekerjaannya, bukan lingkup ujian. Cek pengumuman terbaru sebelum mendaftar. ¦ We have not found the official exam guidelines for this field, so we do not list the number of questions or pass mark. The lessons below cover the basics of the job, not the exam scope. Check the latest announcements before you apply.
+# Apa itu linen supply ¦ What linen supply is
+Perusahaan menyewakan dan mencuci seprai, handuk, seragam, dan baju pasien untuk hotel, rumah sakit, dan restoran. ¦ A company rents out and washes sheets, towels, uniforms, and patient clothing for hotels, hospitals, and restaurants.
+Alurnya: kumpulkan, pilah, cuci, peras, keringkan, setrika, lipat, periksa, bungkus, lalu kirim. ¦ The flow: collect, sort, wash, spin, dry, iron, fold, inspect, pack, then deliver.
+*リネン/rinen: seprai, sarung bantal, handuk, dan kain sejenis. ¦ sheets, pillowcases, towels, and similar textiles.
+# Memilah dan kebersihan ¦ Sorting and hygiene
+*汚れ物/yogoremono: linen kotor. Jalurnya dipisah dari linen bersih, supaya kuman tidak berpindah. ¦ used linen. It is kept apart from clean linen so germs do not spread.
+Pilah menurut jenis kain, warna, tingkat kotor, dan pelanggan. ¦ Sort by fabric, colour, how dirty it is, and customer.
+Periksa benda yang tertinggal: pulpen, kunci, bahkan jarum suntik di linen rumah sakit. Jangan meremas dengan tangan kosong. ¦ Check for items left inside: pens, keys, even needles in hospital linen. Do not squeeze it with bare hands.
+Linen yang mungkin tertular penyakit memakai kantong khusus. Pakai sarung tangan, masker, dan celemek. ¦ Linen that may carry infection comes in special bags. Wear gloves, a mask, and an apron.
+Cuci tangan dan ganti celemek sebelum pindah ke area bersih. ¦ Wash your hands and change your apron before moving to the clean area.
+# Mencuci dan mengeringkan ¦ Washing and drying
+Hasil cucian ditentukan empat hal: suhu air, deterjen, gerakan mesin, dan waktu. ¦ Four things decide the result: water temperature, detergent, machine action, and time.
+Jangan mengisi mesin terlalu penuh; kotoran tidak terangkat. ¦ Do not overfill the machine; the dirt will not come out.
+Pemutih klorin tidak boleh dicampur dengan bahan asam, karena menghasilkan gas beracun. ¦ Never mix chlorine bleach with acid; it makes toxic gas.
+*乾燥機/kansōki: mesin pengering. Bersihkan saringan debunya setiap hari, karena debu kain mudah terbakar. ¦ the dryer. Clean the lint filter every day, because lint catches fire easily.
+Linen panas yang ditumpuk bisa terbakar sendiri. Dinginkan dulu. ¦ Hot linen in a pile can catch fire by itself. Let it cool first.
+# Menyetrika, melipat, dan memeriksa ¦ Ironing, folding, and checking
+*ロールアイロナー/rōru aironā: mesin setrika rol besar untuk seprai. Tangan bisa tertarik masuk, jadi masukkan kain dengan memegang ujungnya. ¦ a large roller ironer for sheets. It can pull your hand in, so feed the cloth by its edge.
+Hafalkan letak tombol berhenti darurat sebelum mulai bekerja. ¦ Learn where the emergency stop is before you start.
+Periksa noda, sobek, rambut, dan bau. Yang gagal dipisah untuk dicuci ulang atau diperbaiki. ¦ Check for stains, tears, hair, and smells. Items that fail are set aside for rewashing or repair.
+Hitung jumlah per ikat dan cocokkan dengan slip pengiriman. ¦ Count the pieces in each bundle and match the delivery slip.
+# Keselamatan dan kesehatan ¦ Safety and health
+Ruangannya panas. Minum air dan garam secara rutin untuk mencegah <b>熱中症</b>. ¦ The rooms are hot. Take water and salt regularly to avoid <b>熱中症</b> (heatstroke).
+Lantai basah licin, dan troli linen berat. Dorong pelan dan lihat ke depan. ¦ Wet floors are slippery and linen trolleys are heavy. Push slowly and look ahead.
+Kain tersangkut: tekan tombol berhenti dulu, baru ambil. ¦ If cloth jams, press stop first and only then pull it out.
+Berdiri lama: ganti posisi kaki dan lakukan peregangan. ¦ When you stand for a long time, shift your feet and stretch.
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://www.moj.go.jp/isa/applications/ssw/nyuukokukanri01_00135.html | Daftar semua ujian SSW di situs Imigrasi (Jepang) ¦ List of all SSW exams on the Immigration site (Japanese)
+v 洗濯|せんたく|sentaku|mencuci pakaian ¦ laundry
+v 仕分け|しわけ|shiwake|pemilahan ¦ sorting
+v 乾燥機|かんそうき|kansōki|mesin pengering ¦ dryer
+v 脱水|だっすい|dassui|pemerasan air ¦ spinning out water
+v 畳む|たたむ|tatamu|melipat ¦ to fold
+v シーツ|シーツ|shītsu|seprai ¦ sheet
+v 枕カバー|まくらカバー|makura kabā|sarung bantal ¦ pillowcase
+v 制服|せいふく|seifuku|seragam ¦ uniform
+v 染み|しみ|shimi|noda ¦ stain
+v 破れ|やぶれ|yabure|sobek ¦ tear
+v 漂白剤|ひょうはくざい|hyōhakuzai|pemutih ¦ bleach
+v 感染|かんせん|kansen|penularan ¦ infection
+v 納品|のうひん|nōhin|pengiriman ke pelanggan ¦ delivery to a customer
+v 回収|かいしゅう|kaishū|pengambilan kembali ¦ collection
+? Kenapa jalur linen kotor dan bersih dipisah? ¦ Why are used and clean linen kept apart?
++ Supaya kuman tidak berpindah ¦ So germs do not spread
+x Supaya lebih cepat kering ¦ So they dry faster
+x Supaya lebih murah ¦ To save money
+= Linen bersih bisa tercemar lagi. ¦ Clean linen could be contaminated again.
+? Saringan pengering tidak dibersihkan. Bahayanya? ¦ The dryer's lint filter is not cleaned. What is the danger?
++ Kebakaran ¦ Fire
+x Kain menjadi berwarna ¦ The cloth changes colour
+x Air meluap ¦ Water overflows
+= Debu kain sangat mudah terbakar. ¦ Lint burns very easily.
+? Kain tersangkut di mesin setrika rol. Langkah pertama? ¦ Cloth jams in the roller ironer. What do you do first?
++ Tekan tombol berhenti ¦ Press stop
+x Tarik cepat dengan tangan ¦ Pull it out quickly by hand
+x Tambah kain lain ¦ Add more cloth
+= Rol bisa menarik tanganmu. ¦ The roller can pull your hand in.
+? Kamu menemukan jarum di linen rumah sakit. Kamu? ¦ You find a needle in hospital linen. What do you do?
++ Jangan disentuh dengan tangan, lalu lapor ¦ Do not touch it by hand, and report it
+x Buang ke tempat sampah biasa ¦ Throw it in the normal bin
+x Simpan di saku ¦ Put it in your pocket
+= Jarum bekas bisa menularkan penyakit. ¦ Used needles can carry disease.
+? Pemutih klorin tidak boleh dicampur dengan? ¦ What must chlorine bleach never be mixed with?
++ Bahan asam ¦ Acid
+x Air ¦ Water
+x Handuk ¦ Towels
+= Campurannya menghasilkan gas klorin beracun. ¦ The mix produces toxic chlorine gas.
+
+@daurulang #6aa84f #0c2a3e
+n Daur ulang sumber daya ¦ Resource recycling
+j 資源循環
+d Memilah sampah, mesin pengolah, bahan berbahaya, dan mencegah kebakaran. ¦ Sorting waste, processing machines, hazardous items, and fire prevention.
+e Status ¦ Status = Bidang baru, Januari 2026 ¦ New field, January 2026
+e Format ujian ¦ Exam format = Belum kami temukan ¦ Not found yet
+e Tempat kerja ¦ Workplace = Fasilitas pengolahan ¦ Processing plant
+e Bahasa ¦ Language = JFT-Basic atau N4 ¦ JFT-Basic or N4
+note Kami belum menemukan panduan ujian resmi bidang ini, jadi jumlah soal dan batas lulusnya tidak kami tulis. Pelajaran di bawah berisi dasar pekerjaannya, bukan lingkup ujian. Cek pengumuman terbaru sebelum mendaftar. ¦ We have not found the official exam guidelines for this field, so we do not list the number of questions or pass mark. The lessons below cover the basics of the job, not the exam scope. Check the latest announcements before you apply.
+# Jenis sampah di Jepang ¦ Types of waste in Japan
+*一般廃棄物/ippan haikibutsu: sampah umum dari rumah dan kantor, diurus kota. ¦ general waste from homes and offices, handled by the city.
+*産業廃棄物/sangyō haikibutsu: limbah industri dari kegiatan usaha, misalnya pecahan beton, plastik, dan minyak bekas. Hanya perusahaan berizin yang boleh mengurusnya. ¦ industrial waste from business activity, such as concrete rubble, plastic, and waste oil. Only licensed companies may handle it.
+*マニフェスト/manifesuto: dokumen yang mencatat limbah industri dari asal sampai pengolahan akhir. ¦ the document that tracks industrial waste from its source to final disposal.
+*不法投棄/fuhō tōki: membuang sembarangan. Hukumannya berat, termasuk penjara. ¦ illegal dumping. The penalties are heavy and include prison.
+# 3R dan alur kerja ¦ The 3Rs and the workflow
+*3R/surī āru: kurangi (リデュース), pakai lagi (リユース), dan daur ulang (リサイクル), sesuai urutan. ¦ reduce (リデュース), reuse (リユース), and recycle (リサイクル), in that order.
+Alurnya: terima dan timbang, pilah kasar, hancurkan (破砕), pilah dengan mesin, padatkan (圧縮), lalu kirim. ¦ The flow: receive and weigh, rough sort, crush (破砕), machine sort, compact (圧縮), then ship.
+*トラックスケール/torakku sukēru: timbangan truk. Berat muatan = berat datang − berat kosong. ¦ a weighbridge. Load weight = arrival weight − empty weight.
+Contoh: truk datang 9.200 kg, kosong 5.700 kg. Muatannya 3.500 kg. ¦ Example: a truck arrives at 9,200 kg and is 5,700 kg empty. The load is 3,500 kg.
+# Memilah bahan ¦ Sorting materials
+Besi tertarik magnet. Aluminium tidak, jadi keduanya bisa dipisah dengan mesin. ¦ Iron is attracted to a magnet and aluminium is not, so a machine can separate them.
+*ペットボトル/petto botoru: lepas tutup dan label, bilas, lalu pipihkan. ¦ plastic bottles: remove the cap and label, rinse, and flatten.
+Botol kaca dipilah menurut warna: bening, cokelat, dan lainnya. ¦ Glass bottles are sorted by colour: clear, brown, and others.
+Sampah kotor yang tercampur menurunkan mutu seluruh bahan. Pisahkan sejak awal. ¦ Dirty waste mixed in lowers the quality of the whole batch. Separate it from the start.
+# Benda berbahaya ¦ Dangerous items
+*リチウムイオン電池/richiumu ion denchi: baterai litium di ponsel, vape, dan power bank. Kalau hancur di mesin, bisa menyala. Selalu dipisah. ¦ lithium-ion batteries in phones, vapes, and power banks. If crushed in a machine they can catch fire. Always take them out.
+*スプレー缶/supurē-kan: kaleng semprot dan tabung gas bisa meledak. ¦ spray cans and gas canisters can explode.
+Asbes (石綿) berbahaya bagi paru-paru. Jangan memecah bahan bangunan tua yang dicurigai mengandungnya; lapor. ¦ Asbestos (石綿) harms the lungs. Do not break old building material that may contain it; report it.
+Jarum, kaca, dan paku: pakai sarung tangan antisayat dan sepatu bersol pelindung. ¦ Needles, glass, and nails: wear cut-resistant gloves and boots with protective soles.
+Cairan tidak dikenal: jangan dicium atau dicampur. ¦ Unknown liquids: do not smell or mix them.
+# Keselamatan mesin dan kebakaran ¦ Machine safety and fire
+Jangan naik ke ban berjalan atau memasukkan tangan ke mesin penghancur. ¦ Never climb on a conveyor or put your hand in a crusher.
+Tersumbat: matikan, cabut sumber listrik, pasang tanda, baru bersihkan. ¦ If it jams: switch off, cut the power, hang a sign, then clear it.
+Ekskavator dan forklift sering lewat. Pakai rompi terang dan jangan berjalan di belakangnya. ¦ Excavators and forklifts move around a lot. Wear a bright vest and never walk behind them.
+Ada asap dari tumpukan: beri tahu semua orang, telepon 119, dan jangan membongkar tumpukan sendirian. ¦ If a pile is smoking: warn everyone, call 119, and do not dig into it alone.
+Debu dan bau: pakai masker, cuci tangan, dan ganti baju sebelum makan. ¦ Dust and smells: wear a mask, wash your hands, and change clothes before eating.
+# Buku dan sumber resmi ¦ Official textbooks and sources
+L https://www.moj.go.jp/isa/applications/ssw/nyuukokukanri01_00135.html | Daftar semua ujian SSW di situs Imigrasi (Jepang) ¦ List of all SSW exams on the Immigration site (Japanese)
+v 資源|しげん|shigen|sumber daya ¦ resources
+v 廃棄物|はいきぶつ|haikibutsu|limbah ¦ waste
+v 分別|ぶんべつ|bunbetsu|pemilahan sampah ¦ separating waste
+v 再利用|さいりよう|sairiyō|pemakaian kembali ¦ reuse
+v 鉄|てつ|tetsu|besi ¦ iron
+v 金属|きんぞく|kinzoku|logam ¦ metal
+v 紙|かみ|kami|kertas ¦ paper
+v 電池|でんち|denchi|baterai ¦ battery
+v 破砕機|はさいき|hasaiki|mesin penghancur ¦ crusher
+v 圧縮|あっしゅく|asshuku|pemadatan ¦ compacting
+v 焼却|しょうきゃく|shōkyaku|pembakaran sampah ¦ incineration
+v 埋立|うめたて|umetate|penimbunan ¦ landfill
+v 発火|はっか|hakka|mulai terbakar ¦ catching fire
+v 計量|けいりょう|keiryō|penimbangan ¦ weighing
+v 粉じん|ふんじん|funjin|debu ¦ dust
+? Truk datang 8.000 kg, kosong 5.500 kg. Berat muatannya? ¦ A truck arrives at 8,000 kg and is 5,500 kg empty. How heavy is the load?
++ 2.500 kg ¦ 2,500 kg
+x 13.500 kg ¦ 13,500 kg
+x 5.500 kg ¦ 5,500 kg
+= 8.000 − 5.500 = 2.500 kg. ¦ 8,000 − 5,500 = 2,500 kg.
+? Kenapa baterai litium harus dipisah? ¦ Why must lithium batteries be taken out?
++ Bisa menyala saat dihancurkan ¦ They can catch fire when crushed
+x Terlalu ringan ¦ They are too light
+x Warnanya gelap ¦ They are dark
+= Ini penyebab kebakaran yang sering di tempat pengolahan. ¦ This is a common cause of fires at plants.
+? Cara memisahkan besi dari aluminium? ¦ How do you separate iron from aluminium?
++ Dengan magnet ¦ With a magnet
+x Dengan air ¦ With water
+x Dengan angin panas ¦ With hot air
+= Aluminium tidak tertarik magnet. ¦ Aluminium is not attracted to a magnet.
+? Mesin penghancur tersumbat. Yang benar? ¦ The crusher jams. What is right?
++ Matikan dan putus listriknya dulu ¦ Switch it off and cut the power first
+x Dorong dengan kaki ¦ Push with your foot
+x Tambah bahan supaya terdorong ¦ Add more material to push it through
+= Mesin bisa bergerak lagi tiba-tiba. ¦ The machine can start moving again suddenly.
+? Dokumen pelacak limbah industri disebut? ¦ What is the tracking document for industrial waste called?
++ マニフェスト
+x トラックスケール
+x リユース
+= Dokumen ini mencatat limbah sampai pengolahan akhir. ¦ It follows the waste to final disposal.
+? Urutan 3R yang benar? ¦ What is the right order of the 3Rs?
++ Kurangi, pakai lagi, daur ulang ¦ Reduce, reuse, recycle
+x Daur ulang, pakai lagi, kurangi ¦ Recycle, reuse, reduce
+x Pakai lagi, daur ulang, kurangi ¦ Reuse, recycle, reduce
+= Mengurangi sampah selalu yang terbaik. ¦ Reducing waste is always best.

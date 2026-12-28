@@ -20,6 +20,7 @@ const ingatBahasa=()=>{try{return localStorage.getItem('ssw-bahasa')}catch{retur
 const HURUF={vi:'Nunito',th:'Noto+Sans+Thai',km:'Noto+Sans+Khmer',my:'Noto+Sans+Myanmar'};
 function muatHuruf(k){if(!HURUF[k]||document.getElementById('huruf-'+k))return;const l=document.createElement('link');l.id='huruf-'+k;l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family='+HURUF[k]+':wght@500;700;900&display=swap';document.head.append(l)}
 async function pakaiBahasa(k,ingat){if(!BAHASA[k])return false;
-if(k!==BHS.kode){let d={};if(k!=='id')try{const r=await fetch('bahasa/'+k+'.json');if(!r.ok)throw 0;d=await r.json()}catch{return false}
-BHS.kode=k;BHS.kamus=d;BHS.luput.clear()}
+// Materi yang belum diterjemahkan ditampilkan dalam bahasa Inggris, bukan Indonesia
+if(k!==BHS.kode){let d={},asal;if(k!=='id')try{const r=await fetch('bahasa/'+k+'.json');if(!r.ok)throw 0;d=await r.json();if(k!=='en'){asal=d;d={...await(await fetch('bahasa/en.json')).json(),...d}}}catch{return false}
+BHS.kode=k;BHS.kamus=d;BHS.asal=asal;BHS.luput.clear()}
 muatHuruf(k);document.documentElement.lang=k;if(ingat)try{localStorage.setItem('ssw-bahasa',k)}catch{}return true}

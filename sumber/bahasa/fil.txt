@@ -1015,3 +1015,24 @@
 1094|Piliin ang wika mo
 1095|Mag-sign up o mag-sign in gamit ang Google
 1096|Hindi pa nabubura ang account.
+1097|Mga kagamitan, bahagi ng gusali, ayos ng trabaho, at kaligtasan sa site.
+1187|Mga makina, pagsukat, quality control, batayang kuryente, at kaligtasan sa pabrika.
+1273|Pagwewelding, pagpipintura, mga bahagi ng barko, at panganib sa saradong lugar.
+1347|Makina, preno, kuryente, at ligtas na pagsusuri ng kotse.
+1431|Ground handling, bagahe, mapanganib na lugar, at maintenance ng eroplano.
+1523|Front desk, serbisyo sa bisita, kuwarto, restawran, at magalang na Japanese.
+1613|Trak, taxi, at bus: batas-trapiko, pagkakarga, at serbisyo sa pasahero.
+1708|Riles, kuryente, tren, at mga tauhan ng istasyon, na kaligtasan ang una.
+1787|Panghuhuli ng isda, pag-aalaga ng isda, pagpapanatiling sariwa, at kaligtasan sa dagat.
+1874|Pagtatanim, pag-aalaga, pagputol ng puno, at ligtas na paggamit ng chainsaw.
+1947|Mga uri ng kahoy, pagpapatuyo, makinang panlagari, at kaligtasan sa pagawaan.
+2020|Pagbubukod, paglalaba, pamamalantsa, at pagsusuri ng linen ng hotel at ospital.
+2091|Pagbubukod ng basura, mga makina, mapanganib na bagay, at pag-iwas sa sunog.
+1138|Mga opisyal na aklat at sanggunian
+2460|Pasadong marka
+1616|Kabuuang oras
+2023|Anyo ng pagsusulit
+2024|Hindi pa nahahanap
+2022|Bagong larangan, Enero 2026
+2660|Nilalaman ng pahinang ito
+2661|Nasa Ingles pa ang ilang bagong aralin sa pahinang ito. Susunod ang salin.

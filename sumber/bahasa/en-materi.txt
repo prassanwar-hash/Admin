@@ -1,0 +1,1552 @@
+1097|Tools, parts of a building, the order of work, and site safety.
+1098|30 questions, 60 minutes
+1099|65% in each part
+1100|Civil, building, lifelines
+1101|Choose one of three groups: civil engineering (土木), building (建築), or lifelines and equipment (ライフライン・設備). The lessons below summarise the official JAC textbook, which is also free to download in English.
+1102|The three groups of work
+1103|<b>土木</b> (doboku): roads, bridges, tunnels, dams, and rivers.
+1104|<b>建築</b> (kenchiku): houses and buildings, from the frame to the finishing work.
+1105|<b>ライフライン・設備</b> (raifurain setsubi): electricity, water, gas, telecoms, and air conditioning.
+1106|<b>元請</b> (motouke): the main contractor. <b>下請</b> (shitauke) is a subcontractor working under it.
+1107|<b>職長</b> (shokuchō): your crew's foreman. Report every problem to this person first.
+1108|Parts of a building and the order of work
+1109|<b>基礎</b> (kiso): the foundation, which passes the building's load to the ground.
+1110|<b>柱</b> (hashira): a vertical column. <b>梁</b> (hari) is a horizontal beam that joins the columns.
+1111|<b>鉄筋コンクリート</b> (tekkin konkurīto): reinforced concrete (RC). Concrete is strong in compression and steel bars are strong in tension, so they make up for each other.
+1112|Usual order for concrete: place the bars (鉄筋), set the formwork (型枠), pour (打設), cure (養生), then strip the formwork.
+1113|<b>養生</b> (yōjō): keeping concrete moist and at a suitable temperature until it is strong enough. The same word also means covering things to protect them from damage or dirt.
+1114|Pouring one layer on another: within 150 minutes if the outside temperature is below 25°C, and within 120 minutes at 25°C or above.
+1115|Measuring and hand tools
+1116|<b>水平器</b> (suiheiki): a spirit level, used to check that something is level or upright.
+1117|<b>下げ振り</b> (sagefuri): a plumb bob, used to check a vertical line.
+1118|<b>墨出し</b> (sumidashi): marking lines and dimensions on site before the work starts.
+1119|<b>巻尺</b> (makijaku): a tape measure. A <b>スパナ</b> (supana) is a spanner for nuts and bolts.
+1120|<b>グラインダー</b> (guraindā): a grinder. Wear eye protection and never remove the wheel guard.
+1121|Working at height
+1122|Falls from height are the biggest cause of death in Japanese construction: 110 of 288 deaths in 2021.
+1123|Work at 2 metres or higher needs fall protection such as a working platform and guard rails. A scaffold platform must be at least 40 cm wide.
+1124|<b>墜落制止用器具</b> (tsuiraku seishi-yō kigu): fall-arrest equipment. The full-harness type is required above 6.75 metres, and in construction it is advised above 5 metres.
+1125|Hook on to something strong, as high as you can. Wearing a harness without hooking it on is the same as not wearing one.
+1126|Lean a ladder at about 75 degrees. Too steep and you can fall backwards; too shallow and it can slip.
+1127|Heavy equipment and certificates
+1128|<b>玉掛け</b> (tamakake): slinging a load on a crane hook. Cranes rated at 1 tonne or more need the <b>技能講習</b> skills course; below 1 tonne needs <b>特別教育</b> special training.
+1129|Running an excavator or grader of 3 tonnes or more needs 技能講習. Under 3 tonnes, 特別教育 is enough.
+1130|Putting up or taking down scaffolding needs 特別教育.
+1131|Never stand under a hanging load or inside an excavator's turning circle.
+1132|Daily safety activities
+1133|<b>朝礼</b> (chōrei): the morning meeting: the day's plan, its hazards, and how everyone is feeling.
+1134|<b>KY活動</b> (KY katsudō): talking through the day's possible hazards and how to prevent them, before starting work.
+1135|<b>新規入場者教育</b> (shinki nyūjōsha kyōiku): safety training for workers new to a site. Almost half of fatal accidents happen in the first week.
+1136|<b>5S</b> (go-esu): sort, set in order, clean, keep clean, and discipline. A tidy site means fewer trips.
+1137|In summer, rest in the shade, take water and salt, and say so if you feel dizzy, to avoid <b>熱中症</b> (heatstroke).
+1138|Official textbooks and sources
+2662|JAC textbooks and exam dates (in several languages)
+2663|Official exam guidelines (PDF, Japanese)
+1141|scaffolding
+1142|formwork
+1143|reinforcing bar
+1144|excavation
+1145|welding
+1146|painting
+1147|waterproofing
+1148|piping
+1149|drawing, plan
+1150|work site
+1151|fall from height
+1152|electric shock
+1153|heavy machinery
+1154|crew boss
+1155|What causes the most deaths in construction?
+1156|Falls from height
+1157|Heatstroke
+1158|Electric shock
+1159|In 2021, 110 of 288 deaths were caused by falls.
+1160|From what height is fall protection required?
+1161|2 metres
+1162|5 metres
+1163|10 metres
+1164|From 2 metres there must be a platform, guard rails, or fall-arrest equipment.
+1165|Why are steel bars put in concrete?
+1166|Concrete is weak in tension
+1167|To make the concrete lighter
+1168|To make the concrete dry faster
+1169|Concrete is strong in compression but weak in tension; steel covers that weakness.
+1170|Which tool checks that a surface is level?
+1171|水平器 is a spirit level.
+1172|What do you need to sling loads on a 2.9-tonne crane?
+1173|Nothing
+1174|For cranes of 1 tonne or more, slinging needs 技能講習.
+1175|What is the safe angle for a leaning ladder?
+1176|About 75 degrees
+1177|About 45 degrees
+1178|About 90 degrees
+1179|About 75 degrees: not too steep and not too shallow.
+1180|What is the talk about hazards before work called?
+1181|KY stands for 危険予知, predicting danger.
+1182|Which order is correct?
+1183|Formwork, pouring, curing
+1184|Pouring, formwork, curing
+1185|Curing, formwork, pouring
+1186|The mould must be ready first, and concrete is cured after pouring.
+1187|Machines, measuring, quality control, basic electrics, and factory safety.
+1188|30 true/false, 40 minutes
+1189|65 out of 100
+1190|10 questions, 40 minutes
+1191|60 out of 100
+1192|The exam is split by type of work, such as metal processing, electronics assembly, metal surface treatment, cardboard, concrete, printing, textiles, and sewing. These lessons cover the basics shared by many types. We wrote them ourselves, following the official scope.
+1193|Metal processing
+1194|<b>鋳造</b> (chūzō): pouring molten metal into a mould. <b>ダイカスト</b> (die casting) injects it under pressure into a metal mould.
+1195|<b>鍛造</b> (tanzō): shaping metal by hammering or pressing.
+1196|<b>旋盤</b> (senban): a lathe. The workpiece turns.
+1197|<b>フライス盤</b> (furaisuban): a milling machine. The cutter turns.
+1198|<b>溶接</b> (yōsetsu): joining metal by melting it. Wear a welding mask, because the light damages your eyes.
+1199|<b>熱処理</b> (netsushori): heating and cooling metal to change its hardness. 焼入れ (quenching) makes steel harder.
+1200|Measuring and inspecting
+1201|<b>ノギス</b> (nogisu): vernier calipers, for outside, inside, and depth measurements. They usually read to 0.05 mm.
+1202|<b>マイクロメータ</b> (maikuromēta): a micrometer, which is more precise. It usually reads to 0.01 mm.
+1203|<b>公差</b> (kōsa): tolerance, the difference that is still accepted. For 20 ± 0.1 mm, parts from 19.9 to 20.1 mm pass.
+1204|Check the zero point before you measure, and wipe chips and oil off the part.
+1205|<b>抜取検査</b> (nukitori kensa): checking only samples. <b>全数検査</b> (zensū kensa) checks every piece.
+1206|Quality control
+1207|<b>QC七つ道具</b> (QC nanatsu dōgu): the seven QC tools, such as the Pareto chart, cause-and-effect diagram, histogram, and control chart.
+1208|<b>PDCA</b> (pī dī shī ē): plan, do, check, act, then repeat.
+1209|<b>4M</b> (yon emu): man, machine, material, and method. When quality changes, look for a change in one of these four.
+1210|<b>不良品</b> (furyōhin): a defective product. Set it apart, mark it, and report it. Never mix it with good ones.
+1211|<b>標準作業</b> (hyōjun sagyō): the standard way of working. Do not change the order on your own; suggest it first.
+1212|Reading technical drawings
+1213|Japanese drawings use third-angle projection (<b>第三角法</b>): the top view is drawn above the front view.
+1214|Thick solid line: visible edge. Dashed line: hidden edge. Thin chain line: centre line.
+1215|φ means diameter, R means radius, and C means a 45-degree chamfer.
+1216|Dimensions are in millimetres when no unit is written.
+1217|Electrics and assembly
+1218|Ohm's law: voltage = current × resistance. 100 V across 50 Ω gives 2 A.
+1219|Power = voltage × current. 100 V × 2 A = 200 W.
+1220|<b>はんだ付け</b> (handazuke): soldering. Heat the lead and the pad first, then add the solder.
+1221|<b>静電気</b> (seidenki): static electricity can ruin components. Wear an anti-static wrist strap.
+1222|Factory safety
+1223|Do not wear cloth gloves when using a drill or other rotating machine; they can pull your hand in.
+1224|Before cleaning or repairing: stop the machine, cut the power, and hang up a <b>点検中</b> (under inspection) sign.
+1225|Never remove or bypass machine guards or safety sensors.
+1226|If something is wrong: <b>止める・呼ぶ・待つ</b> (tomeru, yobu, matsu), stop, call, wait.
+2664|List of all SSW exams on the Immigration site (Japanese)
+1229|machine
+1230|part, component
+1231|assembly
+1232|inspection
+1233|measurement
+1234|defective product
+1235|quality
+1236|dimensions
+1237|metal mould, die
+1238|cutting
+1239|grinding, polishing
+1240|plating
+1241|emergency stop
+1242|check, inspection
+1243|delivery deadline
+1244|The size is 20 ± 0.1 mm. Which part is rejected?
+1245|Accepted parts are 19.9 to 20.1 mm.
+1246|What does a dashed line mean on a drawing?
+1247|A hidden edge
+1248|A visible edge
+1249|A centre line
+1250|Edges you cannot see are drawn as dashed lines.
+1251|On a lathe (旋盤), what turns?
+1252|The workpiece
+1253|The cutting tool
+1254|The machine table
+1255|On a lathe the workpiece turns; on a milling machine the cutter does.
+1256|Voltage is 100 V and resistance is 50 Ω. What is the current?
+1257|Current = voltage ÷ resistance = 100 ÷ 50.
+1258|You find a defective product. What do you do?
+1259|Set it apart, mark it, and report it
+1260|Fix it without telling anyone
+1261|Mix it in with the good ones
+1262|Defects must be kept apart so they are not shipped.
+1263|Cloth gloves when using a drill?
+1264|Do not wear them
+1265|You must wear them
+1266|Wear two pairs
+1267|The cloth can catch and pull your hand in.
+1268|What are the 4Ms in quality control?
+1269|Man, machine, material, method
+1270|Money, machine, market, method
+1271|Morning, noon, evening, night
+1272|Check these four when quality changes.
+1273|Welding, painting, parts of a ship, and confined-space hazards.
+1274|30 true/false, 60 minutes
+1275|Hands-on
+1276|6 types of work
+1277|Choose one: welding (溶接), painting (塗装), ironwork (鉄工), finishing (仕上げ), machining (機械加工), or electrical assembly (電気機器組立て). The practical test uses a real workpiece. We wrote the lessons below ourselves, following the official scope.
+1278|Parts of a ship and how it is built
+1279|<b>船首</b> (senshu): the bow, at the front. <b>船尾</b> (senbi) is the stern, at the back.
+1280|<b>右舷</b> (ugen): starboard, the right side. <b>左舷</b> (sagen) is port, the left side, facing forward.
+1281|<b>ブロック建造</b> (burokku kenzō): block construction: the ship is built in large blocks that are joined in the dock.
+1282|Usual order: cut the plates, bend them, assemble blocks, set them in the dock, weld them together, paint, launch (進水), then sea trials.
+1283|Welding
+1284|<b>手溶接</b> (te-yōsetsu): manual arc welding with a coated electrode.
+1285|<b>半自動溶接</b> (hanjidō yōsetsu): semi-automatic welding: the wire feeds itself and gas such as CO₂ protects the weld.
+1286|<b>ティグ溶接</b> (tigu yōsetsu): TIG welding with a tungsten electrode and argon gas. It gives a clean finish and suits stainless steel and aluminium.
+1287|Common defects: <b>ブローホール</b> (gas holes), <b>アンダーカット</b> (undercut), <b>溶込み不良</b> (poor penetration), and <b>割れ</b> (cracks).
+1288|Clean off rust, oil, and water first, because they cause gas holes. Strong wind also disturbs the shielding gas.
+1289|Arc welding needs <b>特別教育</b> (special training).
+1290|Painting
+1291|<b>下地処理</b> (shitaji shori): removing rust and oil before painting. This matters most for how long the paint lasts.
+1292|Layers: primer (下塗り), middle coat (中塗り), and top coat (上塗り). Let each dry before the next.
+1293|The bottom of the hull gets anti-fouling paint so that barnacles and algae do not stick.
+1294|Paint solvents burn easily and are harmful to breathe. Ventilate, wear an organic-vapour mask, and keep fire away.
+1295|Confined spaces and heights
+1296|<b>酸欠</b> (sanketsu): lack of oxygen. Normal air is about 21% oxygen; below 18% is dangerous.
+1297|Before entering a tank: measure oxygen and toxic gas, run the ventilation, and make sure someone is watching outside.
+1298|If a workmate collapses in a tank, do not rush in without breathing gear. Call for help.
+1299|On scaffolding, wear a harness and hook it on. Do not leave tools near the edge; they can fall on people below.
+1300|Preventing fire and electric shock
+1301|Welding sparks can fly several metres. Move flammable things away and keep an extinguisher ready.
+1302|Do not weld near painting work.
+1303|A sweaty body gets a shock easily. Use dry leather gloves and check for damaged cables.
+1304|Close the gas cylinder valve after use, and store cylinders upright and tied.
+1306|ship
+1307|shipyard
+1308|steel plate
+1309|deck
+1310|hull
+1311|rust
+1312|sparks
+1313|lack of oxygen
+1314|welding mask
+1315|cutting
+1316|hanging load
+1317|lifeline
+1318|Below what oxygen level is it dangerous?
+1319|Below 18%
+1320|Below 21%
+1321|Only below 10%
+1322|Normal air is about 21%. Below 18% counts as oxygen deficiency.
+1323|A workmate collapses inside a tank. What do you do first?
+1324|Call for help and do not go in without breathing gear
+1325|Go straight in and pull them out
+1326|Wait until they wake up
+1327|Many rescuers die because they go straight in.
+1328|Which side is 右舷?
+1329|Right
+1330|Left
+1331|Back
+1332|右 means right, facing the front of the ship.
+1333|What is a gas hole in a weld called?
+1334|Often caused by rust, oil, water, or disturbed shielding gas.
+1335|What matters most for how long paint lasts?
+1336|Surface preparation
+1337|The colour
+1338|The size of the tin
+1339|Paint does not stick to rust or oil.
+1340|Which welding uses a tungsten electrode and argon?
+1341|TIG uses a tungsten electrode that does not melt away.
+1342|Why must you not weld near painting work?
+1343|Solvent vapour can catch fire
+1344|The paint fades
+1345|Welding gets slower
+1346|Solvent vapour ignites easily from sparks.
+1347|Engine, brakes, electrics, and how to check a car safely.
+1348|3 tasks, 20 minutes
+1349|The level matches Japan's grade 3 mechanic exam (自動車整備士3級). It covers chassis and engine: structure, checks, repair, measuring tools, and oils and materials. We wrote the lessons below ourselves, following the official scope.
+1350|Three kinds of inspection
+1351|<b>日常点検</b> (nichijō tenken): the everyday check: tyres, lights, brakes, oil, and coolant.
+1352|<b>定期点検</b> (teiki tenken): the regular inspection. For private cars this is usually every 12 and 24 months.
+1353|<b>特定整備</b> (tokutei seibi): work that takes apart key systems such as the engine, brakes, and steering. The garage must be certified.
+1354|<b>車検</b> (shaken): the official roadworthiness inspection. For a new private car: after 3 years, then every 2 years.
+1355|How an engine works
+1356|The four strokes of a petrol engine: <b>吸入</b> (intake), <b>圧縮</b> (compression), <b>燃焼</b> (combustion), <b>排気</b> (exhaust).
+1357|In one four-stroke cycle the crankshaft turns twice and the camshaft once.
+1358|A petrol engine is lit by a spark plug. A diesel ignites by itself because compressed air gets very hot.
+1359|Engine oil lubricates, cools, cleans, seals, and prevents rust.
+1360|Do not open the radiator cap while the engine is hot; hot water can spray out.
+1361|Brakes and tyres
+1362|<b>ディスクブレーキ</b> (disuku burēki): pads squeeze a disc. In a <b>ドラムブレーキ</b> (drum brake), shoes press against the inside of a drum.
+1363|Air in the brake line makes the pedal feel soft. Remove it by <b>エア抜き</b> (bleeding).
+1364|Brake fluid damages paint. If you spill it, rinse with water at once.
+1365|The tread limit for passenger cars is 1.6 mm. When the <b>スリップサイン</b> (wear mark) shows, replace the tyre.
+1366|Tyre pressure that is too low wears the edges; too high wears the centre.
+1367|Electrics
+1368|To remove the battery, take off the <b>negative (−)</b> cable first. To fit it, connect the <b>positive (+)</b> first. This prevents a short circuit.
+1369|Charging a battery gives off hydrogen gas. Keep fire away and ventilate.
+1370|<b>オルタネーター</b> (orutanētā): the alternator, which makes electricity while the engine runs. The <b>スターター</b> (sutātā) turns the engine over to start it.
+1371|If a fuse blows, find the cause first, then replace it with the same amperage. Never fit a larger one.
+1372|Hybrid and electric cars use high voltage with orange cables. Do not touch them without special training.
+1373|Tools and measuring
+1374|<b>トルクレンチ</b> (toruku renchi): a torque wrench, for tightening to a set value. Do not use it to loosen bolts.
+1375|Tighten wheel nuts step by step in a cross pattern, not around in a circle.
+1376|<b>シックネスゲージ</b> (shikkunesu gēji): a feeler gauge, thin blades for measuring narrow gaps.
+1377|<b>サーキットテスター</b> (sākitto tesutā): a multimeter, for voltage, current, and resistance.
+1378|Workshop safety
+1379|After jacking up a car, put <b>リジッドラック</b> (axle stands) under it before you go underneath. A jack alone is not enough.
+1380|Use wheel chocks (輪止め) and the parking brake.
+1381|Running an engine indoors is dangerous, because carbon monoxide has no smell.
+1382|Oily rags can catch fire by themselves. Keep them in a metal bin with a lid.
+1384|maintenance, servicing
+1385|replacement
+1386|taking apart
+1387|adjustment
+1388|to tighten
+1389|to loosen
+1390|wear
+1391|leak
+1392|coolant
+1393|lubrication
+1394|exhaust gas
+1395|vehicle lights
+1396|strange noise
+1397|What is the order of the four strokes?
+1398|Intake, compression, combustion, exhaust
+1399|Compression, intake, exhaust, combustion
+1400|Intake, combustion, compression, exhaust
+1401|Which battery cable comes off first?
+1402|Negative (−)
+1403|Positive (+)
+1404|Either one
+1405|If you start with positive, a spanner touching the body can cause a short circuit.
+1406|The brake pedal feels soft. What is a likely cause?
+1407|Air in the brake line
+1408|The tyres are too new
+1409|The battery is full
+1410|Air can be compressed, so the pressure does not reach the brakes.
+1411|What is the tread limit for passenger cars?
+1412|Tyres below 1.6 mm may not be used.
+1413|The centre of the tyre wears faster. What does it say about the pressure?
+1414|Too high
+1415|Too low
+1416|Just right
+1417|An over-inflated tyre touches the road mostly at its centre.
+1418|Before you go under a jacked-up car?
+1419|Fit axle stands
+1420|Start the engine
+1421|Release the parking brake
+1422|A jack can drop suddenly.
+1423|How do you tighten wheel nuts?
+1424|In a cross pattern, step by step
+1425|Around the circle in one go
+1426|Only one nut tight
+1427|So the wheel sits evenly.
+1428|A 15 A fuse blows. What do you replace it with?
+1429|A piece of wire
+1430|A larger fuse can let the wiring burn.
+1431|Ground handling, baggage, danger zones, and aircraft maintenance.
+1432|Theory (ground)
+1433|30 questions, 45 minutes
+1434|Practical (ground)
+1435|Ground or maintenance
+1436|There are two exams: ground handling (空港グランドハンドリング) and aircraft maintenance (航空機整備). The numbers above are for ground handling. The maintenance exam has about 30 theory questions plus a practical on fastening and electrical measurement. We wrote the lessons below ourselves, following the official scope.
+1437|Ground handling jobs
+1438|<b>地上走行支援</b> (chijō sōkō shien): guiding aircraft in (marshalling, マーシャリング) and pushing them back (プッシュバック).
+1439|<b>手荷物・貨物</b> (tenimotsu, kamotsu): receiving, sorting, loading, and unloading baggage and cargo.
+1440|<b>機内清掃</b> (kinai seisō): cleaning the cabin quickly while checking for lost property and suspicious items.
+1441|There is also passenger service, moving in-flight meals, and refuelling.
+1442|Danger zones around aircraft
+1443|<b>航空機優先</b> (kōkūki yūsen): aircraft always come first. Vehicles stop and give way.
+1444|In front of a jet engine, people and objects can be sucked in. Behind it, the blast can throw people and vehicles.
+1445|A flashing red light on the aircraft (<b>衝突防止灯</b>, anti-collision light) means the engines are running or about to start. Keep away.
+1446|<b>FOD</b> (efu ō dī): foreign object debris such as bolts, plastic, or stones. Always pick it up, because it can wreck an engine.
+1447|Weight, balance, and dangerous goods
+1448|<b>ウエイト・アンド・バランス</b> (ueito ando baransu): total weight and centre of gravity must stay within limits. Load to the plan and never move items on your own.
+1449|<b>危険物</b> (kikenbutsu): items such as flammables, lithium batteries, and compressed gas. They have special labels and rules.
+1450|Lock containers (ULDs) and nets properly so the load does not shift in flight.
+1451|If a dangerous-goods package leaks, move away and report it. Do not touch it.
+1452|Airport security
+1453|<b>航空保安</b> (kōkū hoan): preventing hijacking and sabotage. Wear your access pass where it can be seen.
+1454|Do not lend your pass, and do not let anyone follow you through a door.
+1455|Suspicious object: do not touch it, do not move it, and report it at once.
+1456|Vehicles, weather, and clothing
+1457|Keep to the apron speed limit, and use a guide when moving a vehicle close to an aircraft.
+1458|As soon as you stop, set the parking brake and chock the wheels.
+1459|Lightning: outdoor work stops under the airport's rules. Strong wind: tie down equipment and empty containers.
+1460|Wear a high-visibility vest, safety shoes, and ear protection.
+1461|Preventing mistakes
+1462|<b>指差呼称</b> (shisa koshō): point and call out loud to confirm.
+1463|<b>ヒヤリ・ハット</b> (hiyari hatto): a near miss. Report it so it does not happen to someone else.
+1464|Do not skip steps even if the flight is late. Safety comes before punctuality.
+1465|If you bump the aircraft even lightly, you must report it. A small scratch can be dangerous in flight.
+1466|Aircraft maintenance basics
+1467|<b>締結</b> (teiketsu): fastening bolts, screws, and nuts with the right tool and the specified torque.
+1468|<b>回り止め</b> (mawaridome): locking so that nuts do not come loose, such as safety wire (セーフティワイヤ) or split pins.
+1469|<b>工具管理</b> (kōgu kanri): tool control: count tools before and after the job. If one is missing, the aircraft does not fly until it is found.
+1470|Work from the manual, then record and sign. Do not rely on memory.
+2665|Ground handling exam guidelines (PDF, Japanese)
+2666|Aircraft maintenance exam guidelines (PDF, Japanese)
+1473|aircraft
+1474|airport
+1475|runway
+1476|apron
+1477|baggage
+1478|cargo
+1479|loading
+1480|unloading
+1481|tow tractor
+1482|refuelling
+1483|danger zone
+1484|security check
+1485|departure
+1486|arrival
+1487|delay
+1488|The red light on the aircraft is flashing. What does it mean?
+1489|The engines are running or about to start
+1490|The aircraft is being cleaned
+1491|Baggage can be loaded now
+1492|Keep away from the aircraft while it flashes.
+1493|You see a bolt on the apron. What do you do?
+1494|Pick it up and report it
+1495|Leave it
+1496|Kick it to the side
+1497|It is FOD and can be sucked into an engine.
+1498|Your baggage truck meets an aircraft. Who goes first?
+1499|The aircraft
+1500|The baggage truck
+1501|Whoever is faster
+1502|航空機優先: aircraft always come first.
+1503|Your trolley bumps the aircraft, but you see no damage. What do you do?
+1504|Report it anyway
+1505|Say nothing
+1506|Report it tomorrow
+1507|Small damage may be invisible but dangerous.
+1508|There is an unattended bag in the corridor. What is right?
+1509|Do not touch it; report it at once
+1510|Open it to look for a name
+1511|Move it to the side
+1512|Suspicious items must not be moved.
+1513|Why must you not move cargo on your own?
+1514|It changes the aircraft's balance
+1515|It makes the cabin cold
+1516|It makes the bags dirty
+1517|The centre of gravity must match the loading plan.
+1518|One tool is missing after maintenance. What happens?
+1519|The aircraft is held until it is found
+1520|Just buy a new tool
+1521|Note it next month
+1522|A tool left inside can jam controls or damage an engine.
+1523|Front desk, guest service, rooms, restaurant, and polite Japanese.
+1524|About 30 multiple choice
+1525|Front desk, guests, restaurant
+1526|The exam covers four jobs: front desk, promotion, guest service, and restaurant service, plus manners and safety. We wrote the lessons below ourselves, following the official scope.
+1527|Manners and appearance
+1528|<b>身だしなみ</b> (midashinami): tidy hair, short nails, a clean uniform, a name badge, and no strong perfume.
+1529|Three bows: <b>会釈</b> (eshaku) about 15 degrees, <b>敬礼</b> (keirei) about 30 degrees, and <b>最敬礼</b> (saikeirei) about 45 degrees.
+1530|When a guest passes, stop, step aside, and greet them. Do not walk between guests.
+1531|Show directions with an open hand, not one finger.
+1532|Never give guest information, including the room number, to anyone else.
+1533|Polite language for guests
+1534|<b>いらっしゃいませ</b> (irasshaimase): welcome.
+1535|<b>かしこまりました</b> (kashikomarimashita): certainly. Use it when you accept a request, not わかった.
+1536|<b>少々お待ちください</b> (shōshō omachi kudasai): please wait a moment.
+1537|<b>申し訳ございません</b> (mōshiwake gozaimasen): we are very sorry.
+1538|<b>恐れ入りますが</b> (osoreirimasu ga): I am sorry to trouble you, but… Used before asking for something.
+1539|<b>ごゆっくりどうぞ</b> (goyukkuri dōzo): please take your time and enjoy.
+1540|The front desk
+1541|Check-in: greet, confirm the booking, ask the guest to fill in the register (<b>宿泊者名簿</b>), explain facilities and breakfast, then hand over the key.
+1542|Foreign guests who do not live in Japan must show a passport, and the hotel keeps a copy.
+1543|Check-out: take the key, check extra charges, take payment, and thank the guest.
+1544|Say the room number quietly or point to it on paper, so others do not hear it.
+1545|Phone: answer within three rings, give the hotel's name, and repeat the message back.
+1546|Guest rooms
+1547|Knock and say who you are before you enter, even if the room looks empty.
+1548|Usual order: open the window, remove rubbish and used linen, clean the bathroom, make the bed, dust, vacuum, then check the amenities.
+1549|Do not move guests' belongings. Record lost property with place, time, and room number.
+1550|The sign <b>起こさないでください</b> means do not disturb, so do not go in.
+1551|Japanese inns and baths
+1552|<b>旅館</b> (ryokan): a Japanese-style inn with tatami, futon, and usually dinner.
+1553|Take off shoes and slippers before stepping on tatami.
+1554|<b>温泉</b> (onsen): a hot spring. Tell guests to wash first, keep towels out of the water, and not to wear swimwear.
+1555|<b>浴衣</b> (yukata): worn with the left side over the right. The other way round is for the dead.
+1556|Restaurant service
+1557|Take guests to the table, pull out the chair, and hand over the menu. Ask about allergies and food they cannot eat.
+1558|Do not touch the rim of a glass or the end of a spoon that goes in the mouth.
+1559|Halal or vegetarian guests: do not guess. Ask the kitchen, including about stock and mirin.
+1560|Japanese table setting: rice at the front left, soup at the front right.
+1561|Promotion, complaints, and emergencies
+1562|<b>企画・広報</b> (kikaku, kōhō): creating stay plans and promoting them through websites, social media, and travel agents.
+1563|Complaints: apologise, listen to the end, take notes, report to your supervisor, and tell the guest what will happen. Do not argue.
+1564|Fire: shout a warning, call 119, and lead guests down the emergency stairs. Do not use the lift.
+1565|Guest suddenly ill: do not leave them alone, call your supervisor, and dial 119 if it is serious.
+1567|stay
+1568|guest room
+1569|fully booked
+1570|vacant room
+1571|key
+1572|breakfast included
+1573|room only
+1574|futon
+1575|guidance
+1576|receipt
+1577|luggage storage
+1578|complaint
+1579|Someone phones and asks for a guest's room number. What do you do?
+1580|Do not tell them
+1581|Tell them
+1582|Tell them if they sound polite
+1583|Guest information must be protected.
+1584|A guest asks for an extra towel. What is the polite reply?
+1585|かしこまりました is the polite way to accept a request.
+1586|There is a fire in the hotel. Which way do you send guests?
+1587|Emergency stairs
+1588|The lift
+1589|They wait in their rooms
+1590|A lift can stop or fill with smoke.
+1591|How is a yukata worn correctly?
+1592|Left side on top
+1593|Right side on top
+1594|Either way
+1595|Right over left is for the dead.
+1596|What is the deepest bow, used for apologies?
+1597|最敬礼 is about 45 degrees.
+1598|What does 「素泊まり」 mean?
+1599|Room only, no meals
+1600|Bed and breakfast
+1601|Fully booked
+1602|素泊まり is the room only, without meals.
+1603|A room looks empty and you want to clean it. What comes first?
+1604|Knock and say who you are
+1605|Walk straight in
+1606|Call the police
+1607|The guest may still be inside.
+1608|Where do rice and soup go in a Japanese setting?
+1609|Rice left, soup right
+1610|Rice right, soup left
+1611|Both in the middle
+1612|Seen from the guest's side.
+1613|Truck, taxi, and bus: road rules, loading, and passenger service.
+1614|30 true/false
+1615|20 multiple choice
+1616|Total time
+1617|60% in each part
+1618|Choose truck, taxi, or bus. You also need the right Japanese licence: class 1 for trucks, class 2 (第二種免許) for taxis and buses. Taxis and buses ask for a higher level of Japanese than trucks; check the latest rules. We wrote the lessons below ourselves, following the official scope.
+1619|Before and after driving
+1620|<b>点呼</b> (tenko): a roll call before and after duty: your health, alcohol, the vehicle, and the route.
+1621|An alcohol check with a device is required. Any trace of alcohol means you may not drive.
+1622|<b>日常点検</b> (nichijō tenken): check tyres, wheel nuts, brakes, lights, oil, and mirrors before you leave.
+1623|<b>運転日報</b> (unten nippō): the daily log: times, distance, rest stops, and anything that happened.
+1624|If you slept badly or feel ill, say so at the 点呼. Do not push yourself.
+1625|Japanese road rules
+1626|Traffic drives on the <b>left</b>.
+1627|<b>一時停止</b> (ichiji teishi): the red upside-down triangle reading 止まれ. Stop completely at the line, not just slow down.
+1628|The general limit on ordinary roads without signs is 60 km/h. Since September 2026, narrow roads with no centre line are limited to 30 km/h.
+1629|Pedestrians at a crossing always come first. If someone is about to cross, stop.
+1630|Holding a phone while driving is banned and heavily fined.
+1631|Turning left: watch for bikes in your blind spot (<b>巻き込み</b>).
+1632|Stopping distance and working hours
+1633|Stopping distance = reaction distance (空走距離) + braking distance (制動距離).
+1634|Doubling your speed makes the braking distance about four times longer.
+1635|Wet roads, heavy loads, and worn tyres all make it longer.
+1636|Truck drivers: after 4 hours of driving, rest for at least 30 minutes.
+1637|Long downhill: use engine braking. If you keep using the foot brake it can overheat and stop working.
+1638|Trucks: loading
+1639|<b>最大積載量</b> (saidai sekisairyō): the maximum load shown on the vehicle. Going over it is <b>過積載</b> (overloading) and against the law.
+1640|Spread the load evenly around the centre, heavy items at the bottom, then tie it down. A lopsided load makes the truck tip over easily.
+1641|Check the ropes again after driving for a while and at each rest stop.
+1642|Wear a helmet when you climb on the truck bed, and do not jump down.
+1643|Set the parking brake and chock the wheels before loading or unloading.
+1644|Taxi and bus: serving passengers
+1645|Taxi: repeat the destination and confirm the route, “<b>〜までですね</b>”. The driver opens and closes the rear left door.
+1646|Make sure passengers wear seat belts: <b>シートベルトをお締めください</b>.
+1647|Bus: do not move until passengers are seated or holding on. Announce “<b>発車します</b>” (we are leaving).
+1648|Wheelchair: lower the ramp, lock its brakes, strap it in, and say so before you move.
+1649|Before finishing, check the seats for lost property and anyone asleep.
+1650|If there is an accident
+1651|Order: stop, help the injured, call <b>119</b>, prevent a second accident, report to the police on <b>110</b>, then contact the company.
+1652|Leaving the scene is a hit and run (<b>ひき逃げ</b>), a serious crime.
+1653|Breakdown on an expressway: put on hazard lights, set out the triangle, and wait behind the guard rail, not in the car.
+1654|Even small accidents must be reported to the police.
+1656|driver
+1657|licence
+1658|passenger
+1659|truck bed
+1660|overloading
+1661|junction
+1662|traffic light
+1663|traffic jam
+1664|expressway
+1665|go slowly
+1666|overtaking
+1667|distance between vehicles
+1668|delivery
+1669|fare
+1670|You see a 止まれ sign. What do you do?
+1671|Stop completely
+1672|Just slow down
+1673|Sound the horn and drive on
+1674|The wheels must stop fully at the line.
+1675|Speed goes from 30 to 60 km/h. The braking distance becomes?
+1676|About 4 times longer
+1677|About twice as long
+1678|The same
+1679|Braking distance grows with the square of the speed.
+1680|A little alcohol shows up at the 点呼. What happens?
+1681|You may not drive
+1682|You may drive slowly
+1683|You may after a coffee
+1684|Coffee does not remove alcohol.
+1685|A truck with a 4,000 kg limit carries 80 boxes of 55 kg. What is the result?
+1686|It is overloaded
+1687|It is within the limit
+1688|It is exactly at the limit
+1689|80 × 55 = 4,400 kg, which is 400 kg over.
+1690|After driving a truck for 4 hours, you rest for at least?
+1691|30 minutes
+1692|5 minutes
+1693|No rest needed
+1694|The rule for truck drivers: 30 minutes after 4 hours of driving.
+1695|You hit a cyclist. What do you do first?
+1696|Stop and help the injured person
+1697|Call your boss and drive on
+1698|Take photos of your car
+1699|Helping the injured is your first duty.
+1700|You break down on an expressway. Where is it safe to wait?
+1701|Behind the guard rail
+1702|Inside the car
+1703|Behind the car
+1704|Stopped cars are often hit from behind.
+1705|What licence do taxis and buses need?
+1706|Only an international permit
+1707|Carrying paying passengers needs a class 2 licence.
+1708|Track, electrics, rolling stock, and station staff, with safety at the centre.
+1709|30 questions
+1710|20 questions
+1711|Choose one of five: track maintenance (軌道整備), electrical maintenance (電気設備整備), rolling stock maintenance (車両整備), rolling stock manufacturing (車両製造), or transport staff (運輸係員). Transport staff need a higher level of Japanese; check the latest rules. We wrote the lessons below ourselves, based on each type of work.
+1712|Rails and track
+1713|<b>レール</b> (rēru): rail. <b>まくらぎ</b> (makuragi) are the sleepers beneath it, and <b>バラスト</b> (barasuto) is the crushed stone that supports them.
+1714|<b>軌間</b> (kikan): gauge, the distance between the rails. Many ordinary lines use 1,067 mm; the Shinkansen uses 1,435 mm.
+1715|<b>分岐器</b> (bunkiki): points, which move a train to another track. Never step on them; they can move suddenly.
+1716|Rails expand in the heat and can buckle, so joint gaps (遊間) are checked.
+1717|The stone is tamped to bring the track back to level (つき固め).
+1718|Working near the track
+1719|<b>列車見張員</b> (ressha miharin): the lookout, who only watches for trains and gives the signal. They do no other work.
+1720|When the warning comes: stop work, take all tools, and move to a safe place (<b>待避</b>, taihi).
+1721|Never enter the track without permission, even if you see no train.
+1722|Before crossing a track: stop, point right and left, and say “<b>右よし、左よし</b>”.
+1723|When finished, count your tools. One spanner left on the rail can derail a train.
+1724|Railway electrics
+1725|<b>架線</b> (kasen): the overhead wire. It can carry 1,500 V DC or 20,000 V AC; the Shinkansen uses 25,000 V AC.
+1726|High voltage can shock you without contact, just by coming close. Long objects such as ladders are dangerous.
+1727|Safe order: cut the power, test that it is off (検電), fit the earth (接地), and only then work.
+1728|<b>信号</b> (shingō): signals. Red is stop, yellow is caution, green is go. If a signal fails, treat it as stop.
+1729|Rolling stock and its checks
+1730|<b>台車</b> (daisha): on a railway this is the bogie, the frame with wheels and axles. In a warehouse the same word means a trolley.
+1731|<b>パンタグラフ</b> (pantagurafu): the roof device that takes power from the overhead wire.
+1732|<b>制輪子</b> (seirinshi): the brake block that presses on the wheel. Its thickness is checked.
+1733|Wheels are checked for wear, cracks, and flat spots (フラット) caused by locked wheels.
+1734|Bolts get an alignment mark (<b>合いマーク</b>). If the line has shifted, the bolt is loose.
+1735|Station and train staff
+1736|Announce arrivals: <b>電車がまいります。黄色い線の内側へお下がりください</b> (a train is coming; please stand behind the yellow line).
+1737|Someone falls on the track: press the <b>非常停止ボタン</b> (emergency stop button) first. Do not go down after them.
+1738|Item dropped on the track: staff pick it up with a grabber once it is safe.
+1739|Wheelchair users: bring the ramp and tell the destination station.
+1740|When trains are late: explain why, for how long, and which other line to use.
+2667|Track maintenance exam guidelines (PDF, Japanese)
+2668|Electrical maintenance exam guidelines (PDF, Japanese)
+2669|Rolling stock maintenance exam guidelines (PDF, Japanese)
+2670|Rolling stock manufacturing exam guidelines (PDF, Japanese)
+2671|Transport staff exam guidelines (PDF, Japanese)
+1746|railway track
+1747|station
+1748|electric train
+1749|level crossing
+1750|carriage, rolling stock
+1751|wheel
+1752|overhead wire
+1753|power cut
+1754|moving clear to safety
+1755|last train
+1756|change of trains
+1757|service cancelled
+1758|derailment
+1759|conductor
+1760|Someone falls on the track. What do staff do first?
+1761|Press the emergency stop button
+1762|Climb down to help
+1763|Announce a delay
+1764|Trains must be stopped before anyone goes down.
+1765|What does a 列車見張員 do?
+1766|Only watch for trains
+1767|Watch while also working
+1768|Sell tickets
+1769|Doing other work would divide their attention.
+1770|After the power is cut, what comes next?
+1771|Test that it is off
+1772|Touch the wire
+1773|Call the train
+1774|The order is cut, test (検電), earth (接地), then work.
+1775|The alignment mark on a bolt has shifted. What does it mean?
+1776|The bolt is loose
+1777|The bolt is too tight
+1778|The bolt is new
+1779|合いマーク shows when a bolt has moved.
+1780|What is the Shinkansen's track gauge?
+1781|Many ordinary lines use 1,067 mm.
+1782|Why must you not step on points?
+1783|They can move and trap your foot
+1784|They can get dirty
+1785|They make a loud noise
+1786|Points are moved remotely without warning.
+1787|Catching fish, fish farming, keeping fish fresh, and safety at sea.
+1788|True or false
+1789|Multiple choice with pictures
+1790|Fishing pass
+1791|65% combined
+1792|Farming pass
+1793|74% combined
+1794|Choose fishing (漁業) or aquaculture (養殖業). The official sample questions are written in hiragana, and the practical part asks you to recognise fish from photos, so learn fish names together with pictures. We wrote the lessons below ourselves, following the official scope.
+1795|Types of fishing
+1796|<b>沿岸漁業</b> (engan gyogyō): coastal fishing from small boats, usually returning the same day.
+1797|<b>沖合漁業</b> (okiai gyogyō): offshore fishing, for a few days. <b>遠洋漁業</b> (en'yō gyogyō) is distant-water fishing that can last months.
+1798|<b>底びき網</b> (sokobikiami): a bottom trawl, dragged along the sea floor.
+1799|<b>まき網</b> (makiami): a purse seine, set in a circle around a school of fish.
+1800|<b>はえ縄</b> (haenawa): a longline with many hooks, for example for tuna.
+1801|<b>定置網</b> (teichiami): a set net fixed in one place that waits for fish to swim in.
+1802|<b>刺し網</b> (sashiami): a gill net; fish get caught in the mesh.
+1803|Fish you should recognise
+1804|<b>まぐろ</b> (maguro): tuna. <b>かつお</b> (katsuo): skipjack, with stripes on its belly.
+1805|<b>さば</b> (saba): mackerel, with wavy lines on its back. <b>あじ</b> (aji): horse mackerel, with hard scales along its side.
+1806|<b>いわし</b> (iwashi): sardine, with dots on its side. <b>さんま</b> (sanma): saury, long and thin like a sword.
+1807|<b>たい</b> (tai): sea bream, red. <b>ぶり</b> (buri): yellowtail, with a yellow stripe on its side.
+1808|<b>ひらめ・かれい</b> (hirame, karei): flatfish. With the belly down, hirame usually has its eyes on the left and karei on the right.
+1809|<b>いか・たこ</b> (ika, tako): squid and octopus. <b>かに・えび</b> (kani, ebi): crab and prawn.
+1810|Keeping fish fresh
+1811|<b>鮮度</b> (sendo): freshness. Chill the catch as soon as possible.
+1812|<b>活け締め</b> (ikejime): killing the fish quickly and bleeding it (血抜き), so it stays fresh longer.
+1813|Fresh fish: clear eyes, bright red gills, a firm body, and no bad smell.
+1814|Iced water (氷水) chills faster and more evenly than ice alone.
+1815|<b>選別</b> (senbetsu): sorting by type, size, and quality. Do not throw the fish.
+1816|Aquaculture
+1817|<b>海面養殖</b> (kaimen yōshoku): sea farming with cages, ropes, or rafts. <b>陸上養殖</b> (rikujō yōshoku) uses man-made tanks on land.
+1818|<b>給餌</b> (kyūji): feeding. Too much dirties the water; too little slows growth.
+1819|Check daily: water temperature, oxygen, appetite, how the fish swim, and any dead fish. Remove dead fish at once.
+1820|<b>赤潮</b> (akashio): red tide, a plankton bloom that turns the sea reddish and can kill fish. Report it at once.
+1821|Oysters (かき), scallops, and nori seaweed are not fed; they live on what is in the sea.
+1822|Safety on board
+1823|<b>救命胴衣</b> (kyūmei dōi): a life jacket. Always wear it on deck.
+1824|Never stand inside a loop of rope or a net going out; it can drag you into the sea.
+1825|Do not stand in line with a tight rope. If it breaks it whips back hard.
+1826|Man overboard: shout “<b>人が落ちた</b>”, throw a lifebuoy, and keep pointing at the person.
+1827|Fasten your helmet's chin strap tightly and wear non-slip boots.
+1828|Emergency at sea: call the Coast Guard on <b>118</b>.
+1829|Fishing rules
+1830|<b>禁漁期</b> (kinryōki): closed season. <b>禁漁区</b> (kinryōku): closed area.
+1831|Fish that are too small go back in the sea so stocks do not run out.
+1832|Never throw rubbish, old nets, or oil in the sea. Bring them back.
+2672|Official sample questions and study materials (大日本水産会)
+2673|Fishing exam guidelines (PDF, Japanese)
+2674|Aquaculture exam guidelines (PDF, Japanese)
+1836|fish
+1837|fishing boat
+1838|net
+1839|line fishing
+1840|bait, feed
+1841|harbour
+1842|waves
+1843|tide, current
+1844|landing the catch
+1845|fish farming
+1846|young fish
+1847|shellfish
+1848|seaweed
+1849|captain
+1850|storm
+1851|What is the Japan Coast Guard's emergency number?
+1852|118 is for the sea, 110 police, 119 ambulance and fire.
+1853|Which net is set around a school of fish?
+1854|巻く (maku) means to wrap around.
+1855|What does fresh fish look like?
+1856|Clear eyes and red gills
+1857|Cloudy eyes and brown gills
+1858|A soft body
+1859|Eyes, gills, and firmness are the easiest signs.
+1860|The net rope is running out. Where must you not stand?
+1861|Inside a loop of the rope
+1862|Near the cabin
+1863|Behind the rail
+1864|Your foot can be caught and dragged.
+1865|The sea turns red and farmed fish die. What is it called?
+1866|赤潮 is caused by too much plankton.
+1867|What is fishing near the coast in small boats called?
+1868|沿岸 means along the coast.
+1869|What happens if you feed too much?
+1870|The water gets dirty
+1871|The fish get smaller
+1872|The sea gets colder
+1873|Leftover feed rots and uses up oxygen.
+1874|Planting, tending, felling, and using a chainsaw safely.
+1875|30 true/false, 30 minutes
+1876|Hands-on chainsaw test
+1877|The practical test uses a real chainsaw, at the level of the national grade 3 forestry skills test. You need hands-on practice with an instructor; reading is not enough. We wrote the lessons below ourselves, following the official scope.
+1878|The forest cycle
+1879|<b>地ごしらえ</b> (jigoshirae): clearing branches from the ground before planting.
+1880|<b>植付け</b> (uetsuke): planting seedlings. Main species: <b>スギ</b> (cedar), <b>ヒノキ</b> (cypress), and <b>カラマツ</b> (larch).
+1881|<b>下刈り</b> (shitagari): cutting grass and brush in summer so the seedlings get light.
+1882|<b>枝打ち</b> (edauchi): pruning lower branches so the timber has no knots.
+1883|<b>間伐</b> (kanbatsu): thinning so the remaining trees grow large and light reaches the forest floor.
+1884|<b>主伐</b> (shubatsu): the final harvest for sale, followed by replanting.
+1885|Felling a tree
+1886|<b>受け口</b> (ukeguchi): the notch on the side where the tree will fall. It is at least a quarter of the stump diameter deep; for large trees (70 cm and over), at least a third.
+1887|<b>追い口</b> (oiguchi): the back cut from the opposite side, a little above the bottom of the notch.
+1888|<b>つる</b> (tsuru): the hinge left between the two cuts, about a tenth of the diameter. It guides the fall and must never be cut through.
+1889|<b>くさび</b> (kusabi): a wedge driven into the back cut so the saw does not jam and the tree falls the right way.
+1890|Before felling: choose the direction, clear around your feet, and prepare an escape path diagonally behind you.
+1891|No one else may be within <b>twice the height of the tree</b>. Give a signal with a whistle and your voice.
+1892|Hung-up trees
+1893|<b>かかり木</b> (kakarigi): a felled tree caught in another tree. It causes many fatal accidents.
+1894|Never cut the tree that is holding it up, and never go or work under it.
+1895|Bring it down with the right tool, such as a turning hook or winch. If you cannot, mark the area off and report it.
+1896|The chainsaw
+1897|Felling with a chainsaw at work needs <b>特別教育</b> (special training).
+1898|<b>キックバック</b> (kikkubakku): kickback: the saw jumps towards you when the upper tip of the bar touches something. Do not cut with the tip.
+1899|Hold it with both hands, thumbs around the handles, and never lift it above your shoulders.
+1900|Start it on the ground with the chain brake on, and switch it off when you move.
+1901|Refuel only when the engine is off and cool, away from fire.
+1902|A blunt chain is dangerous: fine, flour-like dust means it needs sharpening.
+1903|Clothing and hazards in the forest
+1904|Wear a helmet with face and ear protection, gloves, safety boots, and <b>防護ズボン</b> (chainsaw trousers).
+1905|Too much vibration damages nerves and blood flow in the fingers (<b>振動障害</b>). Use is usually limited to 2 hours a day.
+1906|Hornets (ハチ): do not swat; move away slowly. If you have trouble breathing after a sting, call 119.
+1907|There are also bears, mamushi snakes, and ticks. Work in pairs at least and stay in contact.
+1908|On a slope, never work directly above or below someone else.
+1910|forest
+1911|mountain
+1912|tree, wood
+1913|seedling
+1914|felling
+1915|log
+1916|branch
+1917|root
+1918|slope
+1919|brush cutter
+1920|hauling out
+1921|whistle
+1922|bee, hornet
+1923|bear
+1924|You are felling a 20 m tree. How far away must others be?
+1925|The distance is twice the height of the tree.
+1926|What is the notch on the falling side called?
+1927|追い口 is cut from the opposite side.
+1928|What is the つる for?
+1929|A hinge that guides the fall
+1930|A seat
+1931|A place to tie a rope
+1932|If you cut through it, you lose control of the fall.
+1933|A felled tree is caught in another. What is forbidden?
+1934|Cutting the tree that holds it
+1935|Marking the area off
+1936|Both trees can fall on you.
+1937|When does kickback happen?
+1938|The upper tip of the bar touches something
+1939|The fuel runs out
+1940|The chain is too sharp
+1941|That is why you do not cut with the tip.
+1942|What is 間伐 for?
+1943|To give space and light
+1944|To dry the soil
+1945|To drive away bears
+1946|Thinning lets the remaining trees grow large.
+1947|Types of wood, drying, sawmill machines, and safety.
+1948|32 questions
+1949|3 questions
+1950|The practical part asks you to judge pictures and calculate a work plan, such as the number of boards or volume of timber. We wrote the lessons below ourselves, following the official scope.
+1951|Knowing wood
+1952|<b>針葉樹</b> (shin'yōju): softwood such as cedar and cypress. Light, straight, and easy to work.
+1953|<b>広葉樹</b> (kōyōju): hardwood such as oak and zelkova. Usually heavier and harder.
+1954|<b>心材</b> (shinzai): heartwood, the darker centre that resists rot. <b>辺材</b> (henzai): sapwood, the paler outer part that insects attack more easily.
+1955|<b>年輪</b> (nenrin): growth rings. <b>節</b> (fushi): a knot, where a branch was.
+1956|<b>柾目</b> (masame): straight grain, more stable. <b>板目</b> (itame): flat, wavy grain that warps more easily.
+1957|Moisture and drying
+1958|<b>含水率</b> (gansuiritsu): moisture content: weight of water divided by weight of dry wood, times 100.
+1959|Example: wet wood weighs 150 kg and 100 kg when fully dry. Moisture is (150 − 100) ÷ 100 × 100 = <b>50%</b>.
+1960|Wood shrinks as it dries, mostly below about 30%. If it is used before it is dry, it can crack and warp.
+1961|<b>天然乾燥</b> (tennen kansō): air drying, which is slow. <b>人工乾燥</b> (jinkō kansō): kiln drying, which is fast and controlled.
+1962|Put small strips (桟木) between boards so air can pass.
+1963|Wood products
+1964|<b>製材</b> (seizai): logs sawn into beams and boards.
+1965|<b>合板</b> (gōhan): plywood. Thin sheets (単板) are glued with the grain crossing, so it is strong in every direction.
+1966|<b>集成材</b> (shūseizai): glued laminated timber, with the grain running the same way, for large beams.
+1967|<b>プレカット</b> (purekatto): timber cut and jointed at the factory before it goes to the building site.
+1968|Calculating timber
+1969|Volume of a beam: thickness × width × length in metres. 10.5 cm × 10.5 cm × 3 m = 0.105 × 0.105 × 3 = about <b>0.033 m³</b>.
+1970|One hundred of them are about 3.3 m³.
+1971|<b>歩留まり</b> (budomari): yield: product divided by raw material. 10 m³ of logs making 6 m³ of boards is 60%.
+1972|Days needed = total work ÷ output per day. 1,200 boards at 300 a day take 4 days.
+1973|Machines and safety
+1974|<b>帯のこ盤</b> (obinokoban): a band saw for splitting large timber. <b>丸のこ盤</b> (marunokoban): a circular saw.
+1975|<b>かんな盤</b> (kannaban): a planer that smooths the surface.
+1976|Do not wear gloves near a turning blade. Push small pieces with a push stick, not your fingers.
+1977|<b>反発</b> (hanpatsu): kickback, when wood is thrown back from the saw. Do not stand directly behind the cutting line.
+1978|Switch off and wait until the blade has fully stopped before removing offcuts or cleaning.
+1979|Wood dust can burn and explode. Run the dust extractor, wear a mask, and keep fire away.
+1980|Stacked timber can roll. Use chocks and take pieces from the top.
+1982|timber
+1983|sawmill
+1984|board
+1985|post
+1986|drying
+1987|glue
+1988|blade
+1989|thickness
+1990|width
+1991|length
+1992|crack
+1993|warp
+1994|wood waste
+1995|dust extractor
+1996|Wet wood weighs 130 kg, fully dry 100 kg. What is the moisture content?
+1997|Why is plywood strong in every direction?
+1998|The grain of each layer crosses the next
+1999|It is made of iron
+2000|It has thick paint
+2001|The sheets are glued at 90 degrees to each other.
+2002|You are cutting a small piece on a circular saw. What is safe?
+2003|Use a push stick
+2004|Push it with your fingertips
+2005|Wear thick gloves
+2006|Keep fingers away from the blade; gloves can catch.
+2007|900 boards at 150 a day. How many days?
+2008|6 days
+2009|5 days
+2010|9 days
+2011|Which is a 針葉樹?
+2012|Sugi (cedar)
+2013|Keyaki
+2014|Sugi has needles; oak and keyaki have broad leaves.
+2015|What is the danger of wood dust in the air?
+2016|It can burn and explode
+2017|It makes the wood wet
+2018|There is none
+2019|That is why the dust extractor must be on.
+2020|Sorting, washing, ironing, and checking hotel and hospital linen.
+2021|Status
+2022|New field, January 2026
+2023|Exam format
+2024|Not found yet
+2025|Workplace
+2026|Industrial laundry
+2027|We have not found the official exam guidelines for this field, so we do not list the number of questions or pass mark. The lessons below cover the basics of the job, not the exam scope. Check the latest announcements before you apply.
+2028|What linen supply is
+2029|A company rents out and washes sheets, towels, uniforms, and patient clothing for hotels, hospitals, and restaurants.
+2030|The flow: collect, sort, wash, spin, dry, iron, fold, inspect, pack, then deliver.
+2031|<b>リネン</b> (rinen): sheets, pillowcases, towels, and similar textiles.
+2032|Sorting and hygiene
+2033|<b>汚れ物</b> (yogoremono): used linen. It is kept apart from clean linen so germs do not spread.
+2034|Sort by fabric, colour, how dirty it is, and customer.
+2035|Check for items left inside: pens, keys, even needles in hospital linen. Do not squeeze it with bare hands.
+2036|Linen that may carry infection comes in special bags. Wear gloves, a mask, and an apron.
+2037|Wash your hands and change your apron before moving to the clean area.
+2038|Washing and drying
+2039|Four things decide the result: water temperature, detergent, machine action, and time.
+2040|Do not overfill the machine; the dirt will not come out.
+2041|Never mix chlorine bleach with acid; it makes toxic gas.
+2042|<b>乾燥機</b> (kansōki): the dryer. Clean the lint filter every day, because lint catches fire easily.
+2043|Hot linen in a pile can catch fire by itself. Let it cool first.
+2044|Ironing, folding, and checking
+2045|<b>ロールアイロナー</b> (rōru aironā): a large roller ironer for sheets. It can pull your hand in, so feed the cloth by its edge.
+2046|Learn where the emergency stop is before you start.
+2047|Check for stains, tears, hair, and smells. Items that fail are set aside for rewashing or repair.
+2048|Count the pieces in each bundle and match the delivery slip.
+2049|Safety and health
+2050|The rooms are hot. Take water and salt regularly to avoid <b>熱中症</b> (heatstroke).
+2051|Wet floors are slippery and linen trolleys are heavy. Push slowly and look ahead.
+2052|If cloth jams, press stop first and only then pull it out.
+2053|When you stand for a long time, shift your feet and stretch.
+2054|laundry
+2055|sorting
+2056|dryer
+2057|spinning out water
+2058|to fold
+2059|sheet
+2060|pillowcase
+2061|uniform
+2062|stain
+2063|tear
+2064|bleach
+2065|infection
+2066|delivery to a customer
+2067|collection
+2068|Why are used and clean linen kept apart?
+2069|So germs do not spread
+2070|So they dry faster
+2071|To save money
+2072|Clean linen could be contaminated again.
+2073|The dryer's lint filter is not cleaned. What is the danger?
+2074|Fire
+2075|The cloth changes colour
+2076|Water overflows
+2077|Lint burns very easily.
+2078|Cloth jams in the roller ironer. What do you do first?
+2079|Press stop
+2080|Pull it out quickly by hand
+2081|Add more cloth
+2082|The roller can pull your hand in.
+2083|You find a needle in hospital linen. What do you do?
+2084|Do not touch it by hand, and report it
+2085|Throw it in the normal bin
+2086|Put it in your pocket
+2087|Used needles can carry disease.
+2088|What must chlorine bleach never be mixed with?
+2089|Acid
+2090|Towels
+2091|Sorting waste, processing machines, hazardous items, and fire prevention.
+2092|Processing plant
+2093|Types of waste in Japan
+2094|<b>一般廃棄物</b> (ippan haikibutsu): general waste from homes and offices, handled by the city.
+2095|<b>産業廃棄物</b> (sangyō haikibutsu): industrial waste from business activity, such as concrete rubble, plastic, and waste oil. Only licensed companies may handle it.
+2096|<b>マニフェスト</b> (manifesuto): the document that tracks industrial waste from its source to final disposal.
+2097|<b>不法投棄</b> (fuhō tōki): illegal dumping. The penalties are heavy and include prison.
+2098|The 3Rs and the workflow
+2099|<b>3R</b> (surī āru): reduce (リデュース), reuse (リユース), and recycle (リサイクル), in that order.
+2100|The flow: receive and weigh, rough sort, crush (破砕), machine sort, compact (圧縮), then ship.
+2101|<b>トラックスケール</b> (torakku sukēru): a weighbridge. Load weight = arrival weight − empty weight.
+2102|Example: a truck arrives at 9,200 kg and is 5,700 kg empty. The load is 3,500 kg.
+2103|Sorting materials
+2104|Iron is attracted to a magnet and aluminium is not, so a machine can separate them.
+2105|<b>ペットボトル</b> (petto botoru): plastic bottles: remove the cap and label, rinse, and flatten.
+2106|Glass bottles are sorted by colour: clear, brown, and others.
+2107|Dirty waste mixed in lowers the quality of the whole batch. Separate it from the start.
+2108|Dangerous items
+2109|<b>リチウムイオン電池</b> (richiumu ion denchi): lithium-ion batteries in phones, vapes, and power banks. If crushed in a machine they can catch fire. Always take them out.
+2110|<b>スプレー缶</b> (supurē-kan): spray cans and gas canisters can explode.
+2111|Asbestos (石綿) harms the lungs. Do not break old building material that may contain it; report it.
+2112|Needles, glass, and nails: wear cut-resistant gloves and boots with protective soles.
+2113|Unknown liquids: do not smell or mix them.
+2114|Machine safety and fire
+2115|Never climb on a conveyor or put your hand in a crusher.
+2116|If it jams: switch off, cut the power, hang a sign, then clear it.
+2117|Excavators and forklifts move around a lot. Wear a bright vest and never walk behind them.
+2118|If a pile is smoking: warn everyone, call 119, and do not dig into it alone.
+2119|Dust and smells: wear a mask, wash your hands, and change clothes before eating.
+2120|resources
+2121|waste
+2122|separating waste
+2123|reuse
+2124|iron
+2125|metal
+2126|paper
+2127|battery
+2128|crusher
+2129|compacting
+2130|incineration
+2131|landfill
+2132|catching fire
+2133|weighing
+2134|dust
+2135|A truck arrives at 8,000 kg and is 5,500 kg empty. How heavy is the load?
+2136|Why must lithium batteries be taken out?
+2137|They can catch fire when crushed
+2138|They are too light
+2139|They are dark
+2140|This is a common cause of fires at plants.
+2141|How do you separate iron from aluminium?
+2142|With a magnet
+2143|With water
+2144|With hot air
+2145|Aluminium is not attracted to a magnet.
+2146|The crusher jams. What is right?
+2147|Switch it off and cut the power first
+2148|Push with your foot
+2149|Add more material to push it through
+2150|The machine can start moving again suddenly.
+2151|What is the tracking document for industrial waste called?
+2152|It follows the waste to final disposal.
+2153|What is the right order of the 3Rs?
+2154|Reduce, reuse, recycle
+2155|Recycle, reuse, reduce
+2156|Reuse, recycle, reduce
+2157|Reducing waste is always best.
+2158|Types of warehouse and temperature
+2159|<b>普通倉庫</b> (futsū sōko): an ordinary warehouse for everyday goods.
+2160|<b>冷蔵倉庫</b> (reizō sōko): a cold store that keeps goods at 10°C or below.
+2161|<b>トランクルーム</b> (toranku rūmu): storage for personal items such as furniture and documents.
+2162|Temperatures come in classes: C (chilled, 10°C down to −18°C), F (frozen, below −18°C down to −35°C), and SF (super-frozen, for items such as tuna, below −35°C).
+2163|Dry goods (ドライ) are kept at about 15 to 25°C.
+2164|Racks, pallets, and equipment
+2165|<b>固定ラック</b> (kotei rakku): fixed racks attached to the floor. <b>移動ラック</b> (idō rakku) can slide to save space.
+2166|<b>ネステナー</b> (nesutenā): stackable steel frames, used when boxes are weak or the layout often changes.
+2167|<b>パレット</b> (paretto): the most common size in Japan is <b>1,100 × 1,100 mm</b> (type 11). Do not use a broken pallet.
+2168|<b>床耐荷重</b> (yuka taikajū): the load the floor can bear. Never go over it.
+2169|<b>ハンディターミナル</b> (handi tāminaru): a handheld barcode scanner.
+2170|Do not stack empty pallets 30 high or more.
+2171|Containers and trucks
+2172|<b>海上コンテナ</b> (kaijō kontena): sea containers, usually 20 ft (about 6.1 m) and 40 ft (about 12.2 m).
+2173|<b>バンニング</b> (banningu): loading a container. <b>デバンニング</b> (debanningu): unloading it.
+2174|Open container doors slowly, because the load may fall out. If a door is stuck, do not force it; contact the person in charge.
+2175|Trucks are named by load: 2, 4, and 10 tonnes. The sides of a <b>ウイング車</b> (uingu-sha) open up like wings.
+2176|<b>パワーゲート</b> (pawā gēto): the lift platform at the back of a truck. Only trained people may use it.
+2177|Contracts, fees, and duties
+2178|<b>寄託</b> (kitaku): the owner of the goods (<b>寄託者</b>) leaves them in the warehouse's care.
+2179|<b>善管注意義務</b> (zenkan chūi gimu): you must take more care of customers' goods than of your own.
+2180|<b>守秘義務</b> (shuhi gimu): work secrets must not leave the workplace, including photos on social media.
+2181|There are two fees: <b>保管料</b> (hokanryō) for storage and <b>荷役料</b> (niyakuryō) for handling.
+2182|<b>三期制</b> (sankisei): a month is split into three periods: 1st–10th, 11th–20th, and 21st to the end.
+2183|For fees, 1 tonne means 1,000 kg or 1.133 m³.
+2184|Protecting the goods
+2185|Goods that smell (<b>発散貨物</b>), such as fertiliser, tyres, and citrus fruit, are kept away from others.
+2186|Tobacco and dairy products absorb smells, so take extra care. Cardboard and plastic absorb them too.
+2187|In hot, wet weather, check temperature, humidity, and condensation (<b>結露</b>). Swollen boxes are a sign.
+2188|Leave a gap between the wall and the goods, wide enough for a person.
+2189|Do not move goods to another place on your own. Report first, then record the new location.
+2190|More on locations, picking, and stock
+2191|<b>固定ロケーション</b> (kotei rokēshon): goods always have the same place. Easy to remember, but empty space is wasted.
+2192|<b>フリーロケーション</b> (furī rokēshon): goods go wherever there is space. It saves room but must be recorded.
+2193|<b>シールピッキング</b> (shīru pikkingu): stick a label on each item you pick. When the labels are gone you are done, so there are few mistakes.
+2194|<b>欠品</b> (keppin): less stock than ordered. Report it; never change the number on the document.
+2195|<b>循環棚卸</b> (junkan tanaoroshi): counting some items in turn every few days. <b>一斉棚卸</b> (issei tanaoroshi) counts everything at once.
+2196|A stock count record must show who counted, the date, and the quantity.
+2197|Units and counting words
+2198|1 inch = 2.54 cm. 1 foot = 30.48 cm. You often see these on imported goods.
+2199|Area = length × width. 1 tsubo (坪) is about 3.3 m².
+2200|<b>個</b> (ko) small items, <b>枚</b> (mai) flat items such as paper and pallets, <b>本</b> (hon) long items, <b>台</b> (dai) vehicles and machines.
+2201|<b>箱</b> (hako) boxes, <b>袋</b> (fukuro) bags, <b>束</b> (taba) bundles.
+2202|Learn the sounds: 1本 ippon, 3本 sanbon, 6本 roppon. 1個 ikko, 6個 rokko.
+2203|Driving a forklift safely
+2204|Drive with the forks <b>15 to 20 cm</b> off the floor and the mast tilted back.
+2205|Keep to the warehouse limit, for example 8 km/h, and go slowly over floor joints.
+2206|Before lifting: stop in front of the load, set the mast upright, put the forks in straight, then lift a little to check.
+2207|No sudden stops, sudden turns, or sudden starts.
+2208|Five parking steps: <b>forks down, parking brake on, engine off, key out, wheels chocked</b>. Do them even when you get off for a moment.
+2209|Hazard labels and chemicals
+2210|<b>GHSラベル</b> (GHS raberu): hazard labels that are the same worldwide: a diamond with a red border.
+2211|A flame means flammable. A skull means toxic. Liquid dripping on a hand means it burns skin and metal.
+2212|Check the label before touching, wear protection, and keep it away from fire, heat, friction, and knocks.
+2213|Value-added work (流通加工)
+2214|<b>ラベル貼り</b> (raberu-hari): sticking on labels. <b>札付け</b> (fudatsuke): attaching price or brand tags.
+2215|<b>セット組み</b> (setto-gumi): putting several items together as a set.
+2216|<b>検針</b> (kenshin): checking clothes for leftover needles with a detector.
+2217|Opening boxes: push the cutter blade out only a little so you do not scratch the goods. If the blade snaps, search until you find the piece.
+2218|Accidents and how to prevent them
+2219|The official textbook lists slips and trips as the most common accident, about 26% in 2024.
+2220|Lifting alone: up to about 40% of body weight for men and 24% for women. Above that, lift with someone else.
+2221|Roll cages: one person for loads under 300 kg. Slow down 2 metres before you stop or turn.
+2222|<b>KYT</b> (kē wai tī): hazard prediction training in 4 steps: what are the dangers, which matters most, what would you do, and what do we all agree to do.
+2223|With 指差呼称 (point and call), mistakes fall from 2.38% to 0.38%.
+2224|Earthquake inside: move away from racks and protect your head. Power cut in a cold store: get out at once, following the emergency lights.
+2225|putting goods into storage
+2226|out of stock, short
+2227|goods left behind by mistake
+2228|owner of stored goods
+2229|waybill
+2230|cargo tag
+2231|condensation
+2232|temperature
+2233|humidity
+2234|weight
+2235|aisle
+2236|wheel chock
+2237|guiding a vehicle
+2238|returned goods
+2239|serial number
+2240|fire extinguisher
+2241|harmful
+2242|A 冷蔵倉庫 keeps goods at what temperature?
+2243|10°C or below
+2244|20°C or below
+2245|Exactly 0°C
+2246|The upper limit for a cold store is 10°C.
+2247|How high are the forks when driving with a pallet?
+2248|15 to 20 cm
+2249|50 to 60 cm
+2250|Touching the floor
+2251|Low enough to be stable, high enough not to catch.
+2252|What is the right order for parking a forklift?
+2253|Forks down, brake, engine off, key, chock
+2254|Engine off, key, forks down, brake, chock
+2255|Brake, key, engine off, chock, forks down
+2256|These are the five parking steps in the official textbook.
+2257|In 三期制, which dates are the second period?
+2258|The month has three periods: 1–10, 11–20, and 21–end.
+2259|Goods may go in any empty space. Which system is this?
+2260|It saves space, but the location must always be recorded.
+2261|Which goods must be kept apart because they smell?
+2262|Fertiliser and tyres
+2263|Paper and pens
+2264|Plates and glasses
+2265|These are called 発散貨物.
+2266|There are 8 in stock but the order says 10. What do you do?
+2267|Report it to the office
+2268|Change the order to 8
+2269|Send 8 and say nothing
+2270|That is 欠品. You must not change the document yourself.
+2271|What is 「デバンニング」?
+2272|Unloading a container
+2273|Loading a container
+2274|Washing a container
+2275|バンニング is loading, デバンニング is unloading.
+2276|Which counting word is used for pallets?
+2277|Pallets count as flat objects: 1枚, 2枚.
+2278|A man weighs 60 kg. About how much may he lift alone?
+2279|40% of 60 kg is 24 kg.
+2280|A container door is stuck. What is right?
+2281|Do not force it; contact the person in charge
+2282|Force it open with a forklift
+2283|Hit it with a hammer
+2284|If the container is damaged, the warehouse is responsible.
+2285|What does a diamond label with a skull mean?
+2286|Toxic
+2287|Fragile
+2288|Flammable
+2289|It is the GHS label for poison.
+2290|Your cutter blade snaps while opening a box. What do you do?
+2291|Search until you find the piece
+2292|Change the blade and carry on
+2293|Close the box
+2294|The piece could end up in a customer's goods.
+2295|What is the first step of KYT?
+2296|Find the hidden dangers
+2297|Agree on the team's promise
+2298|Count the stock
+2299|The steps: find dangers, pick the main one, think of measures, decide.
+2300|Users' rights and what is forbidden
+2301|<b>身体拘束</b> (shintai kōsoku): physically restraining a user. It is forbidden in principle, including fencing in the bed so they cannot get out.
+2302|<b>虐待</b> (gyakutai): abuse: physical violence, harsh words, neglect, sexual abuse, and taking money. If you see it, you must report it.
+2303|<b>QOL</b> (kyū ō eru): quality of life. The goal is not only to live, but to live in a way that satisfies the person.
+2304|<b>ノーマライゼーション</b> (nōmaraizēshon): normalisation: everyone, with or without a disability, lives an ordinary life in the same community.
+2305|<b>ADL</b> (ē dī eru): basic activities such as eating, walking, bathing, and using the toilet. <b>IADL</b> are more complex: shopping, cooking, and managing money.
+2306|Preventing infection
+2307|Three rules: do not bring infection in, do not take it out, and do not spread it.
+2308|<b>標準予防策</b> (hyōjun yobōsaku): standard precautions: treat everyone's blood, body fluids, vomit, and waste as infectious. Always wear gloves.
+2309|Droplets: influenza. Airborne: tuberculosis and measles. Contact: norovirus and O-157.
+2310|Change gloves for every person and every task, then wash your hands.
+2311|Parts often missed when washing: fingertips, between fingers, back of the hand, base of the thumb, and wrist.
+2312|Signs you should recognise
+2313|Dehydration: dry lips and skin, little urine, lower blood pressure, faster pulse.
+2314|<b>浮腫</b> (fushu (むくみ)): swelling from fluid. Raise the legs, observe, and report.
+2315|Normal urine is about 1,000 to 1,500 ml a day, 4 to 6 times, pale yellow.
+2316|Red, black, or white stool is not normal. Do not flush it; show the nurse.
+2317|Constipation: fibre, fluids, light exercise, and the habit of sitting on the toilet after meals.
+2318|<b>廃用症候群</b> (haiyō shōkōgun): the body weakens from lying down too long. Help the person get up and move as far as they can.
+2319|Four main types of dementia
+2320|<b>アルツハイマー型</b> (arutsuhaimā-gata): Alzheimer's: starts slowly with forgetting recent events and gets worse.
+2321|<b>血管性</b> (kekkansei): vascular: caused by blocked or burst blood vessels in the brain. It worsens in steps.
+2322|<b>レビー小体型</b> (rebī shōtai-gata): Lewy body: seeing things that are not there, and stiff movement like Parkinson's.
+2323|<b>前頭側頭型</b> (zentō sokutō-gata): frontotemporal: changes in personality and repeating the same actions.
+2324|<b>中核症状</b> (chūkaku shōjō): core symptoms such as memory loss and confusion about time or place. <b>BPSD</b> are behavioural symptoms such as anxiety, wandering, and anger, which depend on surroundings.
+2325|Talking to suit the person
+2326|Poor sight: say the person's name before touching. Explain positions like a clock, such as soup at 3 o'clock.
+2327|Poor hearing: speak from the front, slowly and clearly, with your lips visible. No need to shout. You can also write.
+2328|<b>失語症</b> (shitsugoshō): aphasia, difficulty with language after brain damage. Use short sentences, pictures, and yes or no questions.
+2329|<b>申し送り</b> (mōshiokuri): handing over information to the next shift. Keep facts separate from your opinion.
+2330|Write records at once and with facts: when, who, where, what, and how much.
+2331|Help with eating and mouth care
+2332|Sit beside the person at eye level. If you stand, their chin lifts and they choke more easily.
+2333|If one side is paralysed, put food in from the healthy side.
+2334|Pull the spoon out level, and do not talk to the person while they chew.
+2335|After eating: check for food left in the mouth, clean the mouth, and keep them sitting for about 30 minutes.
+2336|Take dentures out starting with the lower set and put them in starting with the upper. Wash in cool water and store them in water.
+2675|Official care textbook (PDF, English)
+2676|Skills exam guidelines (PDF, Japanese)
+2677|Care Japanese exam guidelines (PDF, Japanese)
+2340|assistance
+2341|urine
+2342|stool
+2343|constipation
+2344|diarrhoea
+2345|swelling
+2346|fever
+2347|turning over in bed
+2348|handrail
+2349|nappy, incontinence pad
+2350|dentures
+2351|to swallow
+2352|pain
+2353|record
+2354|nurse
+2355|Fencing in the bed so a user cannot get out is?
+2356|Restraint, forbidden in principle
+2357|Good care
+2358|Required at night
+2359|It counts as 身体拘束.
+2360|Which disease is airborne?
+2361|Tuberculosis
+2362|Norovirus
+2363|Diabetes
+2364|Norovirus spreads by contact, and diabetes is not infectious.
+2365|Seeing things that are not there and stiff movement suggest which dementia?
+2366|Hallucinations and Parkinson-like signs are typical of Lewy body dementia.
+2367|Why do you sit while helping someone eat?
+2368|So the user's chin does not lift
+2369|So you do not get tired
+2370|To be quicker
+2371|A lifted chin lets food slip into the airway.
+2372|A user has poor hearing. How should you talk?
+2373|From the front, slowly and clearly
+2374|Shout from behind
+2375|Whisper in their ear
+2376|Lip movement and expression help them understand.
+2377|Shopping and managing money are?
+2378|IADL
+2379|ADL
+2380|BPSD
+2381|ADL are basic activities such as eating and bathing.
+2382|After a meal, the user should?
+2383|Stay sitting for about 30 minutes
+2384|Lie down at once
+2385|Take a bath at once
+2386|It stops food coming back up and entering the lungs.
+2387|30 questions, 100 points
+2388|10 questions, 50 points
+2389|The theory has 25 food-safety questions worth 3 points each and 5 work-safety questions worth 5 points each. The lessons below summarise the official OTAFF textbook, which is free in several languages including English.
+2390|Temperatures to memorise
+2391|Bacteria grow fast from 20 to 50°C, fastest at 30 to 40°C. Below 10°C they slow down, and below −15°C they stop.
+2392|Fresh seafood: 5°C or below. Meat and milk: 10°C or below. Frozen food: −18°C or below.
+2393|After cooking, chill quickly: to 20°C within 30 minutes or 10°C within 60 minutes.
+2394|<b>芽胞</b> (gahō): spores, a form of bacteria that can survive above 100°C. Killing them takes 120°C for 4 minutes.
+2395|That is why curry and stew must not be left at room temperature. The bacteria <b>ウエルシュ菌</b> (Clostridium perfringens) can grow again.
+2396|Do not overfill the fridge, so cold air can move. A freezer works best 80 to 90% full.
+2397|Allergens
+2398|Must be on the label (<b>特定原材料</b>): shrimp, crab, walnut, wheat, buckwheat, egg, milk, peanut, and since April 2026 cashew.
+2399|Cooking does not remove allergens, and even a trace can be dangerous.
+2400|After handling an allergen, wash machines and tools before the next product.
+2401|Make allergen-free products first, then the ones that contain allergens.
+2402|Handwashing and work clothes
+2403|Rinse, lather for about 30 seconds, rinse for about 20 seconds, dry with a paper towel, then use alcohol.
+2404|Alcohol works poorly on wet hands, so dry them first.
+2405|Tuck all hair into the cap, and cover from nose to chin with the mask.
+2406|Do not go to the toilet in your work clothes.
+2407|Foreign objects and disinfection
+2408|Keep foreign objects out: no loose pens, staples, or jewellery inside, and count the blades.
+2409|Chlorine solution: soak for 5 minutes at 200 ppm, or 10 minutes at 100 ppm.
+2410|Wash first, then disinfect. Chlorine does not work well on dirty surfaces.
+2411|<b>アニサキス</b> (anisakisu): a worm in fish such as mackerel. It dies at 70°C, or when frozen at −20°C for 24 hours.
+2412|Work planning sums
+2413|Planning questions are usually simple sums. Example: 600 bento, 4 people making 50 each per hour: 600 ÷ (4 × 50) = <b>3 hours</b>.
+2414|Ingredients: 300 portions × 120 g = 36,000 g = <b>36 kg</b>.
+2415|Work back from the delivery time to find the start time, and include cleaning.
+2416|Accidents in food factories
+2417|Most common in 2022: slips and trips about 31%, getting caught in machines about 19%, and cuts about 11%.
+2418|Do not run, and dry spilled water and oil at once.
+2419|Put knives in their place, not in the sink or under a cloth.
+2420|Burns: cool under running water, then report it even if it is small.
+2678|Official OTAFF textbooks (in several languages)
+2423|bacteria
+2424|temperature control
+2425|cooling
+2426|washing
+2427|egg
+2428|wheat
+2429|peanut
+2430|hair
+2431|work clothes
+2432|process step
+2433|to rot
+2434|At what temperature do bacteria grow fastest?
+2435|30 to 40°C
+2436|0 to 5°C
+2437|70 to 80°C
+2438|About the temperature of the human body.
+2439|Which allergen must be labelled since April 2026?
+2440|Cashew
+2441|Rice
+2442|Carrot
+2443|カシューナッツ joined the required list in April 2026.
+2444|480 bento, 4 people, 40 an hour each. How many hours?
+2445|3 hours
+2446|4 hours
+2447|12 hours
+2448|What should you do with leftover curry?
+2449|Cool it quickly and refrigerate it
+2450|Leave it in the pot overnight
+2451|Cover it tightly at room temperature
+2452|Heat-resistant spores can grow again during slow cooling.
+2453|A tool is still dirty. What is right?
+2454|Wash first, then disinfect
+2455|Disinfect straight away
+2456|Just wipe it
+2457|Dirt stops the disinfectant working.
+2458|250 portions with 80 g of meat each. How much meat in total?
+2459|About 70
+2460|Pass mark
+2461|Set by the organiser
+2462|Choose one: general crop farming (耕種農業全般) or general livestock farming (畜産農業全般). The exam has theory, a practical part with pictures or photos, and listening to work instructions in Japanese.
+2463|Reading your crops
+2464|Lower leaves turning yellow: often a lack of nitrogen.
+2465|Black rot at the end of a tomato (<b>尻腐れ</b>): a lack of calcium, often because the soil is too dry.
+2466|Long, weak stems (<b>徒長</b>): too little light, or too much water and heat.
+2467|White, flour-like spots on leaves: <b>うどんこ病</b> (powdery mildew), a fungal disease.
+2468|Wilting by day and fresh in the morning: check the roots and for soil disease.
+2469|Pests, weeds, and prevention
+2470|<b>アブラムシ</b> (aburamushi): aphids, which suck sap and spread viruses.
+2471|<b>ハダニ</b> (hadani): spider mites, found under leaves in hot, dry weather.
+2472|<b>防虫ネット</b> (bōchū netto): insect netting, which protects without pesticide.
+2473|Do not keep using the same pesticide, because pests become resistant.
+2474|Pull up diseased plants and take them out of the field.
+2475|Rice and greenhouses
+2476|Rice: raise seedlings, puddle the paddy (<b>代かき</b>), transplant (<b>田植え</b>), manage the water, dry the field for a while (<b>中干し</b>), then harvest (<b>稲刈り</b>).
+2477|中干し strengthens the roots and stops too many side shoots.
+2478|Greenhouse: open the vents when it is hot by day, and close them before a cold night.
+2479|High humidity causes fungal disease.
+2480|Harvest and shipping
+2481|Harvest leafy vegetables in the cool morning, then chill them quickly (<b>予冷</b>).
+2482|Sort by size (S, M, L) and quality, and remove damaged ones.
+2483|Handle fruit gently; small bruises rot quickly.
+2484|Write the origin, type, and weight on the package.
+2485|Caring for livestock
+2486|Check every day: appetite, droppings, walking, breathing, and eyes. Report any animal that will not eat.
+2487|<b>初乳</b> (shonyū): colostrum, the first milk after birth, which carries immunity. Give it to the calf as soon as possible.
+2488|Milking: clean the teats, check the first squirts, fit the machine, then dip in disinfectant.
+2489|<b>乳房炎</b> (nyūbōen): mastitis, an inflamed udder. Signs are lumps in the milk and a hot udder. The milk must not be shipped.
+2490|Diseases such as bird flu and classical swine fever must be reported at once. Do not bring meat products from abroad.
+2492|rice plant
+2493|vegetables
+2494|fruit
+2495|leaf
+2496|stem
+2497|flower
+2498|to till
+2499|weeding
+2500|shipping
+2501|cowshed
+2502|calf
+2503|The bottom of a tomato turns black. What is the usual cause?
+2504|Lack of calcium
+2505|Too much light
+2506|Old seed
+2507|It is called 尻腐れ and is common in dry soil.
+2508|Why do you change the type of pesticide?
+2509|So pests do not become resistant
+2510|So it smells better
+2511|So leaves grow larger
+2512|Survivors breed and become harder to kill.
+2513|What is 中干し for in rice growing?
+2514|To strengthen the roots
+2515|To kill old rice
+2516|To save fertiliser
+2517|The paddy is dried for a while so the roots get air.
+2518|A cow will not eat this morning. What do you do?
+2519|Report it to your supervisor
+2520|Wait a week
+2521|Give it medicine yourself
+2522|Losing appetite is the earliest sign of illness.
+2523|What is a cow's first milk after birth called?
+2524|It carries immunity for the calf.
+2525|White, flour-like spots on leaves are?
+2526|A fungal disease
+2527|Leftover fertiliser
+2528|A sign it is ready to harvest
+2529|うどんこ病 is caused by a fungus.
+2530|20 questions, 20 minutes
+2531|30 questions, 30 minutes
+2532|You must pass both theory and practical. The official scope covers preparation, tools, supplies, machines, the parts and places you clean, waste, and equipment care.
+2533|Tools named in the exam scope
+2534|<b>モップ</b> (moppu): mops: dry, wet, and flat (フラット).
+2535|<b>スクイジー</b> (sukuijī): a squeegee for glass. There is also a floor type.
+2536|<b>シャンパー</b> (shanpā): a window washer, used before the squeegee.
+2537|<b>スクレーパー</b> (sukurēpā): a scraper for chewing gum and stickers.
+2538|<b>文化ちり取り</b> (bunka chiritori): a long-handled dustpan that closes.
+2539|<b>プランジャー</b> (puranjā): a plunger for blocked toilets.
+2540|Cleaning machines
+2541|<b>ポリッシャー</b> (porisshā): a floor polisher with a rotating brush. Raise the handle and it moves right; lower it and it moves left.
+2542|<b>自動床洗浄機</b> (jidō yuka senjōki): scrubs and sucks up dirty water at once, for large floors.
+2543|<b>吸水バキューム</b> (kyūsui bakyūmu): a wet vacuum. Never use an ordinary vacuum on water.
+2544|<b>エクストラクター</b> (ekusutorakutā): a carpet extractor that sprays and sucks back.
+2545|<b>高圧洗浄機</b> (kōatsu senjōki): a pressure washer for outdoor areas. Never point it at people.
+2546|Types of floor
+2547|<b>弾性床</b> (dansei yuka): resilient floors such as PVC. They are waxed and do not like too much water.
+2548|<b>硬性床</b> (kōsei yuka): hard floors such as marble, granite, and tile. Acid damages marble.
+2549|<b>繊維床</b> (sen'i yuka): carpet. Vacuum daily, and treat stains quickly by dabbing, not rubbing.
+2550|<b>木質床</b> (mokushitsu yuka): wooden floors. Use a well-wrung cloth, because water damages wood.
+2551|Daily and periodic cleaning
+2552|<b>日常清掃</b> (nichijō seisō): daily work: sweeping, mopping, rubbish, and toilets.
+2553|<b>定期清掃</b> (teiki seisō): periodic work, for example monthly: washing and waxing floors.
+2554|Waxing: move furniture, sweep, machine-wash, suck up dirty water, rinse, dry, apply a thin coat of wax, dry, put furniture back.
+2555|Photograph or note where furniture was, so you can put it back exactly.
+2556|Hotel and hospital rooms
+2557|The exam scope includes making beds and replacing guest amenities (アメニティ).
+2558|Sheets go on tight without creases, with neatly folded corners.
+2559|Hospitals: work from clean areas to dirty ones, and change the cloth for each room.
+2560|Wipe surfaces people touch often, such as door handles and switches, with disinfectant.
+2561|Diluting and equipment care
+2562|For 10 L at 50 times dilution: 10,000 ÷ 50 = <b>200 ml</b> of detergent, and the rest water.
+2563|Water first, then detergent, to avoid foam and splashes.
+2564|Wash, wring, and dry mops and cloths after use, so they do not smell or go mouldy.
+2565|Check cables and plugs before use. In wet places use an earth-leakage breaker (漏電遮断器).
+2567|toilet bowl
+2568|washbasin
+2569|stairs
+2570|ceiling
+2571|wall
+2572|extractor fan
+2573|lighting
+2574|dilution
+2575|refilling
+2576|to wipe
+2577|to sweep
+2578|to polish, scrub
+2579|You need 5 L at 100 times dilution. How much detergent?
+2580|Water is spilled on the floor. Which machine is right?
+2581|An ordinary vacuum
+2582|An ordinary vacuum can short-circuit if it sucks up water.
+2583|Coffee is spilled on a carpet. What is right?
+2584|Dab it with a cloth
+2585|Rub it hard
+2586|Pour bleach on it
+2587|Rubbing spreads the stain and damages the fibres.
+2588|What is the right way to apply wax?
+2589|Thin, and dry before the next coat
+2590|One thick coat
+2591|While the floor is still wet
+2592|A thick coat dries unevenly and peels.
+2593|Chewing gum is stuck to the floor. Which tool?
+2594|Scrape gently so you do not scratch the floor.
+2595|15 questions, 100 points
+2596|The theory has 10 hygiene questions worth 4 points each, 10 cooking questions worth 3 points each, and 10 service questions worth 3 points each. The official textbooks are on the OTAFF site.
+2597|Serving guests step by step
+2598|Greet, ask how many, seat them, bring water or tea and the menu, take and repeat the order, serve, clear, then take payment.
+2599|Say the dish as you serve it: <b>お待たせしました。〜でございます</b>.
+2600|Hot plates: warn them with <b>お熱いのでお気をつけください</b>.
+2601|Before clearing: <b>お下げしてもよろしいですか</b> (may I take this?).
+2602|Cash: say the amount received and the change, for example “<b>一万円お預かりします</b>”.
+2603|Guests who need extra care
+2604|Wheelchair users: clear the way and move a chair. Ask before you push.
+2605|Small children: offer a child seat and plastic cutlery, and keep hot things away.
+2606|Muslim guests: besides pork, explain the alcohol in mirin and cooking sake too.
+2607|Do not serve alcohol to anyone under 20 or anyone who is driving.
+2608|Preparing ingredients
+2609|Wash vegetables under running water. Those eaten raw are also disinfected under the shop's rules.
+2610|Do not wash raw meat in the sink, because splashes spread bacteria.
+2611|Potatoes: cut out sprouts and green parts, which contain the poison solanine.
+2612|Write the opening date and use-by date on containers.
+2613|Cooking and holding safely
+2614|Minced meat such as hamburg steak must be cooked through: 75°C for 1 minute.
+2615|Hold hot food above 65°C and cold food below 10°C.
+2616|Change frying oil that is dark, foamy, or smoking at a low temperature.
+2617|Dry wet ingredients before frying so the oil does not spit.
+2618|Cleaning the shop
+2619|Boards and knives: wash with detergent, rinse, disinfect, then dry.
+2620|Keep table cloths and kitchen cloths apart.
+2621|Clean the grease trap (<b>グリストラップ</b>) regularly so the drain does not block or smell.
+2622|Take out rubbish every day and keep it covered, so rats and cockroaches stay away.
+2679|Official OTAFF textbooks (Japanese and other languages)
+2625|seat
+2626|water
+2627|plate
+2628|chopsticks
+2629|drink
+2630|takeaway
+2631|recommendation
+2632|spicy
+2633|fridge
+2634|oil
+2635|prep work
+2636|plating
+2637|change
+2638|The potatoes have sprouted. What is right?
+2639|Cut out the sprouts and green parts
+2640|Cook them with the sprouts
+2641|Just wash them
+2642|Sprouts contain poisonous solanine.
+2643|Why should raw meat not be washed in the sink?
+2644|Splashes spread bacteria
+2645|The meat gets tough
+2646|The water costs more
+2647|Heat kills bacteria; rinsing does not.
+2648|A guest who came by car orders beer. What do you do?
+2649|Politely refuse and offer another drink
+2650|Serve just one glass
+2651|Serve it if they insist
+2652|Serving alcohol to a driver is also against the law.
+2653|At what temperature is hot food held?
+2654|Above 65°C
+2655|About 40°C
+2656|Room temperature
+2657|Bacteria like 20 to 50°C best.
+2658|You want to clear a plate. What do you say?
+2659|Ask first, because the guest may not be finished.
